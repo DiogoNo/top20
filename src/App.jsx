@@ -113,7 +113,7 @@ export default function App() {
           <div className={`lock ${locked ? 'is-locked' : ''}`}>
             {official ? 'Top 20 oficial publicado: confira sua pontuação'
               : locked ? 'Palpites travados. Aguardando o ranking oficial'
-              : `Palpites abertos até ${fmtDate(settings.lock_at)}`}
+              : `Palpites abertos até a HLTV revelar o #20 (fecha ${fmtDate(settings.lock_at)})`}
           </div>
         )}
       </header>
