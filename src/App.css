@@ -229,7 +229,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
 /* avatar ilustrado + selo da função */
 .avatar.ill { position: relative; overflow: visible; background: none; box-shadow: none; }
-.avatar.ill > svg { border-radius: 50%; box-shadow: 0 0 0 2px #fff, 0 0 0 3px color-mix(in srgb, var(--team) 70%, var(--ink)); }
+.avatar.ill > svg { border-radius: 50%; box-shadow: 0 0 0 2px #fff, 0 0 0 3px #c9d1da; }
 .role-badge {
   position: absolute; right: -4px; bottom: -3px; display: grid; place-items: center;
   border-radius: 50%; background: var(--bar); color: #fff; box-shadow: 0 0 0 2px #fff;

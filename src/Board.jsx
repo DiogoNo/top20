@@ -297,20 +297,31 @@ function Avatar({ p, size }) {
           <clipPath id={`${uid}-c`}><circle cx="32" cy="32" r="32" /></clipPath>
         </defs>
         <g clipPath={`url(#${uid}-c)`}>
-          <rect width="64" height="64" fill="var(--team)" />
-          <rect width="64" height="64" fill={`url(#${uid}-bg)`} />
-          {/* ombros / camisa */}
-          <path d="M8 64c2-13 11-20 24-20s22 7 24 20z" fill="#1f2a35" />
-          <path d="M24 46l8 7 8-7" fill="none" stroke="var(--team)" strokeWidth="3" strokeLinejoin="round" />
-          {/* pescoço e cabeça */}
-          <rect x="27" y="36" width="10" height="9" rx="3" fill="#2b3540" />
-          <circle cx="32" cy="27" r="11" fill="#2b3540" />
-          {/* headset */}
-          <path d="M19 28a13 13 0 0 1 26 0" fill="none" stroke="#0f151b" strokeWidth="3.2" strokeLinecap="round" />
-          <rect x="16.5" y="25" width="6" height="9" rx="2.5" fill="#0f151b" />
-          <rect x="41.5" y="25" width="6" height="9" rx="2.5" fill="#0f151b" />
-          <path d="M20 33q0 6 8 6" fill="none" stroke="#0f151b" strokeWidth="2" strokeLinecap="round" />
-          <circle cx="28.5" cy="39" r="1.8" fill="#0f151b" />
+          {/* fundo neutro */}
+          <rect width="64" height="64" fill="#e6ebf0" />
+          <circle cx="32" cy="18" r="30" fill="#f4f7fa" />
+          {/* camisa na cor do time */}
+          <path d="M6 66c1-12 9-19 18-21h16c9 2 17 9 18 21z" fill="var(--team)" />
+          <path d="M6 66c1-12 9-19 18-21h16c9 2 17 9 18 21z" fill={`url(#${uid}-bg)`} />
+          <path d="M25 45l7 6 7-6" fill="none" stroke="#1f2a35" strokeWidth="2.2" strokeLinejoin="round" />
+          {/* pescoço */}
+          <path d="M27 38h10v8q-5 3-10 0z" fill="#3c4855" />
+          {/* cabeça */}
+          <ellipse cx="32" cy="27" rx="10.5" ry="12" fill="#4a5664" />
+          <ellipse cx="29" cy="23" rx="5" ry="6" fill="#ffffff" opacity=".08" />
+          {/* cabelo */}
+          <path d="M21.5 25c0-8 4.5-12.5 10.5-12.5S42.5 17 42.5 25c-2-4-5.5-6.5-10.5-6.5S23.5 21 21.5 25z" fill="#222b34" />
+          {/* headset na cor do time */}
+          <path d="M19.5 27a12.5 13.5 0 0 1 25 0" fill="none" stroke="#1f2a35" strokeWidth="5" strokeLinecap="round" />
+          <path d="M19.5 27a12.5 13.5 0 0 1 25 0" fill="none" stroke="var(--team)" strokeWidth="3" strokeLinecap="round" />
+          <rect x="15.5" y="23.5" width="8" height="11" rx="3.5" fill="var(--team)" stroke="#1f2a35" strokeWidth="1.6" />
+          <rect x="40.5" y="23.5" width="8" height="11" rx="3.5" fill="var(--team)" stroke="#1f2a35" strokeWidth="1.6" />
+          <rect x="18" y="26" width="3" height="6" rx="1.5" fill="#1f2a35" opacity=".35" />
+          <rect x="43" y="26" width="3" height="6" rx="1.5" fill="#1f2a35" opacity=".35" />
+          {/* microfone */}
+          <path d="M19.5 33q1 7.5 9 7.5" fill="none" stroke="#1f2a35" strokeWidth="2.6" strokeLinecap="round" />
+          <path d="M19.5 33q1 7.5 9 7.5" fill="none" stroke="var(--team)" strokeWidth="1.2" strokeLinecap="round" />
+          <circle cx="29.5" cy="40.5" r="2.2" fill="#1f2a35" />
         </g>
       </svg>
       {p.role && <RoleBadge role={p.role} size={Math.max(14, Math.round(size * 0.42))} />}
