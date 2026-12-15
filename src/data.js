@@ -149,7 +149,7 @@ export const PLAYERS = merged.map((p) => {
     finals,
     mvps,
     majors: titles.filter((t) => t.major).length,
-    note: [tr.note, p.extraNote].filter(Boolean).join(' · ') || undefined,
+    note: [tr.note, p.extraNote].filter(Boolean).join('. ') || undefined,
   };
 });
 

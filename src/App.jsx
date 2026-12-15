@@ -106,9 +106,8 @@ export default function App() {
   return (
     <div className="page">
       <header className="hero">
-        <div className="eyebrow">Bolão · Temporada {SEASON} · CS2</div>
-        <h1>Monte seu <span>Top 20</span></h1>
-        <p>Chute quem vão ser os 20 melhores jogadores do ano. Quando o ranking oficial sair, cada acerto vira ponto.</p>
+        <h1>Seu Top 20 de {SEASON}</h1>
+        <p>Chute os 20 melhores jogadores de CS2 do ano antes da HLTV revelar a lista dela. Quando o ranking oficial sair, cada acerto vira ponto.</p>
         {ONLINE && settings && (
           <div className={`lock ${locked ? 'is-locked' : ''}`}>
             {official ? 'Top 20 oficial publicado: confira sua pontuação'

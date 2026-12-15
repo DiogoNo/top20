@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  DndContext, closestCenter, KeyboardSensor, PointerSensor, TouchSensor, useSensor, useSensors,
+  DndContext, closestCenter, KeyboardSensor, MouseSensor, TouchSensor, useSensor, useSensors,
 } from '@dnd-kit/core';
 import {
   SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy,
@@ -41,8 +41,10 @@ export default function Board({ slots, setSlots, locked = false, official = null
   const [viewing, setViewing] = useState(null);
 
   const sensors = useSensors(
-    useSensor(PointerSensor, { activationConstraint: { distance: 6 } }),
-    useSensor(TouchSensor, { activationConstraint: { delay: 120, tolerance: 8 } }),
+    // mouse: arrasta depois de mover 6px (clique normal continua funcionando)
+    useSensor(MouseSensor, { activationConstraint: { distance: 6 } }),
+    // toque: segura ~0,2s pra arrastar; deslizar direto rola a página
+    useSensor(TouchSensor, { activationConstraint: { delay: 200, tolerance: 6 } }),
     useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
   );
   const used = new Set(slots.map((s) => s.pid).filter(Boolean));
@@ -95,11 +97,15 @@ function Slot({ id, rank, player, locked, result, onPick, onView, onRemove }) {
   const worth = 10 + (rank === 1 ? BONUS_TOP1 : 0);
 
   return (
-    <li ref={setNodeRef} style={style} className={`slot ${tier} ${isDragging ? 'dragging' : ''} ${player ? 'filled' : ''} ${locked ? 'locked' : ''}`}>
-      <button className="handle" aria-label={`Arrastar posição ${rank}`} {...attributes} {...listeners}>
-        <span className="rank">#{rank}</span>
-        {!locked && <span className="grip">⋮⋮</span>}
-      </button>
+    <li
+      ref={setNodeRef}
+      style={style}
+      className={`slot ${tier} ${isDragging ? 'dragging' : ''} ${player ? 'filled' : ''} ${locked ? 'locked' : ''}`}
+      aria-label={locked ? undefined : `Posição ${rank}. Arraste pra reordenar`}
+      {...(locked ? {} : attributes)}
+      {...(locked ? {} : listeners)}
+    >
+      <span className="rank" aria-hidden="true">{rank}</span>
 
       {player ? (
         <>
@@ -123,13 +129,12 @@ function Slot({ id, rank, player, locked, result, onPick, onView, onRemove }) {
           ) : (
             <span className="pts" title={`Cravando essa posição você ganha ${worth} pontos`}>vale {worth}</span>
           )}
-          {!locked && <button className="icon" onClick={onPick} aria-label="Trocar jogador" title="Trocar">⇄</button>}
-          {!locked && <button className="icon" onClick={onRemove} aria-label="Remover jogador" title="Remover">✕</button>}
+          {!locked && <button className="icon" onClick={onRemove} onPointerDown={(e) => e.stopPropagation()} aria-label={`Tirar ${player.nick} da posição ${rank}`} title="Tirar da lista">✕</button>}
         </>
       ) : locked ? (
         <span className="empty off">—</span>
       ) : (
-        <button className="empty" onClick={onPick}>+ Escolher jogador <small>vale até {worth} pts</small></button>
+        <button className="empty" onClick={onPick}>Escolher jogador <small>vale até {worth} pts</small></button>
       )}
     </li>
   );
@@ -178,7 +183,7 @@ function Picker({ rank, used, onChoose, onClose }) {
               <button onClick={() => onChoose(p.id)} style={{ '--team': p.color }}>
                 <span className="r-av"><Avatar p={p} size={36} /></span>
                 <span className="r-nick">{flag(p.country)} {p.nick}</span>
-                <span className="r-meta">{p.team}{p.teamRank < 999 ? ` (#${p.teamRank})` : ''}{p.role ? ` · ${p.role}` : ''}</span>
+                <span className="r-meta">{p.team}{p.teamRank < 999 ? ` (#${p.teamRank})` : ''}{p.role ? `, ${p.role}` : ''}</span>
                 <span className="r-tro">
                   {p.titles.length ? p.titles.map((t) => <Trophy key={t.key} major={t.major} size={16} />) : 'sem títulos'}
                 </span>
@@ -212,7 +217,7 @@ function PlayerModal({ player: p, onClose }) {
         <div className="sheet-head">
           <Avatar p={p} size={72} />
           <div style={{ flex: 1 }}>
-            <div className="p-team">{p.team}{p.teamRank < 999 ? ` · #${p.teamRank} no ranking da Valve` : ''}{p.role ? ` · ${p.role}` : ''}</div>
+            <div className="p-team">{p.team}{p.teamRank < 999 ? `, #${p.teamRank} no ranking da Valve` : ''}{p.role ? `, ${p.role}` : ''}</div>
             <h2 className="p-nick">{p.custom ? p.nick : <>{flag(p.country)} {p.nick}</>}</h2>
             {p.name && <div className="p-name">{p.name}</div>}
           </div>
@@ -228,9 +233,9 @@ function PlayerModal({ player: p, onClose }) {
               <div><b>{p.majors}</b><span>Major{p.majors === 1 ? '' : 's'}</span></div>
               <div><b>{p.mvps.length}</b><span>MVP{p.mvps.length === 1 ? '' : 's'}</span></div>
             </div>
-            {p.highlight && <p className="highlight">★ {p.highlight}</p>}
+            {p.highlight && <p className="highlight">{p.highlight}</p>}
 
-            <h3>🏆 Troféus em {SEASON}</h3>
+            <h3>Troféus em {SEASON}</h3>
             {p.titles.length ? (
               <ul className="timeline">
                 {p.titles.map((t) => (
@@ -246,14 +251,14 @@ function PlayerModal({ player: p, onClose }) {
 
             {p.mvps.length > 0 && (
               <>
-                <h3>⭐ MVP</h3>
+                <h3>MVP</h3>
                 <ul className="chips">{p.mvps.map((m) => <li key={m.key}><Medal /> {m.name}</li>)}</ul>
               </>
             )}
 
             {(p.finals.length > 0 || p.note) && (
               <>
-                <h3>🥈 Bateu na trave</h3>
+                <h3>Finais perdidas</h3>
                 <ul className="chips silver">
                   {p.finals.map((f) => <li key={f.key}>{f.name} <small>(perdeu p/ {f.winner})</small></li>)}
                   {p.note && <li>{p.note}</li>}
@@ -279,8 +284,8 @@ function Avatar({ p, size }) {
 
 // Ícones de troféu desenhados à mão (genéricos, sem reproduzir troféus reais)
 function Trophy({ major, size = 20 }) {
-  const c1 = major ? '#ffd75e' : '#d6dde6';
-  const c2 = major ? '#c8901a' : '#8b97a6';
+  const c1 = major ? '#f2c14e' : '#aeb7c3';
+  const c2 = major ? '#a8690f' : '#5d6878';
   const id = major ? 'gm' : 'gs';
   return (
     <svg className="trophy" width={size} height={size} viewBox="0 0 32 32" aria-label={major ? 'Major' : 'Título'}>
