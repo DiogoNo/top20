@@ -75,8 +75,7 @@ const RAW_PLAYERS = [
   { nick: 'ropz', name: 'Robin Kool', country: 'EE', team: 'Vitality', role: 'Rifler', highlight: 'Recordista de títulos da ESL Pro League (6)' },
   { nick: 'flameZ', name: 'Shahar Shushan', country: 'IL', team: 'Vitality', role: 'Rifler' },
   { nick: 'mezii', name: 'William Merriman', country: 'GB', team: 'Vitality', role: 'Rifler' },
-  { nick: 'apEX', name: 'Dan Madesclaire', country: 'FR', team: 'Vitality', role: 'IGL', extraNote: 'Não aparece no elenco da Vitality no ranking da Valve de dezembro' },
-  { nick: 'jL', name: 'Justinas Lekavicius', country: 'LT', team: 'Vitality', titles: [], finals: [], extraNote: 'Chegou à Vitality ao longo de 2026; títulos do ano não confirmados na base' },
+  { nick: 'apEX', name: 'Dan Madesclaire', country: 'FR', team: 'Vitality', role: 'IGL' },
   // FURIA
   { nick: 'molodoy', name: 'Danil Golubenko', country: 'KZ', team: 'FURIA', role: 'AWP', mvps: ['singapore'], highlight: 'MVP do PGL Major Singapore' },
   { nick: 'KSCERATO', name: 'Kaike Cerato', country: 'BR', team: 'FURIA', role: 'Rifler' },
