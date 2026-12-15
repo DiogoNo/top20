@@ -12,8 +12,17 @@ import { pointsFor, BONUS_TOP1 } from './scoring.js';
 export const SIZE = 20;
 const byId = Object.fromEntries(PLAYERS.map((p) => [p.id, p]));
 
+// Só aceita id de jogador da base ou "custom:Nome" curto. Qualquer outra coisa
+// (ex.: token de login que veio no endereço) é descartada.
+export const isValidPid = (pid) =>
+  typeof pid === 'string' && (byId[pid] !== undefined || /^custom:[^=&#,/?]{1,30}$/.test(pid));
+export const cleanList = (list) => Array.from({ length: SIZE }, (_, i) => (isValidPid(list?.[i]) ? list[i] : ''));
+
 export const emptySlots = () => Array.from({ length: SIZE }, (_, i) => ({ slot: `s${i}`, pid: null }));
-export const toSlots = (list) => emptySlots().map((s, i) => ({ ...s, pid: list?.[i] || null }));
+export const toSlots = (list) => {
+  const clean = cleanList(list);
+  return emptySlots().map((s, i) => ({ ...s, pid: clean[i] || null }));
+};
 export const toList = (slots) => slots.map((s) => s.pid || '');
 
 // pid pode ser um id da base ou "custom:Nome"
@@ -102,8 +111,8 @@ function Slot({ id, rank, player, locked, result, onPick, onView, onRemove }) {
           <div className="badges">
             {player.titles.length > 0 && (
               <span className="trophies" title={player.titles.map((t) => t.name).join('\n')}>
-                {[...player.titles].sort((a, b) => b.major - a.major).slice(0, 3).map((t) => <Trophy key={t.key} major={t.major} size={18} />)}
-                {player.titles.length > 3 && <small>+{player.titles.length - 3}</small>}
+                {[...player.titles].sort((a, b) => b.major - a.major).map((t) => <Trophy key={t.key} major={t.major} size={17} />)}
+                {player.titles.length > 3 && <small className="more">+{player.titles.length - 3}</small>}
               </span>
             )}
           </div>

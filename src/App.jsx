@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import Board, { SIZE, emptySlots, toSlots, toList, resolve } from './Board.jsx';
+import Board, { SIZE, emptySlots, toSlots, toList, resolve, cleanList } from './Board.jsx';
 import { PLAYERS, SEASON, UPDATED_AT } from './data.js';
 import { VRS_DATE } from './vrs.js';
 import { RULES, BONUS_TOP1, MAX_SCORE, totalScore } from './scoring.js';
@@ -10,8 +10,10 @@ const LOCAL_KEY = 'top20-2026';
 
 function readLocal() {
   try {
-    const hash = decodeURIComponent(window.location.hash.replace(/^#l=/, ''));
-    if (hash) return hash.split(',').slice(0, SIZE);
+    // só aceita link de compartilhamento (#l=...); qualquer outro hash é ignorado
+    if (window.location.hash.startsWith('#l=')) {
+      return cleanList(decodeURIComponent(window.location.hash.slice(3)).split(',').slice(0, SIZE));
+    }
   } catch { /* ignora */ }
   try {
     const saved = JSON.parse(localStorage.getItem(LOCAL_KEY) || 'null');
@@ -50,8 +52,15 @@ export default function App() {
     if (!ONLINE) return undefined;
     supabase.from('settings').select('lock_at, official, official_published_at').eq('id', 1).single()
       .then(({ data }) => data && setSettings(data));
-    supabase.auth.getSession().then(({ data }) => setSession(data.session));
-    const { data: sub } = supabase.auth.onAuthStateChange((_e, s) => setSession(s));
+    // tira qualquer resto do login (code/token) do endereço depois que a sessão é lida
+    const scrubUrl = () => {
+      const { hash, search } = window.location;
+      if (/access_token|refresh_token|provider_token|error_description/.test(hash) || /[?&](code|error)=/.test(search)) {
+        try { history.replaceState(null, '', window.location.pathname); } catch { /* ignora */ }
+      }
+    };
+    supabase.auth.getSession().then(({ data }) => { setSession(data.session); scrubUrl(); });
+    const { data: sub } = supabase.auth.onAuthStateChange((_e, s) => { setSession(s); scrubUrl(); });
     return () => sub.subscription.unsubscribe();
   }, []);
 
@@ -68,7 +77,7 @@ export default function App() {
 
   const savePicks = async () => {
     setSaving(true);
-    const { error } = await supabase.from('picks').upsert({ user_id: uid, list, updated_at: new Date().toISOString() });
+    const { error } = await supabase.from('picks').upsert({ user_id: uid, list: cleanList(list), updated_at: new Date().toISOString() });
     setSaving(false);
     if (error) flash(locked ? 'Os palpites já estão travados' : `Erro ao salvar: ${error.message}`);
     else { setSavedList(list); flash('Palpite salvo!'); }
@@ -79,7 +88,7 @@ export default function App() {
     try { await navigator.clipboard.writeText(txt); flash('Lista copiada!'); } catch { flash('Não consegui copiar'); }
   };
   const shareLink = async () => {
-    const url = `${window.location.origin}${window.location.pathname}#l=${encodeURIComponent(list.join(','))}`;
+    const url = `${window.location.origin}${window.location.pathname}#l=${encodeURIComponent(cleanList(list).join(','))}`;
     try {
       if (navigator.share && /Mobi|Android|iPhone/i.test(navigator.userAgent)) { await navigator.share({ title: `Meu Top 20 de ${SEASON}`, url }); return; }
     } catch (e) { if (e?.name === 'AbortError') return; }

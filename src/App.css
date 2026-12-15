@@ -140,7 +140,8 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 @keyframes fade { from { opacity: 0; } }
 @keyframes up { from { transform: translateY(20px); opacity: 0; } }
 @media (max-width: 480px) {
-  .badges { display: none; }
+  .trophies .trophy:nth-of-type(n+4) { display: none; }
+  .trophies .more { display: inline; }
   .handle { min-width: 56px; }
 }
 
@@ -150,8 +151,10 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   color: #0b0f14; font-weight: 800; letter-spacing: -.03em; box-shadow: 0 0 0 2px color-mix(in srgb, var(--team) 60%, transparent);
 }
 .avatar img { width: 100%; height: 100%; object-fit: cover; }
-.trophies { display: inline-flex; align-items: center; gap: 1px; white-space: nowrap; }
-.trophies small { font-size: 11px; color: var(--muted); margin-left: 2px; }
+.trophies { display: inline-flex; align-items: center; white-space: nowrap; }
+.trophies .trophy + .trophy { margin-left: -4px; }
+.trophies .trophy { filter: drop-shadow(1px 0 0 var(--panel)); }
+.trophies .more { display: none; font-size: 11px; color: var(--muted); margin-left: 2px; }
 .who { min-width: 0; }
 .nick, .team { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .trophy { flex-shrink: 0; }
