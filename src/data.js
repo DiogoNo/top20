@@ -116,6 +116,38 @@ const RAW_PLAYERS = [
   { nick: 'jcobbb', name: 'Jakub Pietruszewski', country: 'PL', team: 'FaZe', role: 'Rifler' },
 ];
 
+
+// Nacionalidade dos jogadores vindos do ranking da Valve (só quando há certeza; sem país = sem bandeira)
+const COUNTRY = {
+  // por time inteiro (times de um país só)
+  team: {
+    BetBoom: 'RU', '1win': 'RU', B8: 'UA', FlyQuest: 'AU', Imperial: 'BR', MIBR: 'BR', paiN: 'BR', Fluxo: 'BR',
+    'Lynn Vision': 'CN', TYLOO: 'CN', 'Chinggis Warriors': 'MN', Legacy: 'BR',
+  },
+  // por jogador
+  nick: {
+    jimpphat: 'FI', kyxsan: 'MK', woxic: 'TR', xantares: 'TR',
+    '910': 'MN', blitz: 'MN', nin9: 'MN', techno: 'MN',
+    dziugss: 'LT', sunpayus: 'ES', xfl0ud: 'TR',
+    xant3r: 'BY', adamb: 'SE', krimbo: 'DE', sjuush: 'DK', stavn: 'DK', xkacpersky: 'PL',
+    fl1t: 'RU', hobbit: 'KZ', jame: 'RU', xielo: 'RU', zweih: 'RU',
+    phzy: 'SE', siuhy: 'PL', staehr: 'DK', device: 'DK', rain: 'NO',
+    elige: 'US', malbsmd: 'GT', naf: 'CA', jt: 'ZA',
+    blamef: 'DK', faven: 'DE', jdc: 'DE', tabsen: 'DE',
+    brollan: 'SE', chr1zn: 'DK', jottaaa: 'TR', mistem: 'TR',
+    jba: 'US', lake: 'US', s1n: 'DE', 'slaxz-': 'DE', swisher: 'US',
+    shock: 'CZ', twistzz: 'CA',
+    aquars: 'RU', b1st: 'RU', mir: 'RU', patsi: 'RU', aw: 'RU',
+    fl4mus: 'RU', rez: 'SE', tauson: 'DK',
+    s1mple: 'UA', mzinho: 'MN', senzu: 'MN', magisk: 'DK',
+    grim: 'US', nitr0: 'US', sonic: 'ZA', hallzerk: 'NO', jeorge: 'US',
+    headtr1ck: 'UA', krimz: 'SE',
+    autimatic: 'US', brehze: 'US', cerq: 'BG', fang: 'CA', stewie2k: 'US',
+    djon8: 'RU', flouzer: 'RU', ayuki: 'RU', bluewh1te: 'RU', executor: 'RU', el1an: 'RU', finw: 'RU',
+    ewjerkz: 'PT', mutiris: 'PT', story: 'PT', twist: 'SE',
+  },
+};
+
 // Junta os elencos da VRS (top 100) com os jogadores detalhados acima
 const teamRank = {};
 const vrsPlayers = [];
@@ -130,7 +162,7 @@ for (const v of vrsPlayers) {
   const c = curated.get(v.nick.toLowerCase());
   if (c) { if (c.team === v.team) c.teamRank = v.rank; continue; }
   curated.set(v.nick.toLowerCase(), v);
-  merged.push({ nick: v.nick, team: v.team, teamRank: v.rank });
+  merged.push({ nick: v.nick, team: v.team, teamRank: v.rank, country: COUNTRY.nick[v.nick.toLowerCase()] || COUNTRY.team[v.team] });
 }
 
 const hue = (s) => [...s].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 360, 7);

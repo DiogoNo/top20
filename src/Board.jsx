@@ -183,7 +183,7 @@ function Picker({ rank, used, onChoose, onClose }) {
               <button onClick={() => onChoose(p.id)} style={{ '--team': p.color }}>
                 <span className="r-av"><Avatar p={p} size={36} /></span>
                 <span className="r-nick">{p.nick}</span>
-                <span className="r-meta"><Flag cc={p.country} /><TeamTag p={p} />{p.teamRank < 999 ? ` #${p.teamRank} no ranking` : ''}{p.role ? `, ${p.role}` : ''}</span>
+                <span className="r-meta"><Flag cc={p.country} /><TeamTag p={p} />{p.teamRank < 999 ? ` #${p.teamRank} VRS` : ''}{p.role ? `, ${p.role}` : ''}</span>
                 <span className="r-tro">
                   {p.titles.length ? p.titles.map((t) => <Trophy key={t.key} major={t.major} size={16} />) : 'sem títulos'}
                 </span>
@@ -217,7 +217,7 @@ function PlayerModal({ player: p, onClose }) {
         <div className="sheet-head">
           <Avatar p={p} size={72} />
           <div style={{ flex: 1 }}>
-            <div className="p-team">{p.team}{p.teamRank < 999 ? `, #${p.teamRank} no ranking da Valve` : ''}{p.role ? `, ${p.role}` : ''}</div>
+            <div className="p-team">{p.team}{p.teamRank < 999 ? `, #${p.teamRank} no ranking da Valve (VRS)` : ''}{p.role ? `, ${p.role}` : ''}</div>
             <h2 className="p-nick">{p.nick}</h2>
             {!p.custom && <div className="p-flag"><Flag cc={p.country} size={28} />{p.name && <span className="p-name">{p.name}</span>}</div>}
 
