@@ -1,12 +1,29 @@
 import { useCallback, useEffect, useState } from 'react';
 import Board, { SIZE, emptySlots, toSlots, toList, resolve, cleanList } from './Board.jsx';
-import { PLAYERS, SEASON, UPDATED_AT } from './data.js';
+import { PLAYERS, SEASON, UPDATED_AT, EVENTS } from './data.js';
 import { VRS_DATE } from './vrs.js';
 import { RULES, BONUS_TOP1, MAX_SCORE, totalScore } from './scoring.js';
 import { supabase, ONLINE } from './supabase.js';
 import './App.css';
 
 const LOCAL_KEY = 'top20-2026';
+const DEFAULT_LOCK = '2026-12-22T23:59:00-03:00';
+const CHAMPIONS = Object.entries(EVENTS).map(([key, e]) => ({ key, ...e })).reverse();
+
+function Countdown({ lockAt, official }) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => { const t = setInterval(() => setNow(Date.now()), 30000); return () => clearInterval(t); }, []);
+  const ms = new Date(lockAt).getTime() - now;
+  if (official) return <div className="countdown done"><b>Oficial publicado</b><span>veja seus pontos</span></div>;
+  if (ms <= 0) return <div className="countdown done"><b>Palpites fechados</b><span>aguardando a HLTV</span></div>;
+  const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
+  return (
+    <div className="countdown" title={`Fecha em ${new Date(lockAt).toLocaleString('pt-BR')}`}>
+      <b>{d > 0 ? `${d}d ${h}h` : `${h}h ${String(m).padStart(2, '0')}min`}</b>
+      <span>pra fechar os palpites</span>
+    </div>
+  );
+}
 
 function readLocal() {
   try {
@@ -104,22 +121,37 @@ export default function App() {
   const tabs = [['meu', 'Meu palpite'], ['ranking', 'Ranking'], ['regras', 'Pontuação'], ...(isAdmin ? [['admin', 'Admin']] : [])];
 
   return (
+    <>
+      <header className="topbar">
+        <div className="topbar-in">
+          <button className="brand" onClick={() => setTab('meu')} aria-label="Início">
+            <span className="brand-mark" aria-hidden="true">20</span>
+            <span className="brand-name">Top 20 <small>de {SEASON}</small></span>
+          </button>
+          <nav className="tabs" aria-label="Seções">
+            {tabs.map(([k, l]) => <button key={k} className={tab === k ? 'on' : ''} aria-current={tab === k ? 'page' : undefined} onClick={() => setTab(k)}>{l}</button>)}
+          </nav>
+        </div>
+      </header>
+      <div className="subbar">
+        <div className="subbar-in">
+          <Countdown lockAt={settings?.lock_at || DEFAULT_LOCK} official={!!official} />
+          <ul className="ticker" aria-label={`Campeões de ${SEASON}`}>
+            {CHAMPIONS.map((e) => (
+              <li key={e.key} className={e.major ? 'major' : ''}>
+                <span className="tk-ev">{e.name.replace(/ 20\d\d$/, '')}</span>
+                <span className="tk-win">{e.winner}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
     <div className="page">
-      <header className="hero">
+      <section className="intro">
         <h1>Seu Top 20 de {SEASON}</h1>
         <p>Chute os 20 melhores jogadores de CS2 do ano antes da HLTV revelar a lista dela. Quando o ranking oficial sair, cada acerto vira ponto.</p>
-        {ONLINE && settings && (
-          <div className={`lock ${locked ? 'is-locked' : ''}`}>
-            {official ? 'Top 20 oficial publicado: confira sua pontuação'
-              : locked ? 'Palpites travados. Aguardando o ranking oficial'
-              : `Palpites abertos até a HLTV revelar o #20 (fecha ${fmtDate(settings.lock_at)})`}
-          </div>
-        )}
-      </header>
-
-      <nav className="tabs">
-        {tabs.map(([k, l]) => <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{l}</button>)}
-      </nav>
+      </section>
 
       {tab === 'meu' && (
         <>
@@ -156,6 +188,7 @@ export default function App() {
       </footer>
       {toast && <div className="toast">{toast}</div>}
     </div>
+    </>
   );
 }
 

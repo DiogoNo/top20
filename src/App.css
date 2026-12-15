@@ -1,7 +1,7 @@
 /* Top 20 de 2026 — estilo "site de estatística de esports":
    página cinza-clara, faixa escura no topo, painéis brancos com cabeçalho escuro, linhas compactas */
 :root {
-  --page: #e4e8ed; --bar: #2b3540; --bar-2: #36424f; --panel: #ffffff; --row-alt: #f6f8fa;
+  --page: #e2e6eb; --bar: #262f39; --bar-2: #34404d; --bar-3: #1d252e; --panel: #ffffff; --row-alt: #f6f8fa;
   --line: #dde2e8; --ink: #1f2a35; --ink-2: #4b5866; --muted: #7d8996; --link: #3e6aa1;
   --gold: #d99a1e; --gold-soft: #fff6e2; --danger: #c0392b; --ok: #3c9a5f;
   --font: 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -14,18 +14,51 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
-.page { max-width: 720px; margin: 0 auto; padding: 0 0 64px; }
+.page { max-width: 760px; margin: 0 auto; padding: 16px 12px 64px; }
 
-.hero { background: var(--bar); color: #fff; padding: 26px 20px 16px; }
-.hero h1 { font-size: clamp(26px, 6vw, 34px); font-weight: 700; line-height: 1.1; margin: 0 0 8px; letter-spacing: -.01em; }
-.hero p { margin: 0 0 12px; color: #b9c3ce; max-width: 60ch; }
-.lock { display: inline-block; font-size: 13px; font-weight: 700; color: #fff; background: var(--bar-2); padding: 5px 10px; border-radius: 2px; }
-.lock.is-locked { background: #6b4b12; }
-.tabs { display: flex; gap: 2px; background: var(--bar); padding: 0 12px; margin: 0 0 16px; overflow-x: auto; border-top: 1px solid #3a4655; }
-.tabs button { padding: 12px 14px; font-weight: 700; font-size: 14px; color: #aeb9c5; white-space: nowrap; min-height: 44px; border-bottom: 3px solid transparent; }
-.tabs button:hover { color: #fff; }
-.tabs button.on { color: #fff; border-bottom-color: #fff; }
-.page > :not(.hero):not(.tabs) { margin-left: 12px; margin-right: 12px; }
+/* ---------- topo: barra principal ---------- */
+.topbar { background: var(--bar); color: #fff; position: sticky; top: 0; z-index: 30; box-shadow: 0 1px 0 rgba(0,0,0,.25); }
+.topbar-in { max-width: 1100px; margin: 0 auto; display: flex; align-items: stretch; gap: 18px; padding: 0 14px; min-height: 54px; }
+.brand { display: flex; align-items: center; gap: 9px; color: #fff; padding: 6px 0; flex-shrink: 0; }
+.brand-mark {
+  display: grid; place-items: center; width: 32px; height: 32px; border-radius: 3px;
+  background: #fff; color: var(--bar); font-weight: 900; font-size: 16px; letter-spacing: -.04em;
+  box-shadow: inset 0 -3px 0 var(--gold);
+}
+.brand-name { font-weight: 800; font-size: 17px; letter-spacing: -.01em; white-space: nowrap; }
+.brand-name small { font-weight: 400; color: #a9b4c0; font-size: 14px; }
+.tabs { display: flex; align-items: stretch; gap: 0; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { padding: 0 14px; font-weight: 700; font-size: 14px; color: #b3bdc8; white-space: nowrap; min-height: 54px; border-bottom: 3px solid transparent; border-top: 3px solid transparent; }
+.tabs button:hover { color: #fff; background: rgba(255,255,255,.05); }
+.tabs button.on { color: #fff; border-bottom-color: #fff; background: rgba(255,255,255,.07); }
+
+/* ---------- topo: faixa de contagem + campeões ---------- */
+.subbar { background: var(--bar-3); color: #cfd6de; border-bottom: 1px solid #10161c; }
+.subbar-in { max-width: 1100px; margin: 0 auto; display: flex; align-items: stretch; min-height: 44px; }
+.countdown { display: flex; flex-direction: column; justify-content: center; padding: 4px 16px 4px 14px; background: var(--link); color: #fff; flex-shrink: 0; line-height: 1.15; }
+.countdown b { font-size: 15px; font-variant-numeric: tabular-nums; }
+.countdown span { font-size: 11px; color: #dbe6f3; }
+.countdown.done { background: #6b4b12; }
+.ticker { display: flex; list-style: none; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: thin; scrollbar-color: #3a4655 transparent; }
+.ticker { flex: 1; }
+.ticker li { flex: 0 0 auto; min-width: max-content; display: flex; flex-direction: column; justify-content: center; padding: 4px 14px; border-right: 1px solid #2f3a46; white-space: nowrap; line-height: 1.2; }
+.ticker .tk-ev { font-size: 11px; color: #8f9ba8; }
+.ticker .tk-win { font-size: 13px; font-weight: 700; color: #fff; }
+.ticker li.major .tk-win { color: var(--gold); }
+
+/* ---------- introdução ---------- */
+.intro { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--bar); border-radius: 3px; padding: 16px 18px; margin-bottom: 14px; }
+.intro h1 { font-size: clamp(24px, 5vw, 30px); font-weight: 800; line-height: 1.1; margin: 0 0 6px; letter-spacing: -.01em; }
+.intro p { margin: 0; color: var(--ink-2); max-width: 62ch; }
+
+@media (max-width: 640px) {
+  .topbar-in { flex-wrap: wrap; gap: 0; padding: 0; }
+  .brand { padding: 8px 14px; }
+  .tabs { width: 100%; border-top: 1px solid #34404d; }
+  .tabs button { min-height: 44px; flex: 1; }
+}
+
 
 .panel, .card { background: var(--panel); border: 1px solid var(--line); border-radius: 3px; margin-bottom: 14px; }
 .card { padding: 16px; }
