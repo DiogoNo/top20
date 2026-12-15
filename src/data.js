@@ -55,6 +55,11 @@ const TEAM_RESULTS = {
 // Nome do time na VRS -> nome usado aqui
 const TEAM_ALIAS = { 'Natus Vincere': 'NAVI', BETBOOM: 'BetBoom' };
 
+// Logos dos times: coloque o arquivo em public/logos/ e registre aqui, ex.: Falcons: '/logos/falcons.svg'.
+// Use só logos que o time libera (kit de imprensa / autorização). Sem logo, aparece o quadradinho com a cor do time.
+export const TEAM_LOGOS = {
+};
+
 const TEAM_COLORS = {
   PARIVISION: '#38bdf8', FUT: '#fb923c', Legacy: '#4ade80', BetBoom: '#facc15', Nemiga: '#60a5fa', 'The MongolZ': '#f97316', Astralis: '#ef4444',
   Vitality: '#f5d90a', FURIA: '#e9e9e9', Spirit: '#7ea8ff', NAVI: '#ffe14d',
@@ -177,6 +182,7 @@ export const PLAYERS = merged.map((p) => {
     ...p,
     id: p.nick.toLowerCase(),
     color: TEAM_COLORS[p.team] || `hsl(${hue(p.team)} 55% 62%)`,
+    logo: TEAM_LOGOS[p.team],
     titles,
     finals,
     mvps,

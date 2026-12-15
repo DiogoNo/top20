@@ -338,5 +338,10 @@ function Flag({ cc, size = 20 }) {
 // Etiqueta do time com a cor dele (sem logo: logos são marcas dos times)
 function TeamTag({ p }) {
   if (!p.team || p.team === '—') return null;
-  return <span className="team-tag" style={{ '--team': p.color }}>{p.team}</span>;
+  return (
+    <span className={`team-tag ${p.logo ? 'has-logo' : ''}`} style={{ '--team': p.color }}>
+      {p.logo && <img className="team-logo" src={p.logo} alt="" width="16" height="16" loading="lazy" />}
+      {p.team}
+    </span>
+  );
 }

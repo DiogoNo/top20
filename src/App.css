@@ -223,3 +223,6 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .r-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
 .p-flag { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
 .player .sheet-head .team-tag { color: #fff; }
+
+.team-tag.has-logo::before { display: none; }
+.team-logo { width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; }
