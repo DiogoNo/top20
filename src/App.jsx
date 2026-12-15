@@ -125,9 +125,14 @@ export default function App() {
         <>
           {ONLINE && <AuthBar session={session} profile={profile} flash={flash} />}
           {myScore !== null && <div className="scorecard"><b>{myScore}</b><span>de {MAX_SCORE} pontos possíveis</span></div>}
-          <div className="progress"><div style={{ width: `${(filled / SIZE) * 100}%` }} /></div>
-          <div className="progress-label">{filled}/{SIZE} escolhidos</div>
-          <Board slots={slots} setSlots={setSlots} locked={ONLINE && locked} official={official} />
+          <section className="panel">
+            <div className="panel-head">
+              <span>Seu ranking</span>
+              <span className="panel-meta">{filled}/{SIZE} escolhidos</span>
+            </div>
+            <div className="progress"><div style={{ width: `${(filled / SIZE) * 100}%` }} /></div>
+            <Board slots={slots} setSlots={setSlots} locked={ONLINE && locked} official={official} />
+          </section>
           <div className="actions">
             {ONLINE && session && !locked && (
               <button className="btn primary" onClick={savePicks} disabled={saving || !dirty}>

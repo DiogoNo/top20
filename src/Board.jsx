@@ -6,7 +6,7 @@ import {
   SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { PLAYERS, SEASON, flag } from './data.js';
+import { PLAYERS, SEASON } from './data.js';
 import { pointsFor, BONUS_TOP1 } from './scoring.js';
 
 export const SIZE = 20;
@@ -111,8 +111,8 @@ function Slot({ id, rank, player, locked, result, onPick, onView, onRemove }) {
         <>
           <Avatar p={player} size={40} />
           <button className="who" onClick={() => onView(player)} style={{ '--team': player.color }}>
-            <span className="nick">{player.custom ? player.nick : <>{flag(player.country)} {player.nick}</>}</span>
-            <span className="team">{player.team}</span>
+            <span className="nick">{player.nick}</span>
+            <span className="team"><Flag cc={player.country} /><TeamTag p={player} /></span>
           </button>
           <div className="badges">
             {player.titles.length > 0 && (
@@ -182,8 +182,8 @@ function Picker({ rank, used, onChoose, onClose }) {
             <li key={p.id}>
               <button onClick={() => onChoose(p.id)} style={{ '--team': p.color }}>
                 <span className="r-av"><Avatar p={p} size={36} /></span>
-                <span className="r-nick">{flag(p.country)} {p.nick}</span>
-                <span className="r-meta">{p.team}{p.teamRank < 999 ? ` (#${p.teamRank})` : ''}{p.role ? `, ${p.role}` : ''}</span>
+                <span className="r-nick">{p.nick}</span>
+                <span className="r-meta"><Flag cc={p.country} /><TeamTag p={p} />{p.teamRank < 999 ? ` #${p.teamRank} no ranking` : ''}{p.role ? `, ${p.role}` : ''}</span>
                 <span className="r-tro">
                   {p.titles.length ? p.titles.map((t) => <Trophy key={t.key} major={t.major} size={16} />) : 'sem títulos'}
                 </span>
@@ -218,8 +218,9 @@ function PlayerModal({ player: p, onClose }) {
           <Avatar p={p} size={72} />
           <div style={{ flex: 1 }}>
             <div className="p-team">{p.team}{p.teamRank < 999 ? `, #${p.teamRank} no ranking da Valve` : ''}{p.role ? `, ${p.role}` : ''}</div>
-            <h2 className="p-nick">{p.custom ? p.nick : <>{flag(p.country)} {p.nick}</>}</h2>
-            {p.name && <div className="p-name">{p.name}</div>}
+            <h2 className="p-nick">{p.nick}</h2>
+            {!p.custom && <div className="p-flag"><Flag cc={p.country} size={28} />{p.name && <span className="p-name">{p.name}</span>}</div>}
+
           </div>
           <button className="icon" onClick={onClose} aria-label="Fechar">✕</button>
         </div>
@@ -312,4 +313,30 @@ function Medal() {
       <path d="M16 15l1.5 3 3.3.4-2.4 2.3.6 3.3-3-1.6-3 1.6.6-3.3-2.4-2.3 3.3-.4z" fill="#fff8dc" />
     </svg>
   );
+}
+
+// Bandeira em imagem (emoji de bandeira não aparece no Windows). Fonte: flagcdn.com
+function Flag({ cc, size = 20 }) {
+  const [broken, setBroken] = useState(false);
+  if (!cc || broken) return null;
+  const code = cc.toLowerCase();
+  return (
+    <img
+      className="flag"
+      src={`https://flagcdn.com/w40/${code}.png`}
+      srcSet={`https://flagcdn.com/w80/${code}.png 2x`}
+      width={size}
+      height={Math.round(size * 0.75)}
+      alt={cc}
+      title={cc}
+      loading="lazy"
+      onError={() => setBroken(true)}
+    />
+  );
+}
+
+// Etiqueta do time com a cor dele (sem logo: logos são marcas dos times)
+function TeamTag({ p }) {
+  if (!p.team || p.team === '—') return null;
+  return <span className="team-tag" style={{ '--team': p.color }}>{p.team}</span>;
 }
