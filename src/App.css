@@ -226,3 +226,14 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
 .team-tag.has-logo::before { display: none; }
 .team-logo { width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; }
+
+/* avatar ilustrado + selo da função */
+.avatar.ill { position: relative; overflow: visible; background: none; box-shadow: none; }
+.avatar.ill > svg { border-radius: 50%; box-shadow: 0 0 0 2px #fff, 0 0 0 3px color-mix(in srgb, var(--team) 70%, var(--ink)); }
+.role-badge {
+  position: absolute; right: -4px; bottom: -3px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--bar); color: #fff; box-shadow: 0 0 0 2px #fff;
+}
+.role-badge.r-awp { background: #b03a2e; }
+.role-badge.r-igl { background: var(--gold); }
+.role-badge.r-rifler { background: var(--link); }

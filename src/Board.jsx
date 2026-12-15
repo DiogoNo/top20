@@ -273,12 +273,69 @@ function PlayerModal({ player: p, onClose }) {
   );
 }
 
+// Avatar ilustrado e genérico (não retrata ninguém): boneco com headset na cor do time
+// + selo da função. Se houver p.photo (foto com direito de uso), ela entra no lugar.
+const ROLE_LABEL = { AWP: 'AWP', IGL: 'Capitão (IGL)', Rifler: 'Rifler' };
 function Avatar({ p, size }) {
   const [broken, setBroken] = useState(false);
-  const initials = p.nick.replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase() || '?';
+  if (p.photo && !broken) {
+    return (
+      <span className="avatar" style={{ '--team': p.color, width: size, height: size }}>
+        <img src={p.photo} alt={p.nick} onError={() => setBroken(true)} />
+      </span>
+    );
+  }
+  const uid = `av-${p.id}-${size}`.replace(/[^a-z0-9-]/gi, '');
   return (
-    <span className="avatar" style={{ '--team': p.color, width: size, height: size, fontSize: size * 0.38 }}>
-      {p.photo && !broken ? <img src={p.photo} alt={p.nick} onError={() => setBroken(true)} /> : initials}
+    <span className="avatar ill" style={{ '--team': p.color, width: size, height: size }} title={p.role ? ROLE_LABEL[p.role] : undefined}>
+      <svg viewBox="0 0 64 64" width={size} height={size} aria-hidden="true">
+        <defs>
+          <linearGradient id={`${uid}-bg`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#ffffff" stopOpacity=".35" />
+            <stop offset="1" stopColor="#000000" stopOpacity=".18" />
+          </linearGradient>
+          <clipPath id={`${uid}-c`}><circle cx="32" cy="32" r="32" /></clipPath>
+        </defs>
+        <g clipPath={`url(#${uid}-c)`}>
+          <rect width="64" height="64" fill="var(--team)" />
+          <rect width="64" height="64" fill={`url(#${uid}-bg)`} />
+          {/* ombros / camisa */}
+          <path d="M8 64c2-13 11-20 24-20s22 7 24 20z" fill="#1f2a35" />
+          <path d="M24 46l8 7 8-7" fill="none" stroke="var(--team)" strokeWidth="3" strokeLinejoin="round" />
+          {/* pescoço e cabeça */}
+          <rect x="27" y="36" width="10" height="9" rx="3" fill="#2b3540" />
+          <circle cx="32" cy="27" r="11" fill="#2b3540" />
+          {/* headset */}
+          <path d="M19 28a13 13 0 0 1 26 0" fill="none" stroke="#0f151b" strokeWidth="3.2" strokeLinecap="round" />
+          <rect x="16.5" y="25" width="6" height="9" rx="2.5" fill="#0f151b" />
+          <rect x="41.5" y="25" width="6" height="9" rx="2.5" fill="#0f151b" />
+          <path d="M20 33q0 6 8 6" fill="none" stroke="#0f151b" strokeWidth="2" strokeLinecap="round" />
+          <circle cx="28.5" cy="39" r="1.8" fill="#0f151b" />
+        </g>
+      </svg>
+      {p.role && <RoleBadge role={p.role} size={Math.max(14, Math.round(size * 0.42))} />}
+    </span>
+  );
+}
+
+function RoleBadge({ role, size }) {
+  return (
+    <span className={`role-badge r-${role.toLowerCase()}`} style={{ width: size, height: size }} aria-label={ROLE_LABEL[role]}>
+      <svg viewBox="0 0 20 20" width={size - 4} height={size - 4} aria-hidden="true">
+        {role === 'AWP' && (
+          <g fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+            <circle cx="10" cy="10" r="6" />
+            <path d="M10 1v5M10 14v5M1 10h5M14 10h5" />
+          </g>
+        )}
+        {role === 'IGL' && (
+          <g fill="currentColor">
+            <path d="M5 2h2v16H5z" />
+            <path d="M7 3h9l-2.5 3.5L16 10H7z" />
+          </g>
+        )}
+        {role === 'Rifler' && <path d="M11 1L3 11h6l-1 8 8-10h-6z" fill="currentColor" />}
+      </svg>
     </span>
   );
 }
