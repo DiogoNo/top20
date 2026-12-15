@@ -87,7 +87,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .scorecard span { color: var(--muted); }
 
 .list { list-style: none; margin: 0; padding: 0; }
-.slot { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 10px 6px 0; background: var(--panel); border-top: 1px solid var(--line); cursor: grab; user-select: none; -webkit-user-select: none; touch-action: manipulation; -webkit-touch-callout: none; }
+.slot { display: flex; align-items: center; gap: 14px; min-height: 84px; padding: 8px 10px 8px 0; background: var(--panel); border-top: 1px solid var(--line); cursor: grab; user-select: none; -webkit-user-select: none; touch-action: manipulation; -webkit-touch-callout: none; }
 .slot:first-child { border-top: 0; }
 .slot:nth-child(even) { background: var(--row-alt); }
 .slot:hover { background: #eef2f6; }
@@ -103,12 +103,31 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .empty:hover { background: #e9f0f8; }
 .empty small { color: var(--muted); font-weight: 400; margin-left: 8px; font-size: 12px; }
 .empty.off { color: var(--muted); }
-.avatar { flex-shrink: 0; border-radius: 50%; display: inline-grid; place-items: center; overflow: hidden; background: color-mix(in srgb, var(--team) 45%, #fff); color: var(--ink); font-weight: 700; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--team) 75%, var(--ink)); }
-.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.avatar { width: var(--size); height: var(--size); flex-shrink: 0; border-radius: 50%; display: inline-grid; place-items: center; overflow: hidden; background: color-mix(in srgb, var(--team) 45%, #fff); color: var(--ink); font-weight: 700; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--team) 75%, var(--ink)); }
+.avatar img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.avatar.photo { display: block; position: relative; overflow: visible; box-shadow: none; background: none; }
+/* display:block + tamanho fixo: sem isso foto vertical (recorte em PNG) estica o avatar */
+.avatar.photo img { display: block; border-radius: 50%; background: color-mix(in srgb, var(--team) 45%, #fff); box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--team); }
 .who { flex: 1; text-align: left; display: flex; flex-direction: column; padding: 2px 0; }
 .who:hover .nick { color: var(--link); }
-.nick { font-weight: 700; font-size: 16px; line-height: 1.2; }
+.nick { font-weight: 700; font-size: 18px; line-height: 1.2; }
 .team { font-size: 12px; color: var(--muted); }
+.line3 { font-size: 12px; color: var(--muted); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat-line { display: flex; gap: 10px; white-space: nowrap; overflow: hidden; }
+.stat-line .st { flex-shrink: 0; }
+.stat-line .st b { color: var(--ink); font-variant-numeric: tabular-nums; margin-right: 3px; }
+/* bom / ruim, como a HLTV */
+.st.good b, .stats .good b { color: #1d8a3a; }
+.st.bad b, .stats .bad b { color: #c2372b; }
+.no-st { color: #9aa4b2; font-style: italic; }
+.team .age { font-size: 12px; color: var(--muted); white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.team .team-tag { flex-shrink: 0; }
+.role-age-m { display: none; color: var(--muted); white-space: nowrap; }
+.no-stats { margin: 0 14px 10px !important; font-size: 13px; }
+.r-st { grid-area: s; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.stats-src { margin: -4px 14px 10px; font-size: 11px; color: var(--muted); }
+.stats-src a { color: inherit; text-decoration: underline; }
+.stats b { font-variant-numeric: tabular-nums; }
 .nick, .team { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .badges { display: flex; justify-content: flex-end; }
 .trophies { display: inline-flex; align-items: center; white-space: nowrap; }
@@ -145,7 +164,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .search:focus { outline: none; border-color: var(--link); }
 .results { list-style: none; padding: 0; margin: 8px 14px 0; }
 .results li + li { border-top: 1px solid var(--line); }
-.results button { width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: 'a n t' 'a m t'; column-gap: 10px; text-align: left; padding: 8px 4px; }
+.results button { width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: 'a n t' 'a m t' 'a s t'; column-gap: 10px; text-align: left; padding: 8px 4px; }
 .results button:hover { background: #eef2f6; }
 .r-av { grid-area: a; align-self: center; }
 .r-nick { grid-area: n; font-weight: 700; }
@@ -154,13 +173,17 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .results .custom { display: block; color: var(--link); font-weight: 700; }
 .none { color: var(--muted); padding: 12px; text-align: center; }
 
-.player .p-team { font-size: 12px; color: #c3ccd6; }
+.player .p-team { font-size: 12px; color: #c3ccd6; display: flex; align-items: center; gap: 7px; }
+.player .p-team b { color: #fff; }
 .p-nick { font-size: 24px !important; }
 .p-name { color: #c3ccd6; font-size: 13px; }
-.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); margin: 14px 14px 10px; }
+.p-bio { color: #c3ccd6; font-size: 12px; margin-top: 2px; }
+.p-source { margin: 14px; font-size: 11px; color: var(--muted); }
+.p-source a { color: inherit; text-decoration: underline; }
+.stats { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); border: 1px solid var(--line); margin: 14px 14px 10px; }
 .stats div { padding: 10px; text-align: center; }
 .stats div + div { border-left: 1px solid var(--line); }
-.stats b { display: block; font-size: 26px; line-height: 1.1; }
+.stats b { display: block; font-size: 22px; line-height: 1.1; }
 .stats span { font-size: 12px; color: var(--muted); }
 .highlight { background: var(--gold-soft); border-left: 3px solid var(--gold); padding: 8px 10px; margin: 0 14px 8px; font-size: 14px; }
 .player h3 { font-size: 13px; font-weight: 700; color: #fff; background: var(--bar-2); padding: 7px 10px; margin: 16px 14px 0; }
@@ -209,6 +232,14 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
 @media (max-width: 480px) {
   .rank { flex-basis: 44px; font-size: 15px; }
+  .slot { gap: 10px; min-height: 72px; }
+  .slot .avatar { --size: 52px !important; }
+  .line3 .st.wide { display: none; }
+  .team .age { display: none; }
+  .role-age-m { display: inline; }
+  .role-age-m .anos { display: none; }
+  .line3 .st .lbl { display: none; }
+  .line3.stat-line { gap: 7px; }
   .trophies .trophy:nth-of-type(n+4) { display: none; }
   .trophies .more { display: inline; }
   .pts:not(.got) { display: none; }
@@ -219,21 +250,28 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .team { display: flex; align-items: center; gap: 6px; margin-top: 3px; }
 .flag { display: inline-block; flex-shrink: 0; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); object-fit: cover; }
 .team-tag { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.team-tag::before { content: ''; width: 8px; height: 8px; border-radius: 2px; background: var(--team); box-shadow: 0 0 0 1px rgba(0,0,0,.15); flex-shrink: 0; }
 .r-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
 .p-flag { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
 .player .sheet-head .team-tag { color: #fff; }
 
-.team-tag.has-logo::before { display: none; }
-.team-logo { width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; }
+.team-logo { width: var(--logo, 16px); height: var(--logo, 16px); object-fit: contain; flex-shrink: 0; }
+/* logo que só existe com o nome escrito: mais largo pra dar pra ler */
+.team-logo.wide { width: auto; max-width: calc(var(--logo, 16px) * 3.2); }
+/* escudo genérico na cor do time */
+.team-logo.generic path { fill: var(--team); stroke: rgba(31, 42, 53, .45); stroke-width: 1; }
+.team-logo.generic path.inner { fill: #fff; fill-opacity: .35; stroke: none; }
+.team-logo.generic.on-dark path { stroke: rgba(255, 255, 255, .55); }
 
 /* avatar ilustrado + selo da função */
-.avatar.ill { position: relative; overflow: visible; background: none; box-shadow: none; }
-.avatar.ill > svg { border-radius: 50%; box-shadow: 0 0 0 2px #fff, 0 0 0 3px #c9d1da; }
+.avatar.ill { display: block; position: relative; overflow: visible; background: none; box-shadow: none; }
+.avatar.ill > svg { display: block; width: 100%; height: 100%; border-radius: 50%; box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--team); }
 .role-badge {
   position: absolute; right: -4px; bottom: -3px; display: grid; place-items: center;
   border-radius: 50%; background: var(--bar); color: #fff; box-shadow: 0 0 0 2px #fff;
+  width: max(14px, calc(var(--size) * .36)); height: max(14px, calc(var(--size) * .36));
 }
+.role-badge svg { width: 72%; height: 72%; }
 .role-badge.r-awp { background: #b03a2e; }
 .role-badge.r-igl { background: var(--gold); }
 .role-badge.r-rifler { background: var(--link); }
+@media (max-width: 400px) { .line3 .st.kd { display: none; } }

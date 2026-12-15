@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "liquipedia": "node scripts/liquipedia.mjs",
+    "hltv-stats": "node scripts/hltv-stats.mjs",
+    "liquipedia-logos": "node scripts/liquipedia-logos.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
