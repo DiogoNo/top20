@@ -1,0 +1,301 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  DndContext, closestCenter, KeyboardSensor, PointerSensor, TouchSensor, useSensor, useSensors,
+} from '@dnd-kit/core';
+import {
+  SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy,
+} from '@dnd-kit/sortable';
+import { CSS } from '@dnd-kit/utilities';
+import { PLAYERS, SEASON, flag } from './data.js';
+import { pointsFor, BONUS_TOP1 } from './scoring.js';
+
+export const SIZE = 20;
+const byId = Object.fromEntries(PLAYERS.map((p) => [p.id, p]));
+
+export const emptySlots = () => Array.from({ length: SIZE }, (_, i) => ({ slot: `s${i}`, pid: null }));
+export const toSlots = (list) => emptySlots().map((s, i) => ({ ...s, pid: list?.[i] || null }));
+export const toList = (slots) => slots.map((s) => s.pid || '');
+
+// pid pode ser um id da base ou "custom:Nome"
+export const resolve = (pid) => {
+  if (!pid) return null;
+  if (pid.startsWith('custom:')) {
+    const nick = pid.slice(7);
+    return { id: pid, nick, custom: true, team: '—', titles: [], finals: [], mvps: [], majors: 0, color: '#9aa4b2', teamRank: 999 };
+  }
+  return byId[pid] || null;
+};
+
+// Editor dos 20 campos. locked = só leitura; official = lista oficial pra mostrar pontos ganhos
+export default function Board({ slots, setSlots, locked = false, official = null }) {
+  const [picking, setPicking] = useState(null);
+  const [viewing, setViewing] = useState(null);
+
+  const sensors = useSensors(
+    useSensor(PointerSensor, { activationConstraint: { distance: 6 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 120, tolerance: 8 } }),
+    useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
+  );
+  const used = new Set(slots.map((s) => s.pid).filter(Boolean));
+
+  const onDragEnd = ({ active, over }) => {
+    if (locked || !over || active.id === over.id) return;
+    setSlots((prev) => {
+      const from = prev.findIndex((s) => s.slot === active.id);
+      const to = prev.findIndex((s) => s.slot === over.id);
+      return arrayMove(prev, from, to);
+    });
+  };
+  const choose = (pid) => {
+    setSlots((prev) => prev.map((s, i) => (i === picking ? { ...s, pid } : s)));
+    setPicking(null);
+  };
+  const remove = (i) => setSlots((prev) => prev.map((s, j) => (j === i ? { ...s, pid: null } : s)));
+
+  return (
+    <>
+      <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
+        <SortableContext items={slots.map((s) => s.slot)} strategy={verticalListSortingStrategy}>
+          <ol className="list">
+            {slots.map((s, i) => (
+              <Slot
+                key={s.slot}
+                id={s.slot}
+                rank={i + 1}
+                player={resolve(s.pid)}
+                locked={locked}
+                result={official ? pointsFor(i + 1, s.pid, official) : null}
+                onPick={() => setPicking(i)}
+                onView={(p) => setViewing(p)}
+                onRemove={() => remove(i)}
+              />
+            ))}
+          </ol>
+        </SortableContext>
+      </DndContext>
+      {picking !== null && <Picker rank={picking + 1} used={used} onChoose={choose} onClose={() => setPicking(null)} />}
+      {viewing && <PlayerModal player={viewing} onClose={() => setViewing(null)} />}
+    </>
+  );
+}
+
+function Slot({ id, rank, player, locked, result, onPick, onView, onRemove }) {
+  const { attributes, listeners, setNodeRef, transform, transition, isDragging } = useSortable({ id, disabled: locked });
+  const style = { transform: CSS.Transform.toString(transform), transition };
+  const tier = rank <= 1 ? 'gold' : rank <= 3 ? 'top3' : rank <= 10 ? 'top10' : '';
+  const worth = 10 + (rank === 1 ? BONUS_TOP1 : 0);
+
+  return (
+    <li ref={setNodeRef} style={style} className={`slot ${tier} ${isDragging ? 'dragging' : ''} ${player ? 'filled' : ''} ${locked ? 'locked' : ''}`}>
+      <button className="handle" aria-label={`Arrastar posição ${rank}`} {...attributes} {...listeners}>
+        <span className="rank">#{rank}</span>
+        {!locked && <span className="grip">⋮⋮</span>}
+      </button>
+
+      {player ? (
+        <>
+          <Avatar p={player} size={40} />
+          <button className="who" onClick={() => onView(player)} style={{ '--team': player.color }}>
+            <span className="nick">{player.custom ? player.nick : <>{flag(player.country)} {player.nick}</>}</span>
+            <span className="team">{player.team}</span>
+          </button>
+          <div className="badges">
+            {player.titles.length > 0 && (
+              <span className="trophies" title={player.titles.map((t) => t.name).join('\n')}>
+                {[...player.titles].sort((a, b) => b.major - a.major).slice(0, 3).map((t) => <Trophy key={t.key} major={t.major} size={18} />)}
+                {player.titles.length > 3 && <small>+{player.titles.length - 3}</small>}
+              </span>
+            )}
+          </div>
+          {result ? (
+            <span className={`pts got d${result.dist ?? 'x'}`} title={result.dist === null ? 'Fora do Top 20 oficial' : result.dist === 0 ? 'Cravou!' : `Errou por ${result.dist}`}>
+              +{result.pts}
+            </span>
+          ) : (
+            <span className="pts" title={`Cravando essa posição você ganha ${worth} pontos`}>vale {worth}</span>
+          )}
+          {!locked && <button className="icon" onClick={onPick} aria-label="Trocar jogador" title="Trocar">⇄</button>}
+          {!locked && <button className="icon" onClick={onRemove} aria-label="Remover jogador" title="Remover">✕</button>}
+        </>
+      ) : locked ? (
+        <span className="empty off">—</span>
+      ) : (
+        <button className="empty" onClick={onPick}>+ Escolher jogador <small>vale até {worth} pts</small></button>
+      )}
+    </li>
+  );
+}
+
+const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+function Picker({ rank, used, onChoose, onClose }) {
+  const [q, setQ] = useState('');
+  const inputRef = useRef(null);
+  useEffect(() => { inputRef.current?.focus(); }, []);
+  useEffect(() => {
+    const onKey = (e) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
+  const results = useMemo(() => {
+    const n = norm(q.trim());
+    return PLAYERS
+      .filter((p) => !used.has(p.id))
+      .filter((p) => !n || norm(p.nick).includes(n) || norm(p.name || '').includes(n) || norm(p.team).includes(n))
+      .sort((a, b) => b.majors - a.majors || b.titles.length - a.titles.length || a.teamRank - b.teamRank || a.nick.localeCompare(b.nick));
+  }, [q, used]);
+
+  const exact = PLAYERS.some((p) => norm(p.nick) === norm(q.trim()));
+
+  return (
+    <div className="overlay" onClick={onClose}>
+      <div className="sheet" onClick={(e) => e.stopPropagation()}>
+        <div className="sheet-head">
+          <h2>Quem é o seu #{rank}?</h2>
+          <button className="icon" onClick={onClose} aria-label="Fechar">✕</button>
+        </div>
+        <input
+          ref={inputRef}
+          className="search"
+          placeholder="Digite o nick, nome ou time…"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          onKeyDown={(e) => { if (e.key === 'Enter' && results[0]) onChoose(results[0].id); }}
+        />
+        <ul className="results">
+          {results.map((p) => (
+            <li key={p.id}>
+              <button onClick={() => onChoose(p.id)} style={{ '--team': p.color }}>
+                <span className="r-av"><Avatar p={p} size={36} /></span>
+                <span className="r-nick">{flag(p.country)} {p.nick}</span>
+                <span className="r-meta">{p.team}{p.teamRank < 999 ? ` (#${p.teamRank})` : ''}{p.role ? ` · ${p.role}` : ''}</span>
+                <span className="r-tro">
+                  {p.titles.length ? p.titles.map((t) => <Trophy key={t.key} major={t.major} size={16} />) : 'sem títulos'}
+                </span>
+              </button>
+            </li>
+          ))}
+          {q.trim() && !exact && !used.has(`custom:${q.trim()}`) && (
+            <li>
+              <button className="custom" onClick={() => onChoose(`custom:${q.trim()}`)}>
+                + Adicionar “{q.trim()}” (fora da base)
+              </button>
+            </li>
+          )}
+          {!results.length && !q.trim() && <li className="none">Todos os jogadores da base já estão na sua lista.</li>}
+        </ul>
+      </div>
+    </div>
+  );
+}
+
+function PlayerModal({ player: p, onClose }) {
+  useEffect(() => {
+    const onKey = (e) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
+  return (
+    <div className="overlay" onClick={onClose}>
+      <div className="sheet player" onClick={(e) => e.stopPropagation()} style={{ '--team': p.color }}>
+        <div className="sheet-head">
+          <Avatar p={p} size={72} />
+          <div style={{ flex: 1 }}>
+            <div className="p-team">{p.team}{p.teamRank < 999 ? ` · #${p.teamRank} no ranking da Valve` : ''}{p.role ? ` · ${p.role}` : ''}</div>
+            <h2 className="p-nick">{p.custom ? p.nick : <>{flag(p.country)} {p.nick}</>}</h2>
+            {p.name && <div className="p-name">{p.name}</div>}
+          </div>
+          <button className="icon" onClick={onClose} aria-label="Fechar">✕</button>
+        </div>
+
+        {p.custom ? (
+          <p className="muted">Esse jogador não está na base, então não temos o histórico dele.</p>
+        ) : (
+          <>
+            <div className="stats">
+              <div><b>{p.titles.length}</b><span>títulos em {SEASON}</span></div>
+              <div><b>{p.majors}</b><span>Major{p.majors === 1 ? '' : 's'}</span></div>
+              <div><b>{p.mvps.length}</b><span>MVP{p.mvps.length === 1 ? '' : 's'}</span></div>
+            </div>
+            {p.highlight && <p className="highlight">★ {p.highlight}</p>}
+
+            <h3>🏆 Troféus em {SEASON}</h3>
+            {p.titles.length ? (
+              <ul className="timeline">
+                {p.titles.map((t) => (
+                  <li key={t.key} className={t.major ? 'is-major' : ''}>
+                    <span className="t-ico"><Trophy major={t.major} size={30} /></span>
+                    <span className="t-date">{t.date}</span>
+                    <span className="t-name">{t.name}{t.major && <em>MAJOR</em>}</span>
+                    {t.runnerUp && <span className="t-vs">final vs {t.runnerUp}</span>}
+                  </li>
+                ))}
+              </ul>
+            ) : <p className="muted">Não levantou nenhum troféu grande em {SEASON}.</p>}
+
+            {p.mvps.length > 0 && (
+              <>
+                <h3>⭐ MVP</h3>
+                <ul className="chips">{p.mvps.map((m) => <li key={m.key}><Medal /> {m.name}</li>)}</ul>
+              </>
+            )}
+
+            {(p.finals.length > 0 || p.note) && (
+              <>
+                <h3>🥈 Bateu na trave</h3>
+                <ul className="chips silver">
+                  {p.finals.map((f) => <li key={f.key}>{f.name} <small>(perdeu p/ {f.winner})</small></li>)}
+                  {p.note && <li>{p.note}</li>}
+                </ul>
+              </>
+            )}
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function Avatar({ p, size }) {
+  const [broken, setBroken] = useState(false);
+  const initials = p.nick.replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase() || '?';
+  return (
+    <span className="avatar" style={{ '--team': p.color, width: size, height: size, fontSize: size * 0.38 }}>
+      {p.photo && !broken ? <img src={p.photo} alt={p.nick} onError={() => setBroken(true)} /> : initials}
+    </span>
+  );
+}
+
+// Ícones de troféu desenhados à mão (genéricos, sem reproduzir troféus reais)
+function Trophy({ major, size = 20 }) {
+  const c1 = major ? '#ffd75e' : '#d6dde6';
+  const c2 = major ? '#c8901a' : '#8b97a6';
+  const id = major ? 'gm' : 'gs';
+  return (
+    <svg className="trophy" width={size} height={size} viewBox="0 0 32 32" aria-label={major ? 'Major' : 'Título'}>
+      <defs>
+        <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor={c1} /><stop offset="1" stopColor={c2} />
+        </linearGradient>
+      </defs>
+      <path d="M9 4h14v7a7 7 0 0 1-14 0z" fill={`url(#${id})`} />
+      <path d="M9 6H5v3a5 5 0 0 0 5 5M23 6h4v3a5 5 0 0 1-5 5" fill="none" stroke={c2} strokeWidth="2" />
+      <rect x="14" y="17" width="4" height="5" fill={c2} />
+      <rect x="10" y="22" width="12" height="3" rx="1" fill={`url(#${id})`} />
+      <rect x="8" y="25" width="16" height="3" rx="1" fill={c2} />
+      {major && <path d="M16 6.5l1.4 2.9 3.1.4-2.3 2.2.6 3.1-2.8-1.5-2.8 1.5.6-3.1-2.3-2.2 3.1-.4z" fill="#fff8dc" />}
+    </svg>
+  );
+}
+
+function Medal() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 32 32" style={{ verticalAlign: '-3px' }} aria-hidden="true">
+      <path d="M9 2h5l3 9h-5zM23 2h-5l-3 9h5z" fill="#ff8a1f" />
+      <circle cx="16" cy="20" r="9" fill="#ffd75e" stroke="#c8901a" strokeWidth="2" />
+      <path d="M16 15l1.5 3 3.3.4-2.4 2.3.6 3.3-3-1.6-3 1.6.6-3.3-2.4-2.3 3.3-.4z" fill="#fff8dc" />
+    </svg>
+  );
+}

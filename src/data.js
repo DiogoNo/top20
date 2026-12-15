@@ -1,0 +1,157 @@
+import { VRS_TEAMS } from './vrs.js';
+
+// Base de dados da temporada 2026 de CS2 (atualizada em 14/12/2026).
+// Para editar: adicione/remova jogadores em PLAYERS e títulos em EVENTS.
+
+export const SEASON = 2026;
+export const UPDATED_AT = '14/12/2026';
+
+// Principais torneios de 2026 (S-tier / grandes eventos)
+export const EVENTS = {
+  bountyWinter: { name: 'BLAST Bounty Winter 2026', date: 'jan', winner: 'PARIVISION', runnerUp: 'Falcons' },
+  krakow: { name: 'IEM Kraków 2026', date: 'fev', winner: 'Vitality' },
+  cluj: { name: 'PGL Cluj-Napoca 2026', date: 'fev', winner: 'Vitality', runnerUp: 'PARIVISION' },
+  epl23: { name: 'ESL Pro League S23', date: 'mar', winner: 'NAVI' },
+  openSpring: { name: 'BLAST Open Spring 2026', date: 'mar', winner: 'Vitality', runnerUp: 'NAVI' },
+  pglBucharestApr: { name: 'PGL Bucharest 2026', date: 'abr', winner: 'FUT', runnerUp: 'Astralis' },
+  rio: { name: 'IEM Rio 2026', date: 'abr', winner: 'Vitality', runnerUp: 'Spirit' },
+  rivalsSpring: { name: 'BLAST Rivals Spring 2026', date: 'mai', winner: 'Vitality', runnerUp: 'NAVI' },
+  astana: { name: 'PGL Astana 2026', date: 'mai', winner: 'Spirit' },
+  atlanta: { name: 'IEM Atlanta 2026', date: 'mai', winner: 'NAVI' },
+  cac: { name: 'CS Asia Championships 2026', date: 'mai', winner: 'Legacy' },
+  cologne: { name: 'IEM Cologne Major 2026', date: 'jun', winner: 'Falcons', runnerUp: 'FURIA', major: true },
+  bountySummer: { name: 'BLAST Bounty Summer 2026', date: 'ago', winner: 'MOUZ', runnerUp: 'Spirit' },
+  ewc: { name: 'Esports World Cup 2026', date: 'ago', winner: 'Spirit', runnerUp: 'FUT' },
+  openFall: { name: 'BLAST Open Fall 2026', date: 'set', winner: 'Spirit', runnerUp: 'MOUZ' },
+  starseries: { name: 'StarLadder StarSeries Fall 2026', date: 'set', winner: 'Vitality', runnerUp: 'Aurora' },
+  epl24: { name: 'ESL Pro League S24', date: 'out', winner: 'Vitality', runnerUp: 'MOUZ' },
+  thunderpick: { name: 'Thunderpick World Championship 2026', date: 'out', winner: 'FURIA', runnerUp: 'BetBoom' },
+  pglMasters: { name: 'PGL Masters Bucharest 2026', date: 'out', winner: 'FURIA', runnerUp: 'Nemiga' },
+  beijing: { name: 'IEM Beijing 2026', date: 'nov', winner: 'MOUZ', runnerUp: 'The MongolZ' },
+  rivalsHK: { name: 'BLAST Rivals Hong Kong 2026', date: 'nov', winner: 'FURIA', runnerUp: 'Spirit' },
+  singapore: { name: 'PGL Major Singapore 2026', date: 'dez', winner: 'FURIA', runnerUp: 'NAVI', major: true },
+};
+
+// Títulos/vices por time (aplicados a todos os jogadores do time, salvo exceções no jogador)
+const TEAM_RESULTS = {
+  Vitality: { titles: ['krakow', 'cluj', 'openSpring', 'rio', 'rivalsSpring', 'starseries', 'epl24'], finals: [] },
+  FURIA: { titles: ['thunderpick', 'pglMasters', 'rivalsHK', 'singapore'], finals: ['cologne'] },
+  Spirit: { titles: ['astana', 'ewc', 'openFall'], finals: ['rio', 'bountySummer', 'rivalsHK'] },
+  NAVI: { titles: ['epl23', 'atlanta'], finals: ['openSpring', 'rivalsSpring', 'singapore'] },
+  MOUZ: { titles: ['bountySummer', 'beijing'], finals: ['openFall', 'epl24'] },
+  Falcons: { titles: ['cologne'], finals: ['bountyWinter'] },
+  G2: { titles: [], finals: [], note: 'Semifinal no PGL Major Singapore' },
+  Aurora: { titles: [], finals: ['starseries'], note: '3º lugar na ESL Pro League S24' },
+  FaZe: { titles: [], finals: [], note: 'Top 4 no BLAST Bounty Summer' },
+  PARIVISION: { titles: ['bountyWinter'], finals: ['cluj'] },
+  FUT: { titles: ['pglBucharestApr'], finals: ['ewc'] },
+  Legacy: { titles: ['cac'], finals: [] },
+  BetBoom: { titles: [], finals: ['thunderpick'] },
+  Nemiga: { titles: [], finals: ['pglMasters'] },
+  'The MongolZ': { titles: [], finals: ['beijing'] },
+  Astralis: { titles: [], finals: ['pglBucharestApr'], note: 'Top 4 no BLAST Bounty Summer' },
+};
+
+// Nome do time na VRS -> nome usado aqui
+const TEAM_ALIAS = { 'Natus Vincere': 'NAVI', BETBOOM: 'BetBoom' };
+
+const TEAM_COLORS = {
+  PARIVISION: '#38bdf8', FUT: '#fb923c', Legacy: '#4ade80', BetBoom: '#facc15', Nemiga: '#60a5fa', 'The MongolZ': '#f97316', Astralis: '#ef4444',
+  Vitality: '#f5d90a', FURIA: '#e9e9e9', Spirit: '#7ea8ff', NAVI: '#ffe14d',
+  MOUZ: '#ff4655', Falcons: '#22c55e', G2: '#ef4444', Aurora: '#a78bfa', FaZe: '#f87171',
+};
+
+// role: IGL | AWP | Rifler
+// photo (opcional): URL de uma foto que você tenha direito de usar, ex.: photo: '/fotos/zywoo.jpg'
+// (coloque o arquivo em public/fotos/). Sem photo, aparece um avatar com as iniciais na cor do time.
+const RAW_PLAYERS = [
+  // Vitality
+  { nick: 'ZywOo', name: 'Mathieu Herbaut', country: 'FR', team: 'Vitality', role: 'AWP', mvps: ['starseries', 'epl24'], highlight: '6 MVPs em 2026 e 34 na carreira (recorde)' },
+  { nick: 'ropz', name: 'Robin Kool', country: 'EE', team: 'Vitality', role: 'Rifler', highlight: 'Recordista de títulos da ESL Pro League (6)' },
+  { nick: 'flameZ', name: 'Shahar Shushan', country: 'IL', team: 'Vitality', role: 'Rifler' },
+  { nick: 'mezii', name: 'William Merriman', country: 'GB', team: 'Vitality', role: 'Rifler' },
+  { nick: 'apEX', name: 'Dan Madesclaire', country: 'FR', team: 'Vitality', role: 'IGL', extraNote: 'Não aparece no elenco da Vitality no ranking da Valve de dezembro' },
+  { nick: 'jL', name: 'Justinas Lekavicius', country: 'LT', team: 'Vitality', titles: [], finals: [], extraNote: 'Chegou à Vitality ao longo de 2026; títulos do ano não confirmados na base' },
+  // FURIA
+  { nick: 'molodoy', name: 'Danil Golubenko', country: 'KZ', team: 'FURIA', role: 'AWP', mvps: ['singapore'], highlight: 'MVP do PGL Major Singapore' },
+  { nick: 'KSCERATO', name: 'Kaike Cerato', country: 'BR', team: 'FURIA', role: 'Rifler' },
+  { nick: 'yuurih', name: 'Yuri Boian', country: 'BR', team: 'FURIA', role: 'Rifler' },
+  { nick: 'YEKINDAR', name: 'Mareks Gaļinskis', country: 'LV', team: 'FURIA', role: 'Rifler' },
+  { nick: 'FalleN', name: 'Gabriel Toledo', country: 'BR', team: 'FURIA', role: 'IGL', highlight: '3º Major da carreira, no ano da despedida' },
+  // Spirit
+  { nick: 'donk', name: 'Danil Kryshkovets', country: 'RU', team: 'Spirit', role: 'Rifler', mvps: ['ewc', 'openFall'], highlight: 'MVP da EWC e do BLAST Open Fall' },
+  { nick: 'sh1ro', name: 'Dmitry Sokolov', country: 'RU', team: 'Spirit', role: 'AWP' },
+  { nick: 'zont1x', name: 'Myroslav Plakhotja', country: 'UA', team: 'Spirit', role: 'Rifler' },
+  { nick: 'tN1R', name: 'Andrey Tatarinovich', country: 'BY', team: 'Spirit', role: 'Rifler' },
+  { nick: 'magixx', name: 'Boris Vorobiev', country: 'RU', team: 'Spirit', role: 'IGL' },
+  // NAVI
+  { nick: 'w0nderful', name: 'Ihor Zhdanov', country: 'UA', team: 'NAVI', role: 'AWP' },
+  { nick: 'b1t', name: 'Valeriy Vakhovskiy', country: 'UA', team: 'NAVI', role: 'Rifler' },
+  { nick: 'iM', name: 'Mihai Ivan', country: 'RO', team: 'NAVI', role: 'Rifler' },
+  { nick: 'makazze', name: 'Drin Shaqiri', country: 'XK', team: 'NAVI', role: 'Rifler' },
+  { nick: 'Aleksib', name: 'Aleksi Virolainen', country: 'FI', team: 'NAVI', role: 'IGL' },
+  // MOUZ
+  { nick: 'torzsi', name: 'Ádám Torzsás', country: 'HU', team: 'MOUZ', role: 'AWP', mvps: ['bountySummer'], highlight: 'MVP do BLAST Bounty Summer (bo3.gg)' },
+  { nick: 'Spinx', name: 'Lotan Giladi', country: 'IL', team: 'MOUZ', role: 'Rifler' },
+  { nick: 'xertioN', name: 'Dorian Berman', country: 'IL', team: 'MOUZ', role: 'IGL', mvps: ['beijing'], highlight: 'MVP do IEM Beijing como IGL' },
+  { nick: 'xelex', name: 'Adrian Vincze', country: 'HU', team: 'MOUZ', role: 'Rifler' },
+  { nick: 'PR', name: 'Oldřich Nový', country: 'CZ', team: 'MOUZ', role: 'Rifler' },
+  // Falcons
+  { nick: 'm0NESY', name: 'Ilya Osipov', country: 'RU', team: 'Falcons', role: 'AWP' },
+  { nick: 'NiKo', name: 'Nikola Kovač', country: 'BA', team: 'Falcons', role: 'Rifler', highlight: 'Primeiro Major da carreira, na 17ª tentativa' },
+  { nick: 'kyousuke', name: 'Maksim Lukin', country: 'RU', team: 'Falcons', role: 'Rifler', highlight: '2º campeão de Major mais jovem da história' },
+  { nick: 'TeSeS', name: 'René Madsen', country: 'DK', team: 'Falcons', role: 'Rifler' },
+  { nick: 'karrigan', name: 'Finn Andersen', country: 'DK', team: 'Falcons', role: 'IGL' },
+  // G2
+  { nick: 'huNter-', name: 'Nemanja Kovač', country: 'BA', team: 'G2', role: 'Rifler' },
+  { nick: 'HeavyGod', name: 'Nikita Martynenko', country: 'IL', team: 'G2', role: 'Rifler' },
+  { nick: 'matys', name: 'Matúš Šimko', country: 'SK', team: 'G2', role: 'AWP' },
+  { nick: 'NertZ', name: 'Guy Iluz', country: 'IL', team: 'G2', role: 'Rifler' },
+  { nick: 'r1nkle', name: 'Ihor Mykhailov', country: 'UA', team: 'G2', role: 'Rifler' },
+  // Aurora
+  { nick: 'Wicadia', name: 'Ali Haydar Yalçın', country: 'TR', team: 'Aurora', role: 'Rifler' },
+  // FaZe
+  { nick: 'broky', name: 'Helvijs Saukants', country: 'LV', team: 'FaZe', role: 'AWP' },
+  { nick: 'frozen', name: 'David Čerňanský', country: 'SK', team: 'FaZe', role: 'Rifler' },
+  { nick: 'jcobbb', name: 'Jakub Pietruszewski', country: 'PL', team: 'FaZe', role: 'Rifler' },
+];
+
+// Junta os elencos da VRS (top 100) com os jogadores detalhados acima
+const teamRank = {};
+const vrsPlayers = [];
+for (const [rank, rawTeam, roster] of VRS_TEAMS) {
+  const team = TEAM_ALIAS[rawTeam] || rawTeam;
+  teamRank[team] = rank;
+  for (const nick of roster) vrsPlayers.push({ nick, team, rank });
+}
+const curated = new Map(RAW_PLAYERS.map((p) => [p.nick.toLowerCase(), p]));
+const merged = [...RAW_PLAYERS];
+for (const v of vrsPlayers) {
+  const c = curated.get(v.nick.toLowerCase());
+  if (c) { if (c.team === v.team) c.teamRank = v.rank; continue; }
+  curated.set(v.nick.toLowerCase(), v);
+  merged.push({ nick: v.nick, team: v.team, teamRank: v.rank });
+}
+
+const hue = (s) => [...s].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 360, 7);
+
+export const PLAYERS = merged.map((p) => {
+  if (p.teamRank == null) p.teamRank = teamRank[p.team] ?? 999;
+  const tr = TEAM_RESULTS[p.team] || { titles: [], finals: [] };
+  const titles = (p.titles || tr.titles).map((k) => ({ key: k, ...EVENTS[k] }));
+  const finals = (p.finals || tr.finals).map((k) => ({ key: k, ...EVENTS[k] }));
+  const mvps = (p.mvps || []).map((k) => ({ key: k, ...EVENTS[k] }));
+  return {
+    ...p,
+    id: p.nick.toLowerCase(),
+    color: TEAM_COLORS[p.team] || `hsl(${hue(p.team)} 55% 62%)`,
+    titles,
+    finals,
+    mvps,
+    majors: titles.filter((t) => t.major).length,
+    note: [tr.note, p.extraNote].filter(Boolean).join(' · ') || undefined,
+  };
+});
+
+export const flag = (cc) =>
+  !cc ? '' : cc === 'XK' ? '🇽🇰' : cc.replace(/./g, (c) => String.fromCodePoint(127397 + c.charCodeAt(0)));
