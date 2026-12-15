@@ -329,12 +329,16 @@ function RoleBadge({ role, size }) {
           </g>
         )}
         {role === 'IGL' && (
+          <text x="10" y="15" textAnchor="middle" fontSize="15" fontWeight="900" fontFamily="Arial, sans-serif" fill="currentColor">C</text>
+        )}
+        {role === 'Rifler' && (
+          // fuzil genérico estilo AK (coronha, corpo, cano, carregador curvo)
           <g fill="currentColor">
-            <path d="M5 2h2v16H5z" />
-            <path d="M7 3h9l-2.5 3.5L16 10H7z" />
+            <path d="M0.5 8.2h4.6l1.2-1h9.2v1.1h3.4v1.1h-3.4v0.9H8.6l-0.9 1.3H6.2l0.5-1.3H5.1l-3.4 2.3H0.5z" />
+            <path d="M10.2 10.3h2.1l-0.2 1.6q0.4 2.2 1.6 3.5l-1.6 0.9q-1.5-1.8-1.9-4.4z" />
+            <path d="M7.4 10.3h1.4l-0.4 2.4H7z" />
           </g>
         )}
-        {role === 'Rifler' && <path d="M11 1L3 11h6l-1 8 8-10h-6z" fill="currentColor" />}
       </svg>
     </span>
   );
