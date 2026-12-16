@@ -6,7 +6,7 @@ import {
   SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { PLAYERS, SEASON, STATS_SOURCE } from './data.js';
+import { PLAYERS, SEASON, STATS_SOURCE, fmtRange } from './data.js';
 import { pointsFor, BONUS_TOP1 } from './scoring.js';
 
 export const SIZE = 20;
@@ -312,13 +312,29 @@ function PlayerModal({ player: p, onClose }) {
                 {p.titles.map((t) => (
                   <li key={t.key} className={t.major ? 'is-major' : ''}>
                     <span className="t-ico"><Trophy major={t.major} size={30} /></span>
-                    <span className="t-date">{t.date}</span>
+                    <span className="t-date">{fmtRange(t.start, t.end)}</span>
                     <span className="t-name">{t.name}{t.major && <em>MAJOR</em>}</span>
                     {t.runnerUp && <span className="t-vs">final vs {t.runnerUp}</span>}
                   </li>
                 ))}
               </ul>
             ) : <p className="muted">Não levantou nenhum troféu grande em {SEASON}.</p>}
+
+            {p.history?.length > 0 && (
+              <>
+                <h3>Campeonatos em {SEASON}</h3>
+                <ul className="history">
+                  {p.history.map((h) => (
+                    <li key={h.key} className={`pl-${placeTier(h.place)}`}>
+                      <span className="h-place">{placeLabel(h.place)}</span>
+                      <span className="h-name">{h.name}{h.major && <em>MAJOR</em>}</span>
+                      <span className="h-date">{fmtRange(h.start, h.end)}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="muted small h-note">Colocação do {p.team} em cada campeonato. Mostra os campeonatos em que a colocação do time foi confirmada.</p>
+              </>
+            )}
 
             {p.mvps.length > 0 && (
               <>
@@ -514,3 +530,10 @@ function TeamTag({ p }) {
     </span>
   );
 }
+
+// "1" -> "1º", "3-4" -> "3º–4º"
+const placeLabel = (pl) => pl.split('-').map((n) => `${n}º`).join('–');
+const placeTier = (pl) => {
+  const n = Number(pl.split('-')[0]);
+  return n === 1 ? 'gold' : n === 2 ? 'silver' : n <= 4 ? 'bronze' : 'rest';
+};

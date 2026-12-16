@@ -15,29 +15,60 @@ export const SEASON = 2026;
 export const UPDATED_AT = '14/12/2026';
 
 // Principais torneios de 2026 (S-tier / grandes eventos)
+// Principais torneios de 2026 (S-tier / grandes eventos), com datas e colocações conhecidas.
+// placements: { time: colocação } — só os times cuja colocação foi confirmada (em geral top 4 a top 8).
 export const EVENTS = {
-  bountyWinter: { name: 'BLAST Bounty Winter 2026', date: 'jan', winner: 'PARIVISION', runnerUp: 'Falcons' },
-  krakow: { name: 'IEM Kraków 2026', date: 'fev', winner: 'Vitality' },
-  cluj: { name: 'PGL Cluj-Napoca 2026', date: 'fev', winner: 'Vitality', runnerUp: 'PARIVISION' },
-  epl23: { name: 'ESL Pro League S23', date: 'mar', winner: 'NAVI' },
-  openSpring: { name: 'BLAST Open Spring 2026', date: 'mar', winner: 'Vitality', runnerUp: 'NAVI' },
-  pglBucharestApr: { name: 'PGL Bucharest 2026', date: 'abr', winner: 'FUT', runnerUp: 'Astralis' },
-  rio: { name: 'IEM Rio 2026', date: 'abr', winner: 'Vitality', runnerUp: 'Spirit' },
-  rivalsSpring: { name: 'BLAST Rivals Spring 2026', date: 'mai', winner: 'Vitality', runnerUp: 'NAVI' },
-  astana: { name: 'PGL Astana 2026', date: 'mai', winner: 'Spirit' },
-  atlanta: { name: 'IEM Atlanta 2026', date: 'mai', winner: 'NAVI' },
-  cac: { name: 'CS Asia Championships 2026', date: 'mai', winner: 'Legacy' },
-  cologne: { name: 'IEM Cologne Major 2026', date: 'jun', winner: 'Falcons', runnerUp: 'FURIA', major: true },
-  bountySummer: { name: 'BLAST Bounty Summer 2026', date: 'ago', winner: 'MOUZ', runnerUp: 'Spirit' },
-  ewc: { name: 'Esports World Cup 2026', date: 'ago', winner: 'Spirit', runnerUp: 'FUT' },
-  openFall: { name: 'BLAST Open Fall 2026', date: 'set', winner: 'Spirit', runnerUp: 'MOUZ' },
-  starseries: { name: 'StarLadder StarSeries Fall 2026', date: 'set', winner: 'Vitality', runnerUp: 'Aurora' },
-  epl24: { name: 'ESL Pro League S24', date: 'out', winner: 'Vitality', runnerUp: 'MOUZ' },
-  thunderpick: { name: 'Thunderpick World Championship 2026', date: 'out', winner: 'FURIA', runnerUp: 'BetBoom' },
-  pglMasters: { name: 'PGL Masters Bucharest 2026', date: 'out', winner: 'FURIA', runnerUp: 'Nemiga' },
-  beijing: { name: 'IEM Beijing 2026', date: 'nov', winner: 'MOUZ', runnerUp: 'The MongolZ' },
-  rivalsHK: { name: 'BLAST Rivals Hong Kong 2026', date: 'nov', winner: 'FURIA', runnerUp: 'Spirit' },
-  singapore: { name: 'PGL Major Singapore 2026', date: 'dez', winner: 'FURIA', runnerUp: 'NAVI', major: true },
+  bountyWinter: { name: 'BLAST Bounty Winter 2026', date: 'jan', start: '2026-01-22', end: '2026-01-25', winner: 'PARIVISION', runnerUp: 'Falcons',
+    placements: { PARIVISION: '1', Falcons: '2', Vitality: '3-4', FURIA: '3-4', HEROIC: '5-8', GamerLegion: '5-8' } },
+  krakow: { name: 'IEM Kraków 2026', date: 'fev', start: '2026-01-28', end: '2026-02-08', winner: 'Vitality', runnerUp: 'FURIA',
+    placements: { Vitality: '1', FURIA: '2', Astralis: '7-8' } },
+  cluj: { name: 'PGL Cluj-Napoca 2026', date: 'fev', start: '2026-02-14', end: '2026-02-22', winner: 'Vitality', runnerUp: 'PARIVISION',
+    placements: { Vitality: '1', PARIVISION: '2', NAVI: '5-8' } },
+  epl23: { name: 'ESL Pro League S23', date: 'mar', start: '2026-03-13', end: '2026-03-15', winner: 'NAVI', runnerUp: 'Aurora',
+    placements: { NAVI: '1', Aurora: '2', Astralis: '3', FUT: '4', Spirit: '5-8', Legacy: '5-8' } },
+  openSpring: { name: 'BLAST Open Spring 2026', date: 'mar', start: '2026-03-18', end: '2026-03-29', winner: 'Vitality', runnerUp: 'NAVI',
+    placements: { Vitality: '1', NAVI: '2', Aurora: '3-4', PARIVISION: '3-4' } },
+  pglBucharestApr: { name: 'PGL Bucharest 2026', date: 'abr', start: '2026-04-04', end: '2026-04-11', winner: 'FUT', runnerUp: 'Astralis',
+    placements: { FUT: '1', Astralis: '2', Legacy: '9-11' } },
+  rio: { name: 'IEM Rio 2026', date: 'abr', start: '2026-04-13', end: '2026-04-19', winner: 'Vitality', runnerUp: 'Spirit',
+    placements: { Vitality: '1', Spirit: '2', Falcons: '3', FURIA: '4', MOUZ: '5-8', Legacy: '13-16' } },
+  rivalsSpring: { name: 'BLAST Rivals Spring 2026', date: 'mai', start: '2026-04-29', end: '2026-05-03', winner: 'Vitality', runnerUp: 'NAVI',
+    placements: { Vitality: '1', NAVI: '2', GamerLegion: '3-4', FaZe: '3-4', Astralis: '5-6', G2: '5-6', FUT: '7-8', FURIA: '7-8' } },
+  astana: { name: 'PGL Astana 2026', date: 'mai', start: '2026-05-09', end: '2026-05-17', winner: 'Spirit', runnerUp: 'Falcons',
+    placements: { Spirit: '1', Falcons: '2', MOUZ: '3', magic: '4' } },
+  atlanta: { name: 'IEM Atlanta 2026', date: 'mai', start: '2026-05-11', end: '2026-05-17', winner: 'NAVI', runnerUp: 'GamerLegion',
+    placements: { NAVI: '1', GamerLegion: '2', B8: '7-8' } },
+  cac: { name: 'CS Asia Championships 2026', date: 'mai', start: '2026-05-20', end: '2026-05-24', winner: 'Legacy', runnerUp: 'Falcons',
+    placements: { Legacy: '1', Falcons: '2', MOUZ: '3', MIBR: '4' } },
+  cologne: { name: 'IEM Cologne Major 2026', date: 'jun', start: '2026-06-02', end: '2026-06-21', winner: 'Falcons', runnerUp: 'FURIA', major: true,
+    placements: { Falcons: '1', FURIA: '2', Spirit: '3-4', G2: '5-8', NAVI: '9-11', FUT: '9-11', 'The MongolZ': '9-11' } },
+  bountySummer: { name: 'BLAST Bounty Summer 2026', date: 'ago', start: '2026-07-30', end: '2026-08-02', winner: 'MOUZ', runnerUp: 'Spirit',
+    placements: { MOUZ: '1', Spirit: '2', FaZe: '3-4', Astralis: '3-4', Liquid: '5-8', 'The MongolZ': '5-8' } },
+  ewc: { name: 'Esports World Cup 2026', date: 'ago', start: '2026-08-12', end: '2026-08-23', winner: 'Spirit', runnerUp: 'FUT',
+    placements: { Spirit: '1', FUT: '2' } },
+  openFall: { name: 'BLAST Open Fall 2026', date: 'set', start: '2026-08-26', end: '2026-09-06', winner: 'Spirit', runnerUp: 'MOUZ',
+    placements: { Spirit: '1', MOUZ: '2', Falcons: '3-4' } },
+  starseries: { name: 'StarLadder StarSeries Fall 2026', date: 'set', start: '2026-09-17', end: '2026-09-20', winner: 'Vitality', runnerUp: 'Aurora',
+    placements: { Vitality: '1', Aurora: '2', FURIA: '3' } },
+  epl24: { name: 'ESL Pro League S24', date: 'out', start: '2026-10-03', end: '2026-10-11', winner: 'Vitality', runnerUp: 'MOUZ',
+    placements: { Vitality: '1', MOUZ: '2', Aurora: '3' } },
+  thunderpick: { name: 'Thunderpick World Championship 2026', date: 'out', start: '2026-10-14', end: '2026-10-18', winner: 'FURIA', runnerUp: 'BetBoom',
+    placements: { FURIA: '1', BetBoom: '2' } },
+  pglMasters: { name: 'PGL Masters Bucharest 2026', date: 'out', start: '2026-10-24', end: '2026-10-31', winner: 'FURIA', runnerUp: 'Nemiga',
+    placements: { FURIA: '1', Nemiga: '2', MOUZ: '3', Vitality: '4' } },
+  beijing: { name: 'IEM Beijing 2026', date: 'nov', start: '2026-11-02', end: '2026-11-08', winner: 'MOUZ', runnerUp: 'The MongolZ',
+    placements: { MOUZ: '1', 'The MongolZ': '2', NAVI: '3', BetBoom: '4' } },
+  rivalsHK: { name: 'BLAST Rivals Hong Kong 2026', date: 'nov', start: '2026-11-11', end: '2026-11-15', winner: 'FURIA', runnerUp: 'Spirit',
+    placements: { FURIA: '1', Spirit: '2', Falcons: '3-4' } },
+  singapore: { name: 'PGL Major Singapore 2026', date: 'dez', start: '2026-11-24', end: '2026-12-13', winner: 'FURIA', runnerUp: 'NAVI', major: true,
+    placements: { FURIA: '1', NAVI: '2', '100 Thieves': '15-16' } },
+};
+
+// "22–25 jan" / "28 jan – 8 fev"
+const MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+export const fmtRange = (a, b) => {
+  const [, ma, da] = a.split('-').map(Number); const [, mb, db] = b.split('-').map(Number);
+  return ma === mb ? `${da}–${db} ${MES[ma - 1]}` : `${da} ${MES[ma - 1]} – ${db} ${MES[mb - 1]}`;
 };
 
 // Títulos/vices por time (aplicados a todos os jogadores do time, salvo exceções no jogador)
@@ -205,6 +236,10 @@ export const PLAYERS = merged.map((p) => {
   const titles = (p.titles || tr.titles).map((k) => ({ key: k, ...EVENTS[k] }));
   const finals = (p.finals || tr.finals).map((k) => ({ key: k, ...EVENTS[k] }));
   const mvps = (p.mvps || []).map((k) => ({ key: k, ...EVENTS[k] }));
+  const history = Object.entries(EVENTS)
+    .filter(([, e]) => e.placements?.[p.team])
+    .map(([k, e]) => ({ key: k, ...e, place: e.placements[p.team] }))
+    .sort((a, b) => a.start.localeCompare(b.start));
   return {
     ...p,
     id: p.nick.toLowerCase(),
@@ -217,6 +252,7 @@ export const PLAYERS = merged.map((p) => {
     titles,
     finals,
     mvps,
+    history,
     majors: titles.filter((t) => t.major).length,
     note: [tr.note, p.extraNote].filter(Boolean).join('. ') || undefined,
   };
