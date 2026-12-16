@@ -1,0 +1,453 @@
+{
+ "33": {
+  "logo": "/logos/lp/33.png",
+  "logoDark": "/logos/lp/33.png",
+  "page": "https://liquipedia.net/counterstrike/33"
+ },
+ "100 Thieves": {
+  "logo": "/logos/lp/100-thieves.png",
+  "logoDark": "/logos/lp/100-thieves-dark.png",
+  "page": "https://liquipedia.net/counterstrike/100_Thieves"
+ },
+ "1win": {
+  "logo": "/logos/lp/1win.png",
+  "logoDark": "/logos/lp/1win.png",
+  "page": "https://liquipedia.net/counterstrike/1w_Team"
+ },
+ "5star": {
+  "logo": "/logos/lp/5star.png",
+  "logoDark": "/logos/lp/5star-dark.png",
+  "page": "https://liquipedia.net/counterstrike/5star_eSports"
+ },
+ "9z": {
+  "logo": "/logos/lp/9z.png",
+  "logoDark": "/logos/lp/9z-dark.png",
+  "page": "https://liquipedia.net/counterstrike/9z_Team"
+ },
+ "Acend": {
+  "logo": "/logos/lp/acend.png",
+  "logoDark": "/logos/lp/acend.png",
+  "page": "https://liquipedia.net/counterstrike/Acend"
+ },
+ "Alliance": {
+  "logo": "/logos/lp/alliance.png",
+  "logoDark": "/logos/lp/alliance.png",
+  "page": "https://liquipedia.net/counterstrike/Alliance"
+ },
+ "Astralis": {
+  "logo": "/logos/lp/astralis.png",
+  "logoDark": "/logos/lp/astralis.png",
+  "page": "https://liquipedia.net/counterstrike/Astralis"
+ },
+ "Aurora": {
+  "logo": "/logos/lp/aurora.png",
+  "logoDark": "/logos/lp/aurora.png",
+  "page": "https://liquipedia.net/counterstrike/Aurora_Gaming"
+ },
+ "B8": {
+  "logo": "/logos/lp/b8.png",
+  "logoDark": "/logos/lp/b8-dark.png",
+  "page": "https://liquipedia.net/counterstrike/B8"
+ },
+ "BASEMENT BOYS": {
+  "logo": "/logos/lp/basement-boys.png",
+  "logoDark": "/logos/lp/basement-boys-dark.png",
+  "page": "https://liquipedia.net/counterstrike/BASEMENT_BOYS"
+ },
+ "BBL": {
+  "logo": "/logos/lp/bbl.png",
+  "logoDark": "/logos/lp/bbl-dark.png",
+  "page": "https://liquipedia.net/counterstrike/BBL_Esports"
+ },
+ "BC.Game": {
+  "logo": "/logos/lp/bc-game.png",
+  "logoDark": "/logos/lp/bc-game-dark.png",
+  "wide": true,
+  "page": "https://liquipedia.net/counterstrike/BC.Game_Esports"
+ },
+ "BESTIA": {
+  "logo": "/logos/lp/bestia.png",
+  "logoDark": "/logos/lp/bestia-dark.png",
+  "page": "https://liquipedia.net/counterstrike/BESTIA"
+ },
+ "BetBoom": {
+  "logo": "/logos/lp/betboom.png",
+  "logoDark": "/logos/lp/betboom.png",
+  "page": "https://liquipedia.net/counterstrike/BetBoom_Team"
+ },
+ "Betclic": {
+  "logo": "/logos/lp/betclic.png",
+  "logoDark": "/logos/lp/betclic.png",
+  "page": "https://liquipedia.net/counterstrike/Betclic_Apogee_Esports"
+ },
+ "BIG": {
+  "logo": "/logos/lp/big.png",
+  "logoDark": "/logos/lp/big-dark.png",
+  "page": "https://liquipedia.net/counterstrike/BIG"
+ },
+ "BRUTE": {
+  "logo": "/logos/lp/brute.png",
+  "logoDark": "/logos/lp/brute-dark.png",
+  "page": "https://liquipedia.net/counterstrike/BRUTE"
+ },
+ "Chinggis Warriors": {
+  "logo": "/logos/lp/chinggis-warriors.png",
+  "logoDark": "/logos/lp/chinggis-warriors.png",
+  "page": "https://liquipedia.net/counterstrike/Chinggis_Warriors"
+ },
+ "DENDELE": {
+  "logo": "/logos/lp/dendele.png",
+  "logoDark": "/logos/lp/dendele.png",
+  "page": "https://liquipedia.net/counterstrike/DENDELE_CS"
+ },
+ "Envy": {
+  "logo": "/logos/lp/envy.png",
+  "logoDark": "/logos/lp/envy-dark.png",
+  "wide": true,
+  "page": "https://liquipedia.net/counterstrike/ENVY"
+ },
+ "Eternal Fire": {
+  "logo": "/logos/lp/eternal-fire.png",
+  "logoDark": "/logos/lp/eternal-fire.png",
+  "page": "https://liquipedia.net/counterstrike/Eternal_Fire"
+ },
+ "EYEBALLERS": {
+  "logo": "/logos/lp/eyeballers.png",
+  "logoDark": "/logos/lp/eyeballers.png",
+  "page": "https://liquipedia.net/counterstrike/EYEBALLERS"
+ },
+ "Falcons": {
+  "logo": "/logos/lp/falcons.png",
+  "logoDark": "/logos/lp/falcons.png",
+  "page": "https://liquipedia.net/counterstrike/Team_Falcons"
+ },
+ "FaZe": {
+  "logo": "/logos/lp/faze.png",
+  "logoDark": "/logos/lp/faze-dark.png",
+  "page": "https://liquipedia.net/counterstrike/FaZe_Clan"
+ },
+ "Fluxo": {
+  "logo": "/logos/lp/fluxo.png",
+  "logoDark": "/logos/lp/fluxo-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Fluxo"
+ },
+ "FlyQuest": {
+  "logo": "/logos/lp/flyquest.png",
+  "logoDark": "/logos/lp/flyquest.png",
+  "page": "https://liquipedia.net/counterstrike/FlyQuest"
+ },
+ "fnatic": {
+  "logo": "/logos/lp/fnatic.png",
+  "logoDark": "/logos/lp/fnatic.png",
+  "page": "https://liquipedia.net/counterstrike/Fnatic"
+ },
+ "FOKUS": {
+  "logo": "/logos/lp/fokus.png",
+  "logoDark": "/logos/lp/fokus.png",
+  "page": "https://liquipedia.net/counterstrike/FOKUS"
+ },
+ "FORZE Reload": {
+  "logo": "/logos/lp/forze-reload.png",
+  "logoDark": "/logos/lp/forze-reload.png",
+  "page": "https://liquipedia.net/counterstrike/FORZE_Reload"
+ },
+ "FURIA": {
+  "logo": "/logos/lp/furia.png",
+  "logoDark": "/logos/lp/furia.png",
+  "page": "https://liquipedia.net/counterstrike/FURIA"
+ },
+ "FUT": {
+  "logo": "/logos/lp/fut.png",
+  "logoDark": "/logos/lp/fut-dark.png",
+  "page": "https://liquipedia.net/counterstrike/FUT_Esports"
+ },
+ "G2": {
+  "logo": "/logos/lp/g2.png",
+  "logoDark": "/logos/lp/g2-dark.png",
+  "page": "https://liquipedia.net/counterstrike/G2_Esports"
+ },
+ "Galorys": {
+  "logo": "/logos/lp/galorys.png",
+  "logoDark": "/logos/lp/galorys.png",
+  "page": "https://liquipedia.net/counterstrike/Galorys"
+ },
+ "GamerLegion": {
+  "logo": "/logos/lp/gamerlegion.png",
+  "logoDark": "/logos/lp/gamerlegion.png",
+  "page": "https://liquipedia.net/counterstrike/GamerLegion"
+ },
+ "HEROIC": {
+  "logo": "/logos/lp/heroic.png",
+  "logoDark": "/logos/lp/heroic.png",
+  "page": "https://liquipedia.net/counterstrike/HEROIC"
+ },
+ "HOTU": {
+  "logo": "/logos/lp/hotu.png",
+  "logoDark": "/logos/lp/hotu-dark.png",
+  "page": "https://liquipedia.net/counterstrike/HOTU"
+ },
+ "Imperial": {
+  "logo": "/logos/lp/imperial.png",
+  "logoDark": "/logos/lp/imperial.png",
+  "page": "https://liquipedia.net/counterstrike/Imperial_Esports"
+ },
+ "INFINITE": {
+  "logo": "/logos/lp/infinite.png",
+  "logoDark": "/logos/lp/infinite.png",
+  "page": "https://liquipedia.net/counterstrike/INFINITE"
+ },
+ "Inner Circle": {
+  "logo": "/logos/lp/inner-circle.png",
+  "logoDark": "/logos/lp/inner-circle.png",
+  "page": "https://liquipedia.net/counterstrike/IC_Esports"
+ },
+ "Inner Circle Academy": {
+  "logo": "/logos/lp/inner-circle-academy.png",
+  "logoDark": "/logos/lp/inner-circle-academy.png",
+  "page": "https://liquipedia.net/counterstrike/IC_Academy"
+ },
+ "JiJieHao": {
+  "logo": "/logos/lp/jijiehao.png",
+  "logoDark": "/logos/lp/jijiehao.png",
+  "page": "https://liquipedia.net/counterstrike/JiJieHao"
+ },
+ "K27": {
+  "logo": "/logos/lp/k27.png",
+  "logoDark": "/logos/lp/k27.png",
+  "page": "https://liquipedia.net/counterstrike/K27"
+ },
+ "LAG": {
+  "logo": "/logos/lp/lag.png",
+  "logoDark": "/logos/lp/lag-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Life's_A_Game"
+ },
+ "Lazer Cats": {
+  "logo": "/logos/lp/lazer-cats.png",
+  "logoDark": "/logos/lp/lazer-cats.png",
+  "page": "https://liquipedia.net/counterstrike/Lazer_Cats"
+ },
+ "Legacy": {
+  "logo": "/logos/lp/legacy.png",
+  "logoDark": "/logos/lp/legacy.png",
+  "page": "https://liquipedia.net/counterstrike/Legacy"
+ },
+ "Liquid": {
+  "logo": "/logos/lp/liquid.png",
+  "logoDark": "/logos/lp/liquid-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Team_Liquid"
+ },
+ "Luminosity": {
+  "logo": "/logos/lp/luminosity.png",
+  "logoDark": "/logos/lp/luminosity.png",
+  "page": "https://liquipedia.net/counterstrike/Luminosity_Gaming"
+ },
+ "Lynn Vision": {
+  "logo": "/logos/lp/lynn-vision.png",
+  "logoDark": "/logos/lp/lynn-vision.png",
+  "page": "https://liquipedia.net/counterstrike/Lynn_Vision_Gaming"
+ },
+ "M80": {
+  "logo": "/logos/lp/m80.png",
+  "logoDark": "/logos/lp/m80.png",
+  "page": "https://liquipedia.net/counterstrike/M80"
+ },
+ "magic": {
+  "logo": "/logos/lp/magic.png",
+  "logoDark": "/logos/lp/magic.png",
+  "page": "https://liquipedia.net/counterstrike/Magic"
+ },
+ "Marsborne": {
+  "logo": "/logos/lp/marsborne.png",
+  "logoDark": "/logos/lp/marsborne.png",
+  "page": "https://liquipedia.net/counterstrike/Marsborne"
+ },
+ "Metizport": {
+  "logo": "/logos/lp/metizport.png",
+  "logoDark": "/logos/lp/metizport.png",
+  "page": "https://liquipedia.net/counterstrike/Metizport"
+ },
+ "MIBR": {
+  "logo": "/logos/lp/mibr.png",
+  "logoDark": "/logos/lp/mibr-dark.png",
+  "page": "https://liquipedia.net/counterstrike/MIBR"
+ },
+ "MOUZ": {
+  "logo": "/logos/lp/mouz.png",
+  "logoDark": "/logos/lp/mouz.png",
+  "page": "https://liquipedia.net/counterstrike/MOUZ"
+ },
+ "NAVI": {
+  "logo": "/logos/lp/navi.png",
+  "logoDark": "/logos/lp/navi-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Natus_Vincere"
+ },
+ "NAVI Junior": {
+  "logo": "/logos/lp/navi-junior.png",
+  "logoDark": "/logos/lp/navi-junior-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Natus_Vincere_Junior"
+ },
+ "Nemesis": {
+  "logo": "/logos/lp/nemesis.png",
+  "logoDark": "/logos/lp/nemesis.png",
+  "page": "https://liquipedia.net/counterstrike/Team_Nemesis"
+ },
+ "Nemiga": {
+  "logo": "/logos/lp/nemiga.png",
+  "logoDark": "/logos/lp/nemiga.png",
+  "wide": true,
+  "page": "https://liquipedia.net/counterstrike/Nemiga_Gaming"
+ },
+ "Nexus": {
+  "logo": "/logos/lp/nexus.png",
+  "logoDark": "/logos/lp/nexus.png",
+  "page": "https://liquipedia.net/counterstrike/Nexus_Gaming"
+ },
+ "NEXVOID": {
+  "logo": "/logos/lp/nexvoid.png",
+  "logoDark": "/logos/lp/nexvoid.png",
+  "page": "https://liquipedia.net/counterstrike/NEXVOID"
+ },
+ "Ninjas in Pyjamas": {
+  "logo": "/logos/lp/ninjas-in-pyjamas.png",
+  "logoDark": "/logos/lp/ninjas-in-pyjamas-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Ninjas_in_Pyjamas"
+ },
+ "NRG": {
+  "logo": "/logos/lp/nrg.png",
+  "logoDark": "/logos/lp/nrg-dark.png",
+  "page": "https://liquipedia.net/counterstrike/NRG"
+ },
+ "NT": {
+  "logo": "/logos/lp/nt.png",
+  "logoDark": "/logos/lp/nt-dark.png",
+  "page": "https://liquipedia.net/counterstrike/BASEMENT_BOYS"
+ },
+ "Nuclear TigeRES": {
+  "logo": "/logos/lp/nuclear-tigeres.png",
+  "logoDark": "/logos/lp/nuclear-tigeres-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Nuclear_TigeRES"
+ },
+ "Omega": {
+  "logo": "/logos/lp/omega.png",
+  "logoDark": "/logos/lp/omega-dark.png",
+  "page": "https://liquipedia.net/counterstrike/OMEGA"
+ },
+ "paiN": {
+  "logo": "/logos/lp/pain.png",
+  "logoDark": "/logos/lp/pain-dark.png",
+  "page": "https://liquipedia.net/counterstrike/PaiN_Gaming"
+ },
+ "PARIVISION": {
+  "logo": "/logos/lp/parivision.png",
+  "logoDark": "/logos/lp/parivision.png",
+  "page": "https://liquipedia.net/counterstrike/PARIVISION"
+ },
+ "PCIFIC": {
+  "logo": "/logos/lp/pcific.png",
+  "logoDark": "/logos/lp/pcific.png",
+  "page": "https://liquipedia.net/counterstrike/WRAITH_PCIFIC"
+ },
+ "Phantom": {
+  "logo": "/logos/lp/phantom.png",
+  "logoDark": "/logos/lp/phantom-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Phantom_Esports"
+ },
+ "QUAZAR": {
+  "logo": "/logos/lp/quazar.png",
+  "logoDark": "/logos/lp/quazar.png",
+  "page": "https://liquipedia.net/counterstrike/QUAZAR"
+ },
+ "RBLS": {
+  "logo": "/logos/lp/rbls.png",
+  "logoDark": "/logos/lp/rbls.png",
+  "page": "https://liquipedia.net/counterstrike/RBLS_Gaming"
+ },
+ "Sangal": {
+  "logo": "/logos/lp/sangal.png",
+  "logoDark": "/logos/lp/sangal.png",
+  "page": "https://liquipedia.net/counterstrike/Sangal_Esports"
+ },
+ "SAW": {
+  "logo": "/logos/lp/saw.png",
+  "logoDark": "/logos/lp/saw-dark.png",
+  "page": "https://liquipedia.net/counterstrike/SAW"
+ },
+ "ShindeN": {
+  "logo": "/logos/lp/shinden.png",
+  "logoDark": "/logos/lp/shinden-dark.png",
+  "page": "https://liquipedia.net/counterstrike/ShindeN"
+ },
+ "SINNERS": {
+  "logo": "/logos/lp/sinners.png",
+  "logoDark": "/logos/lp/sinners.png",
+  "page": "https://liquipedia.net/counterstrike/SINNERS_Esports"
+ },
+ "Spirit": {
+  "logo": "/logos/lp/spirit.png",
+  "logoDark": "/logos/lp/spirit-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Team_Spirit"
+ },
+ "Spirit Academy": {
+  "logo": "/logos/lp/spirit-academy.png",
+  "logoDark": "/logos/lp/spirit-academy-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Team_Spirit_Academy"
+ },
+ "SportsBetExpert": {
+  "logo": "/logos/lp/sportsbetexpert.png",
+  "logoDark": "/logos/lp/sportsbetexpert-dark.png",
+  "wide": true,
+  "page": "https://liquipedia.net/counterstrike/Overtake_Sector"
+ },
+ "STATE": {
+  "logo": "/logos/lp/state.png",
+  "logoDark": "/logos/lp/state-dark.png",
+  "page": "https://liquipedia.net/counterstrike/WOPA_Esport"
+ },
+ "The MongolZ": {
+  "logo": "/logos/lp/the-mongolz.png",
+  "logoDark": "/logos/lp/the-mongolz.png",
+  "page": "https://liquipedia.net/counterstrike/The_MongolZ"
+ },
+ "TYLOO": {
+  "logo": "/logos/lp/tyloo.png",
+  "logoDark": "/logos/lp/tyloo.png",
+  "page": "https://liquipedia.net/counterstrike/TYLOO"
+ },
+ "UNiTY": {
+  "logo": "/logos/lp/unity.png",
+  "logoDark": "/logos/lp/unity.png",
+  "page": "https://liquipedia.net/counterstrike/UNiTY_esports"
+ },
+ "Virtus.pro": {
+  "logo": "/logos/lp/virtus-pro.png",
+  "logoDark": "/logos/lp/virtus-pro.png",
+  "page": "https://liquipedia.net/counterstrike/Virtus.pro"
+ },
+ "Vitality": {
+  "logo": "/logos/lp/vitality.png",
+  "logoDark": "/logos/lp/vitality-dark.png",
+  "wide": true,
+  "page": "https://liquipedia.net/counterstrike/Team_Vitality"
+ },
+ "Voca": {
+  "logo": "/logos/lp/voca.png",
+  "logoDark": "/logos/lp/voca.png",
+  "page": "https://liquipedia.net/counterstrike/Team_Voca"
+ },
+ "VP.Future": {
+  "logo": "/logos/lp/vp-future.png",
+  "logoDark": "/logos/lp/vp-future.png",
+  "page": "https://liquipedia.net/counterstrike/VP.Prodigy"
+ },
+ "WBT": {
+  "logo": "/logos/lp/wbt.png",
+  "logoDark": "/logos/lp/wbt.png",
+  "page": "https://liquipedia.net/counterstrike/WhiteBIT_Team"
+ },
+ "Wildcard": {
+  "logo": "/logos/lp/wildcard.png",
+  "logoDark": "/logos/lp/wildcard-dark.png",
+  "page": "https://liquipedia.net/counterstrike/Wildcard",
+  "credit": "Travis Howell"
+ }
+}

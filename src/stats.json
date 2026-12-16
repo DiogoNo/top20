@@ -1,0 +1,4236 @@
+{
+ "_fonte": "HLTV, Rating 3.0",
+ "_periodo": "01/01/2026 a 31/12/2026",
+ "jogadores": {
+  "910": {
+   "rating": 1.14,
+   "maps": 164,
+   "rounds": 3609,
+   "netKills": 2.906068,
+   "roundSwing": 0.016735,
+   "ecoSwing": 0.016817,
+   "hltv": "https://www.hltv.org/stats/players/21809/910?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zywoo": {
+   "rating": 1.37,
+   "maps": 190,
+   "rounds": 4060,
+   "netKills": 6.738916,
+   "roundSwing": 0.038846,
+   "ecoSwing": 0.067746,
+   "hltv": "https://www.hltv.org/stats/players/11893/zywoo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "donk": {
+   "rating": 1.37,
+   "maps": 187,
+   "rounds": 4019,
+   "netKills": 5.189351,
+   "roundSwing": 0.028569,
+   "ecoSwing": 0.057484,
+   "hltv": "https://www.hltv.org/stats/players/21167/donk?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "m0nesy": {
+   "rating": 1.29,
+   "maps": 182,
+   "rounds": 4045,
+   "netKills": 5.452658,
+   "roundSwing": 0.033141,
+   "ecoSwing": 0.048155,
+   "hltv": "https://www.hltv.org/stats/players/19230/m0nesy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tired73": {
+   "rating": 1.29,
+   "maps": 160,
+   "rounds": 3556,
+   "netKills": 6.681665,
+   "roundSwing": 0.026885,
+   "ecoSwing": 0.055559,
+   "hltv": "https://www.hltv.org/stats/players/25902/tired73?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "vexite": {
+   "rating": 1.27,
+   "maps": 137,
+   "rounds": 2851,
+   "netKills": 3.973343,
+   "roundSwing": 0.022859,
+   "ecoSwing": 0.052813,
+   "hltv": "https://www.hltv.org/stats/players/17384/vexite?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "insani": {
+   "rating": 1.25,
+   "maps": 196,
+   "rounds": 4272,
+   "netKills": 2.724719,
+   "roundSwing": 0.017859,
+   "ecoSwing": 0.035234,
+   "hltv": "https://www.hltv.org/stats/players/21037/insani?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jks": {
+   "rating": 1.25,
+   "maps": 137,
+   "rounds": 2851,
+   "netKills": 4.099614,
+   "roundSwing": 0.01835,
+   "ecoSwing": 0.061617,
+   "hltv": "https://www.hltv.org/stats/players/4679/jks?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "blamef": {
+   "rating": 1.23,
+   "maps": 209,
+   "rounds": 4483,
+   "netKills": 4.507696,
+   "roundSwing": 0.017913,
+   "ecoSwing": 0.058641,
+   "hltv": "https://www.hltv.org/stats/players/15165/blamef?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jamyoung": {
+   "rating": 1.21,
+   "maps": 169,
+   "rounds": 3463,
+   "netKills": 2.342478,
+   "roundSwing": 0.019074,
+   "ecoSwing": 0.036805,
+   "hltv": "https://www.hltv.org/stats/players/19645/jamyoung?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "rim3": {
+   "rating": 1.21,
+   "maps": 141,
+   "rounds": 3128,
+   "netKills": 2.73913,
+   "roundSwing": 0.010668,
+   "ecoSwing": 0.037611,
+   "hltv": "https://www.hltv.org/stats/players/25076/rim3?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kscerato": {
+   "rating": 1.2,
+   "maps": 246,
+   "rounds": 5279,
+   "netKills": 3.214245,
+   "roundSwing": 0.01636,
+   "ecoSwing": 0.050139,
+   "hltv": "https://www.hltv.org/stats/players/15631/kscerato?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "senzu": {
+   "rating": 1.2,
+   "maps": 121,
+   "rounds": 2651,
+   "netKills": 2.933233,
+   "roundSwing": 0.014874,
+   "ecoSwing": 0.037054,
+   "hltv": "https://www.hltv.org/stats/players/20903/senzu?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sl3nd": {
+   "rating": 1.2,
+   "maps": 178,
+   "rounds": 3813,
+   "netKills": 4.481511,
+   "roundSwing": 0.017392,
+   "ecoSwing": 0.035691,
+   "hltv": "https://www.hltv.org/stats/players/20870/sl3nd?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "magnojez": {
+   "rating": 1.19,
+   "maps": 232,
+   "rounds": 5027,
+   "netKills": 1.565944,
+   "roundSwing": 0.014172,
+   "ecoSwing": 0.021992,
+   "hltv": "https://www.hltv.org/stats/players/21667/magnojez?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "asap": {
+   "rating": 1.19,
+   "maps": 166,
+   "rounds": 3493,
+   "netKills": 2.294875,
+   "roundSwing": 0.016013,
+   "ecoSwing": 0.033261,
+   "hltv": "https://www.hltv.org/stats/players/18545/asap?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "junior": {
+   "rating": 1.19,
+   "maps": 181,
+   "rounds": 3715,
+   "netKills": 4.489906,
+   "roundSwing": 0.020792,
+   "ecoSwing": 0.032883,
+   "hltv": "https://www.hltv.org/stats/players/14494/junior?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ax1le": {
+   "rating": 1.18,
+   "maps": 297,
+   "rounds": 6400,
+   "netKills": 2.25,
+   "roundSwing": 0.013057,
+   "ecoSwing": 0.033748,
+   "hltv": "https://www.hltv.org/stats/players/16555/ax1le?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "lattykk": {
+   "rating": 1.18,
+   "maps": 285,
+   "rounds": 6183,
+   "netKills": 4.285298,
+   "roundSwing": 0.021241,
+   "ecoSwing": 0.041052,
+   "hltv": "https://www.hltv.org/stats/players/20700/lattykk?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "leakz": {
+   "rating": 1.18,
+   "maps": 242,
+   "rounds": 5281,
+   "netKills": 2.29502,
+   "roundSwing": 0.014055,
+   "ecoSwing": 0.033105,
+   "hltv": "https://www.hltv.org/stats/players/21571/leakz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cryptic": {
+   "rating": 1.18,
+   "maps": 221,
+   "rounds": 4701,
+   "netKills": 1.189534,
+   "roundSwing": 0.012432,
+   "ecoSwing": 0.019302,
+   "hltv": "https://www.hltv.org/stats/players/15176/cryptic?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "s1nside": {
+   "rating": 1.18,
+   "maps": 162,
+   "rounds": 3572,
+   "netKills": 1.780515,
+   "roundSwing": 0.013276,
+   "ecoSwing": 0.036286,
+   "hltv": "https://www.hltv.org/stats/players/25911/s1nside?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "grizz": {
+   "rating": 1.18,
+   "maps": 256,
+   "rounds": 5417,
+   "netKills": 2.073472,
+   "roundSwing": 0.011789,
+   "ecoSwing": 0.023041,
+   "hltv": "https://www.hltv.org/stats/players/22069/grizz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "molodoy": {
+   "rating": 1.17,
+   "maps": 246,
+   "rounds": 5279,
+   "netKills": 4.337185,
+   "roundSwing": 0.018389,
+   "ecoSwing": 0.033424,
+   "hltv": "https://www.hltv.org/stats/players/24144/molodoy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "syph0": {
+   "rating": 1.17,
+   "maps": 331,
+   "rounds": 7243,
+   "netKills": 1.862212,
+   "roundSwing": 0.01345,
+   "ecoSwing": 0.031537,
+   "hltv": "https://www.hltv.org/stats/players/23319/syph0?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "staehr": {
+   "rating": 1.17,
+   "maps": 196,
+   "rounds": 4220,
+   "netKills": 1.205687,
+   "roundSwing": 0.013263,
+   "ecoSwing": 0.019032,
+   "hltv": "https://www.hltv.org/stats/players/20304/staehr?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mizu": {
+   "rating": 1.17,
+   "maps": 274,
+   "rounds": 5898,
+   "netKills": 2.046796,
+   "roundSwing": 0.01247,
+   "ecoSwing": 0.036003,
+   "hltv": "https://www.hltv.org/stats/players/21385/mizu?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nicoodoz": {
+   "rating": 1.17,
+   "maps": 212,
+   "rounds": 4591,
+   "netKills": 4.009584,
+   "roundSwing": 0.013293,
+   "ecoSwing": 0.029965,
+   "hltv": "https://www.hltv.org/stats/players/13602/nicoodoz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dav1deus": {
+   "rating": 1.17,
+   "maps": 234,
+   "rounds": 4991,
+   "netKills": 1.884993,
+   "roundSwing": 0.010659,
+   "ecoSwing": 0.024067,
+   "hltv": "https://www.hltv.org/stats/players/18865/dav1deus?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kiryasoo": {
+   "rating": 1.17,
+   "maps": 162,
+   "rounds": 3572,
+   "netKills": 3.507279,
+   "roundSwing": 0.019639,
+   "ecoSwing": 0.02058,
+   "hltv": "https://www.hltv.org/stats/players/25390/kiryasoo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "wumbo": {
+   "rating": 1.17,
+   "maps": 202,
+   "rounds": 4207,
+   "netKills": 2.133587,
+   "roundSwing": 0.014268,
+   "ecoSwing": 0.036737,
+   "hltv": "https://www.hltv.org/stats/players/25524/wumbo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "flamez": {
+   "rating": 1.16,
+   "maps": 190,
+   "rounds": 4060,
+   "netKills": 1.300493,
+   "roundSwing": 0.011677,
+   "ecoSwing": 0.024376,
+   "hltv": "https://www.hltv.org/stats/players/16693/flamez?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "w0nderful": {
+   "rating": 1.16,
+   "maps": 206,
+   "rounds": 4404,
+   "netKills": 4.098093,
+   "roundSwing": 0.015999,
+   "ecoSwing": 0.038363,
+   "hltv": "https://www.hltv.org/stats/players/20127/w0nderful?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "latto": {
+   "rating": 1.16,
+   "maps": 203,
+   "rounds": 4444,
+   "netKills": 2.79748,
+   "roundSwing": 0.009663,
+   "ecoSwing": 0.043386,
+   "hltv": "https://www.hltv.org/stats/players/19045/latto?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jambo": {
+   "rating": 1.16,
+   "maps": 256,
+   "rounds": 5543,
+   "netKills": 3.199711,
+   "roundSwing": 0.021456,
+   "ecoSwing": 0.020302,
+   "hltv": "https://www.hltv.org/stats/players/23046/jambo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jottaaa": {
+   "rating": 1.16,
+   "maps": 260,
+   "rounds": 5770,
+   "netKills": 2.570537,
+   "roundSwing": 0.00843,
+   "ecoSwing": 0.034646,
+   "hltv": "https://www.hltv.org/stats/players/22361/jottaaa?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dwushka": {
+   "rating": 1.16,
+   "maps": 331,
+   "rounds": 7274,
+   "netKills": 1.808084,
+   "roundSwing": 0.01093,
+   "ecoSwing": 0.03247,
+   "hltv": "https://www.hltv.org/stats/players/22535/dwushka?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "b1st": {
+   "rating": 1.16,
+   "maps": 176,
+   "rounds": 3874,
+   "netKills": 2.893134,
+   "roundSwing": 0.021179,
+   "ecoSwing": 0.010688,
+   "hltv": "https://www.hltv.org/stats/players/23637/b1st?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "z4kr": {
+   "rating": 1.16,
+   "maps": 139,
+   "rounds": 3049,
+   "netKills": 3.636602,
+   "roundSwing": 0.01761,
+   "ecoSwing": 0.021669,
+   "hltv": "https://www.hltv.org/stats/players/18744/z4kr?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "infinite": {
+   "rating": 1.16,
+   "maps": 208,
+   "rounds": 4240,
+   "netKills": 1.483019,
+   "roundSwing": 0.011945,
+   "ecoSwing": 0.020859,
+   "hltv": "https://www.hltv.org/stats/players/14619/infinite?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "aidkit": {
+   "rating": 1.16,
+   "maps": 153,
+   "rounds": 3422,
+   "netKills": 4.102864,
+   "roundSwing": 0.019561,
+   "ecoSwing": 0.034471,
+   "hltv": "https://www.hltv.org/stats/players/20066/aidkit?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "woro2k": {
+   "rating": 1.16,
+   "maps": 194,
+   "rounds": 4189,
+   "netKills": 3.712581,
+   "roundSwing": 0.018194,
+   "ecoSwing": 0.021805,
+   "hltv": "https://www.hltv.org/stats/players/16885/woro2k?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "frozen": {
+   "rating": 1.15,
+   "maps": 174,
+   "rounds": 3803,
+   "netKills": 1.666053,
+   "roundSwing": 0.011024,
+   "ecoSwing": 0.03444,
+   "hltv": "https://www.hltv.org/stats/players/9960/frozen?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "poiii": {
+   "rating": 1.15,
+   "maps": 233,
+   "rounds": 4935,
+   "netKills": 2.032827,
+   "roundSwing": 0.007545,
+   "ecoSwing": 0.028813,
+   "hltv": "https://www.hltv.org/stats/players/23397/poiii?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nettik": {
+   "rating": 1.15,
+   "maps": 137,
+   "rounds": 2851,
+   "netKills": 1.910908,
+   "roundSwing": 0.011386,
+   "ecoSwing": 0.033356,
+   "hltv": "https://www.hltv.org/stats/players/18214/nettik?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nilo": {
+   "rating": 1.15,
+   "maps": 222,
+   "rounds": 4678,
+   "netKills": 2.755024,
+   "roundSwing": 0.010818,
+   "ecoSwing": 0.037518,
+   "hltv": "https://www.hltv.org/stats/players/20119/nilo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tenzy": {
+   "rating": 1.15,
+   "maps": 237,
+   "rounds": 5204,
+   "netKills": 1.830899,
+   "roundSwing": 0.009488,
+   "ecoSwing": 0.027082,
+   "hltv": "https://www.hltv.org/stats/players/24173/tenzy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jboen": {
+   "rating": 1.15,
+   "maps": 185,
+   "rounds": 4165,
+   "netKills": 3.566867,
+   "roundSwing": 0.018062,
+   "ecoSwing": 0.028768,
+   "hltv": "https://www.hltv.org/stats/players/22866/jboen?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "doc": {
+   "rating": 1.15,
+   "maps": 238,
+   "rounds": 5148,
+   "netKills": 1.543124,
+   "roundSwing": 0.009585,
+   "ecoSwing": 0.017751,
+   "hltv": "https://www.hltv.org/stats/players/22911/doc?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "adams": {
+   "rating": 1.15,
+   "maps": 241,
+   "rounds": 5202,
+   "netKills": 2.537486,
+   "roundSwing": 0.010778,
+   "ecoSwing": 0.041643,
+   "hltv": "https://www.hltv.org/stats/players/19698/adams?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "luchov": {
+   "rating": 1.15,
+   "maps": 236,
+   "rounds": 4997,
+   "netKills": 1.291975,
+   "roundSwing": 0.007786,
+   "ecoSwing": 0.020419,
+   "hltv": "https://www.hltv.org/stats/players/20394/luchov?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mail09": {
+   "rating": 1.15,
+   "maps": 253,
+   "rounds": 5550,
+   "netKills": 2.291892,
+   "roundSwing": 0.010526,
+   "ecoSwing": 0.038032,
+   "hltv": "https://www.hltv.org/stats/players/24083/mail09?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "s1mple": {
+   "rating": 1.15,
+   "maps": 113,
+   "rounds": 2420,
+   "netKills": 3.818182,
+   "roundSwing": 0.013408,
+   "ecoSwing": 0.029277,
+   "hltv": "https://www.hltv.org/stats/players/7998/s1mple?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jocab": {
+   "rating": 1.15,
+   "maps": 298,
+   "rounds": 6422,
+   "netKills": 2.630956,
+   "roundSwing": 0.008456,
+   "ecoSwing": 0.038433,
+   "hltv": "https://www.hltv.org/stats/players/22759/jocab?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "pleynnn": {
+   "rating": 1.15,
+   "maps": 210,
+   "rounds": 4589,
+   "netKills": 1.506211,
+   "roundSwing": 0.009877,
+   "ecoSwing": 0.021422,
+   "hltv": "https://www.hltv.org/stats/players/25710/pleynnn?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "consti": {
+   "rating": 1.15,
+   "maps": 213,
+   "rounds": 4434,
+   "netKills": 4.054127,
+   "roundSwing": 0.013666,
+   "ecoSwing": 0.036604,
+   "hltv": "https://www.hltv.org/stats/players/19177/consti?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "heckbnk": {
+   "rating": 1.15,
+   "maps": 337,
+   "rounds": 7297,
+   "netKills": 2.160888,
+   "roundSwing": 0.010369,
+   "ecoSwing": 0.042641,
+   "hltv": "https://www.hltv.org/stats/players/25609/heckbnk?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fazery": {
+   "rating": 1.15,
+   "maps": 125,
+   "rounds": 2710,
+   "netKills": 1.080443,
+   "roundSwing": 0.012133,
+   "ecoSwing": 0.022872,
+   "hltv": "https://www.hltv.org/stats/players/25060/fazery?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "youka": {
+   "rating": 1.15,
+   "maps": 336,
+   "rounds": 7331,
+   "netKills": 3.247579,
+   "roundSwing": 0.017846,
+   "ecoSwing": 0.022796,
+   "hltv": "https://www.hltv.org/stats/players/24190/youka?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ropz": {
+   "rating": 1.14,
+   "maps": 190,
+   "rounds": 4060,
+   "netKills": 3.263054,
+   "roundSwing": 0.01074,
+   "ecoSwing": 0.047955,
+   "hltv": "https://www.hltv.org/stats/players/11816/ropz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sh1ro": {
+   "rating": 1.14,
+   "maps": 187,
+   "rounds": 4019,
+   "netKills": 4.663847,
+   "roundSwing": 0.013194,
+   "ecoSwing": 0.039117,
+   "hltv": "https://www.hltv.org/stats/players/16920/sh1ro?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "b1t": {
+   "rating": 1.14,
+   "maps": 206,
+   "rounds": 4404,
+   "netKills": 1.86376,
+   "roundSwing": 0.009989,
+   "ecoSwing": 0.031827,
+   "hltv": "https://www.hltv.org/stats/players/18987/b1t?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kyousuke": {
+   "rating": 1.14,
+   "maps": 172,
+   "rounds": 3825,
+   "netKills": 1.493333,
+   "roundSwing": 0.004891,
+   "ecoSwing": 0.019991,
+   "hltv": "https://www.hltv.org/stats/players/24177/kyousuke?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "heavygod": {
+   "rating": 1.14,
+   "maps": 229,
+   "rounds": 5004,
+   "netKills": 1.270983,
+   "roundSwing": 0.010218,
+   "ecoSwing": 0.028423,
+   "hltv": "https://www.hltv.org/stats/players/20447/heavygod?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dumau": {
+   "rating": 1.14,
+   "maps": 203,
+   "rounds": 4444,
+   "netKills": 1.944194,
+   "roundSwing": 0.006574,
+   "ecoSwing": 0.024857,
+   "hltv": "https://www.hltv.org/stats/players/15698/dumau?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jackasmo": {
+   "rating": 1.14,
+   "maps": 256,
+   "rounds": 5543,
+   "netKills": 1.649648,
+   "roundSwing": 0.006162,
+   "ecoSwing": 0.028309,
+   "hltv": "https://www.hltv.org/stats/players/23414/jackasmo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "martinezsa": {
+   "rating": 1.14,
+   "maps": 241,
+   "rounds": 5235,
+   "netKills": 3.722636,
+   "roundSwing": 0.016654,
+   "ecoSwing": 0.026853,
+   "hltv": "https://www.hltv.org/stats/players/21239/martinezsa?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "afro": {
+   "rating": 1.14,
+   "maps": 166,
+   "rounds": 3646,
+   "netKills": 3.014811,
+   "roundSwing": 0.019837,
+   "ecoSwing": 0.01988,
+   "hltv": "https://www.hltv.org/stats/players/19926/afro?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "koala": {
+   "rating": 1.14,
+   "maps": 238,
+   "rounds": 5148,
+   "netKills": 2.452214,
+   "roundSwing": 0.014599,
+   "ecoSwing": 0.034551,
+   "hltv": "https://www.hltv.org/stats/players/21170/koala?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "starry": {
+   "rating": 1.14,
+   "maps": 139,
+   "rounds": 3049,
+   "netKills": 2.227616,
+   "roundSwing": 0.006356,
+   "ecoSwing": 0.031565,
+   "hltv": "https://www.hltv.org/stats/players/20254/starry?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sk0r": {
+   "rating": 1.14,
+   "maps": 201,
+   "rounds": 4406,
+   "netKills": 2.304131,
+   "roundSwing": 0.00962,
+   "ecoSwing": 0.02717,
+   "hltv": "https://www.hltv.org/stats/players/18638/sk0r?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "eraa": {
+   "rating": 1.14,
+   "maps": 251,
+   "rounds": 5554,
+   "netKills": 4.247749,
+   "roundSwing": 0.01511,
+   "ecoSwing": 0.024161,
+   "hltv": "https://www.hltv.org/stats/players/16487/eraa?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "polbandana": {
+   "rating": 1.14,
+   "maps": 123,
+   "rounds": 2671,
+   "netKills": 2.453014,
+   "roundSwing": 0.009236,
+   "ecoSwing": 0.035277,
+   "hltv": "https://www.hltv.org/stats/players/22680/polbandana?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "l1seyoung": {
+   "rating": 1.14,
+   "maps": 222,
+   "rounds": 4859,
+   "netKills": 0.839679,
+   "roundSwing": 0.008498,
+   "ecoSwing": 0.010671,
+   "hltv": "https://www.hltv.org/stats/players/25503/l1seyoung?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "slight": {
+   "rating": 1.14,
+   "maps": 199,
+   "rounds": 4185,
+   "netKills": 2.95914,
+   "roundSwing": 0.015737,
+   "ecoSwing": 0.014959,
+   "hltv": "https://www.hltv.org/stats/players/19128/slight?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mahar": {
+   "rating": 1.14,
+   "maps": 123,
+   "rounds": 2685,
+   "netKills": 1.698324,
+   "roundSwing": 0.007526,
+   "ecoSwing": 0.034238,
+   "hltv": "https://www.hltv.org/stats/players/23753/mahar?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ne1xxx": {
+   "rating": 1.14,
+   "maps": 152,
+   "rounds": 3373,
+   "netKills": 1.209606,
+   "roundSwing": 0.004504,
+   "ecoSwing": 0.020364,
+   "hltv": "https://www.hltv.org/stats/players/24406/ne1xxx?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nitzie": {
+   "rating": 1.14,
+   "maps": 243,
+   "rounds": 5306,
+   "netKills": 2.808896,
+   "roundSwing": 0.017484,
+   "ecoSwing": 0.019415,
+   "hltv": "https://www.hltv.org/stats/players/20621/nitzie?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xelex": {
+   "rating": 1.13,
+   "maps": 319,
+   "rounds": 6987,
+   "netKills": 1.645341,
+   "roundSwing": 0.007803,
+   "ecoSwing": 0.024822,
+   "hltv": "https://www.hltv.org/stats/players/24457/xelex?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "device": {
+   "rating": 1.13,
+   "maps": 233,
+   "rounds": 4935,
+   "netKills": 3.496657,
+   "roundSwing": 0.015753,
+   "ecoSwing": 0.021952,
+   "hltv": "https://www.hltv.org/stats/players/7592/device?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "alistair": {
+   "rating": 1.13,
+   "maps": 173,
+   "rounds": 3631,
+   "netKills": 3.192509,
+   "roundSwing": 0.018934,
+   "ecoSwing": 0.016918,
+   "hltv": "https://www.hltv.org/stats/players/11139/alistair?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "n0rb3r7": {
+   "rating": 1.13,
+   "maps": 274,
+   "rounds": 5898,
+   "netKills": 0.785351,
+   "roundSwing": 0.009319,
+   "ecoSwing": 0.016131,
+   "hltv": "https://www.hltv.org/stats/players/16612/n0rb3r7?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "decenty": {
+   "rating": 1.13,
+   "maps": 253,
+   "rounds": 5553,
+   "netKills": 2.398703,
+   "roundSwing": 0.00542,
+   "ecoSwing": 0.029485,
+   "hltv": "https://www.hltv.org/stats/players/20183/decenty?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "saadzin": {
+   "rating": 1.13,
+   "maps": 271,
+   "rounds": 5883,
+   "netKills": 4.00204,
+   "roundSwing": 0.017854,
+   "ecoSwing": 0.033839,
+   "hltv": "https://www.hltv.org/stats/players/22965/saadzin?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "rez": {
+   "rating": 1.13,
+   "maps": 180,
+   "rounds": 3948,
+   "netKills": 1.617021,
+   "roundSwing": 0.00876,
+   "ecoSwing": 0.024731,
+   "hltv": "https://www.hltv.org/stats/players/9278/rez?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xeedo": {
+   "rating": 1.13,
+   "maps": 300,
+   "rounds": 6475,
+   "netKills": 0.982239,
+   "roundSwing": 0.004938,
+   "ecoSwing": 0.018558,
+   "hltv": "https://www.hltv.org/stats/players/22886/xeedo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dgt": {
+   "rating": 1.13,
+   "maps": 236,
+   "rounds": 4997,
+   "netKills": 2.737643,
+   "roundSwing": 0.008558,
+   "ecoSwing": 0.03466,
+   "hltv": "https://www.hltv.org/stats/players/14736/dgt?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "huasopeek": {
+   "rating": 1.13,
+   "maps": 236,
+   "rounds": 4997,
+   "netKills": 0.941365,
+   "roundSwing": 0.011607,
+   "ecoSwing": 0.018503,
+   "hltv": "https://www.hltv.org/stats/players/22613/huasopeek?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "flouzer": {
+   "rating": 1.13,
+   "maps": 351,
+   "rounds": 7668,
+   "netKills": 0.954617,
+   "roundSwing": 0.007045,
+   "ecoSwing": 0.013492,
+   "hltv": "https://www.hltv.org/stats/players/24568/flouzer?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dawy": {
+   "rating": 1.13,
+   "maps": 194,
+   "rounds": 4249,
+   "netKills": 1.68322,
+   "roundSwing": 0.00486,
+   "ecoSwing": 0.019534,
+   "hltv": "https://www.hltv.org/stats/players/24282/dawy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ex1st": {
+   "rating": 1.13,
+   "maps": 301,
+   "rounds": 6721,
+   "netKills": 0.828448,
+   "roundSwing": 0.008999,
+   "ecoSwing": 0.017191,
+   "hltv": "https://www.hltv.org/stats/players/20960/ex1st?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "topo": {
+   "rating": 1.13,
+   "maps": 284,
+   "rounds": 6055,
+   "netKills": 3.460281,
+   "roundSwing": 0.01623,
+   "ecoSwing": 0.023954,
+   "hltv": "https://www.hltv.org/stats/players/24326/topo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "gbb": {
+   "rating": 1.13,
+   "maps": 274,
+   "rounds": 5899,
+   "netKills": 1.415833,
+   "roundSwing": 0.00772,
+   "ecoSwing": 0.021714,
+   "hltv": "https://www.hltv.org/stats/players/20522/gbb?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "gehji": {
+   "rating": 1.13,
+   "maps": 152,
+   "rounds": 3373,
+   "netKills": 1.302105,
+   "roundSwing": 0.00508,
+   "ecoSwing": 0.024559,
+   "hltv": "https://www.hltv.org/stats/players/24319/gehji?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "travis": {
+   "rating": 1.13,
+   "maps": 383,
+   "rounds": 8382,
+   "netKills": 1.465999,
+   "roundSwing": 0.008693,
+   "ecoSwing": 0.031738,
+   "hltv": "https://www.hltv.org/stats/players/16948/travis?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "makazze": {
+   "rating": 1.12,
+   "maps": 206,
+   "rounds": 4404,
+   "netKills": 0.39782,
+   "roundSwing": 0.007015,
+   "ecoSwing": 0.005217,
+   "hltv": "https://www.hltv.org/stats/players/22673/makazze?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "spinx": {
+   "rating": 1.12,
+   "maps": 212,
+   "rounds": 4523,
+   "netKills": 2.064117,
+   "roundSwing": 0.008458,
+   "ecoSwing": 0.029075,
+   "hltv": "https://www.hltv.org/stats/players/18221/spinx?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xertion": {
+   "rating": 1.12,
+   "maps": 212,
+   "rounds": 4523,
+   "netKills": 0.907362,
+   "roundSwing": 0.006772,
+   "ecoSwing": 0.010691,
+   "hltv": "https://www.hltv.org/stats/players/20312/xertion?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "wicadia": {
+   "rating": 1.12,
+   "maps": 212,
+   "rounds": 4604,
+   "netKills": 1.866203,
+   "roundSwing": 0.006897,
+   "ecoSwing": 0.021704,
+   "hltv": "https://www.hltv.org/stats/players/21243/wicadia?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "artfr0st": {
+   "rating": 1.12,
+   "maps": 272,
+   "rounds": 5890,
+   "netKills": 4.270289,
+   "roundSwing": 0.017773,
+   "ecoSwing": 0.033812,
+   "hltv": "https://www.hltv.org/stats/players/21348/artfr0st?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nqz": {
+   "rating": 1.12,
+   "maps": 149,
+   "rounds": 3293,
+   "netKills": 2.784087,
+   "roundSwing": 0.017372,
+   "ecoSwing": 0.018288,
+   "hltv": "https://www.hltv.org/stats/players/19694/nqz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tomaszin": {
+   "rating": 1.12,
+   "maps": 197,
+   "rounds": 4346,
+   "netKills": 1.082375,
+   "roundSwing": 0.005105,
+   "ecoSwing": 0.018092,
+   "hltv": "https://www.hltv.org/stats/players/22570/tomaszin?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cairne": {
+   "rating": 1.12,
+   "maps": 222,
+   "rounds": 4806,
+   "netKills": 1.383271,
+   "roundSwing": 0.008366,
+   "ecoSwing": 0.024553,
+   "hltv": "https://www.hltv.org/stats/players/24283/cairne?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "npl": {
+   "rating": 1.12,
+   "maps": 194,
+   "rounds": 4206,
+   "netKills": 1.061341,
+   "roundSwing": 0.00682,
+   "ecoSwing": 0.017579,
+   "hltv": "https://www.hltv.org/stats/players/21708/npl?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "masval": {
+   "rating": 1.12,
+   "maps": 237,
+   "rounds": 5204,
+   "netKills": 0.516526,
+   "roundSwing": 0.011519,
+   "ecoSwing": 0.021694,
+   "hltv": "https://www.hltv.org/stats/players/19874/masval?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "stressarn": {
+   "rating": 1.12,
+   "maps": 234,
+   "rounds": 5109,
+   "netKills": 2.287728,
+   "roundSwing": 0.005844,
+   "ecoSwing": 0.031107,
+   "hltv": "https://www.hltv.org/stats/players/23459/stressarn?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "twistzz": {
+   "rating": 1.12,
+   "maps": 174,
+   "rounds": 3803,
+   "netKills": 0.814094,
+   "roundSwing": 0.007276,
+   "ecoSwing": 0.022702,
+   "hltv": "https://www.hltv.org/stats/players/10394/twistzz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "m1n1": {
+   "rating": 1.12,
+   "maps": 144,
+   "rounds": 3196,
+   "netKills": 4.400501,
+   "roundSwing": 0.014348,
+   "ecoSwing": 0.027684,
+   "hltv": "https://www.hltv.org/stats/players/17675/m1n1?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cacanito": {
+   "rating": 1.12,
+   "maps": 115,
+   "rounds": 2567,
+   "netKills": 1.49591,
+   "roundSwing": 0.003852,
+   "ecoSwing": 0.018465,
+   "hltv": "https://www.hltv.org/stats/players/18790/cacanito?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "hext": {
+   "rating": 1.12,
+   "maps": 161,
+   "rounds": 3451,
+   "netKills": 1.293538,
+   "roundSwing": 0.010178,
+   "ecoSwing": 0.033106,
+   "hltv": "https://www.hltv.org/stats/players/18838/hext?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sdaim": {
+   "rating": 1.12,
+   "maps": 342,
+   "rounds": 7394,
+   "netKills": 0.548553,
+   "roundSwing": 0.010321,
+   "ecoSwing": 0.009684,
+   "hltv": "https://www.hltv.org/stats/players/23047/sdaim?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "grim": {
+   "rating": 1.12,
+   "maps": 143,
+   "rounds": 2978,
+   "netKills": 0.886501,
+   "roundSwing": 0.006374,
+   "ecoSwing": 0.009682,
+   "hltv": "https://www.hltv.org/stats/players/13578/grim?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jeorge": {
+   "rating": 1.12,
+   "maps": 195,
+   "rounds": 4076,
+   "netKills": 1.2895,
+   "roundSwing": 0.007007,
+   "ecoSwing": 0.024608,
+   "hltv": "https://www.hltv.org/stats/players/20333/jeorge?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "snav": {
+   "rating": 1.12,
+   "maps": 214,
+   "rounds": 4413,
+   "netKills": 1.664174,
+   "roundSwing": 0.006478,
+   "ecoSwing": 0.023531,
+   "hltv": "https://www.hltv.org/stats/players/19711/snav?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tikuak": {
+   "rating": 1.12,
+   "maps": 197,
+   "rounds": 4341,
+   "netKills": 1.376641,
+   "roundSwing": 0.006703,
+   "ecoSwing": 0.021131,
+   "hltv": "https://www.hltv.org/stats/players/25510/tikuak?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "matheos": {
+   "rating": 1.12,
+   "maps": 232,
+   "rounds": 5081,
+   "netKills": 0.935249,
+   "roundSwing": 0.006218,
+   "ecoSwing": 0.012546,
+   "hltv": "https://www.hltv.org/stats/players/24332/matheos?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ltz": {
+   "rating": 1.12,
+   "maps": 264,
+   "rounds": 5635,
+   "netKills": 1.40976,
+   "roundSwing": 0.007605,
+   "ecoSwing": 0.02568,
+   "hltv": "https://www.hltv.org/stats/players/23587/ltz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "karnez": {
+   "rating": 1.12,
+   "maps": 480,
+   "rounds": 10352,
+   "netKills": 1.131376,
+   "roundSwing": 0.006911,
+   "ecoSwing": 0.01424,
+   "hltv": "https://www.hltv.org/stats/players/22676/karnez?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "executor": {
+   "rating": 1.12,
+   "maps": 287,
+   "rounds": 6199,
+   "netKills": 2.121633,
+   "roundSwing": 0.011633,
+   "ecoSwing": 0.020039,
+   "hltv": "https://www.hltv.org/stats/players/22927/executor?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "squezxc": {
+   "rating": 1.12,
+   "maps": 207,
+   "rounds": 4524,
+   "netKills": 2.175066,
+   "roundSwing": 0.015722,
+   "ecoSwing": 0.011593,
+   "hltv": "https://www.hltv.org/stats/players/24924/squezxc?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "shane": {
+   "rating": 1.12,
+   "maps": 153,
+   "rounds": 3126,
+   "netKills": 1.166987,
+   "roundSwing": 0.006868,
+   "ecoSwing": 0.026135,
+   "hltv": "https://www.hltv.org/stats/players/19709/shane?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tomate": {
+   "rating": 1.12,
+   "maps": 274,
+   "rounds": 5899,
+   "netKills": 1.733175,
+   "roundSwing": 0.010591,
+   "ecoSwing": 0.031503,
+   "hltv": "https://www.hltv.org/stats/players/23551/tomate?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ta9z": {
+   "rating": 1.12,
+   "maps": 123,
+   "rounds": 2690,
+   "netKills": 0.794052,
+   "roundSwing": 0.005829,
+   "ecoSwing": 0.015336,
+   "hltv": "https://www.hltv.org/stats/players/25955/ta9z?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "niko": {
+   "rating": 1.11,
+   "maps": 182,
+   "rounds": 4045,
+   "netKills": 0.973053,
+   "roundSwing": 0.008163,
+   "ecoSwing": 0.018625,
+   "hltv": "https://www.hltv.org/stats/players/3741/niko?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "stavn": {
+   "rating": 1.11,
+   "maps": 170,
+   "rounds": 3742,
+   "netKills": 3.11705,
+   "roundSwing": 0.015584,
+   "ecoSwing": 0.012894,
+   "hltv": "https://www.hltv.org/stats/players/10994/stavn?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "naf": {
+   "rating": 1.11,
+   "maps": 172,
+   "rounds": 3718,
+   "netKills": 1.220011,
+   "roundSwing": 0.008392,
+   "ecoSwing": 0.026749,
+   "hltv": "https://www.hltv.org/stats/players/8520/naf?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "elige": {
+   "rating": 1.11,
+   "maps": 179,
+   "rounds": 3867,
+   "netKills": 0.831652,
+   "roundSwing": 0.001027,
+   "ecoSwing": 0.013329,
+   "hltv": "https://www.hltv.org/stats/players/8738/elige?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "gr1ks": {
+   "rating": 1.11,
+   "maps": 209,
+   "rounds": 4483,
+   "netKills": 3.447691,
+   "roundSwing": 0.011371,
+   "ecoSwing": 0.021351,
+   "hltv": "https://www.hltv.org/stats/players/22884/gr1ks?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mazay": {
+   "rating": 1.11,
+   "maps": 134,
+   "rounds": 2888,
+   "netKills": 0.99723,
+   "roundSwing": 0.006531,
+   "ecoSwing": 0.015828,
+   "hltv": "https://www.hltv.org/stats/players/25228/mazay?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "slaxz-": {
+   "rating": 1.11,
+   "maps": 187,
+   "rounds": 3988,
+   "netKills": 3.165496,
+   "roundSwing": 0.016722,
+   "ecoSwing": 0.020077,
+   "hltv": "https://www.hltv.org/stats/players/15370/slaxz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fl4mus": {
+   "rating": 1.11,
+   "maps": 162,
+   "rounds": 3489,
+   "netKills": 1.16939,
+   "roundSwing": 0.004617,
+   "ecoSwing": 0.014906,
+   "hltv": "https://www.hltv.org/stats/players/20994/fl4mus?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "r3salt": {
+   "rating": 1.11,
+   "maps": 288,
+   "rounds": 6170,
+   "netKills": 0.809076,
+   "roundSwing": 0.003425,
+   "ecoSwing": 0.016243,
+   "hltv": "https://www.hltv.org/stats/players/20709/r3salt?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "djon8": {
+   "rating": 1.11,
+   "maps": 362,
+   "rounds": 7764,
+   "netKills": 1.42813,
+   "roundSwing": 0.004458,
+   "ecoSwing": 0.017806,
+   "hltv": "https://www.hltv.org/stats/players/24171/djon8?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "story": {
+   "rating": 1.11,
+   "maps": 137,
+   "rounds": 2956,
+   "netKills": 3.450609,
+   "roundSwing": 0.01274,
+   "ecoSwing": 0.020924,
+   "hltv": "https://www.hltv.org/stats/players/20462/story?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "forsyy": {
+   "rating": 1.11,
+   "maps": 239,
+   "rounds": 5305,
+   "netKills": 3.573987,
+   "roundSwing": 0.011968,
+   "ecoSwing": 0.028465,
+   "hltv": "https://www.hltv.org/stats/players/19069/forsyy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kylar": {
+   "rating": 1.11,
+   "maps": 299,
+   "rounds": 6605,
+   "netKills": 0.988342,
+   "roundSwing": 0.009519,
+   "ecoSwing": 0.026545,
+   "hltv": "https://www.hltv.org/stats/players/19114/kylar?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "vldn": {
+   "rating": 1.11,
+   "maps": 226,
+   "rounds": 4847,
+   "netKills": 1.119043,
+   "roundSwing": 0.008894,
+   "ecoSwing": 0.023133,
+   "hltv": "https://www.hltv.org/stats/players/20813/vldn?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "raijin": {
+   "rating": 1.11,
+   "maps": 289,
+   "rounds": 6260,
+   "netKills": 0.91246,
+   "roundSwing": 0.008883,
+   "ecoSwing": 0.009644,
+   "hltv": "https://www.hltv.org/stats/players/20207/raijin?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "z1nny": {
+   "rating": 1.11,
+   "maps": 286,
+   "rounds": 6180,
+   "netKills": 0.438835,
+   "roundSwing": 0.005379,
+   "ecoSwing": 0.013743,
+   "hltv": "https://www.hltv.org/stats/players/22040/z1nny?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kwezz": {
+   "rating": 1.11,
+   "maps": 206,
+   "rounds": 4510,
+   "netKills": 0.931264,
+   "roundSwing": 0.00431,
+   "ecoSwing": 0.013113,
+   "hltv": "https://www.hltv.org/stats/players/13170/kwezz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zesta": {
+   "rating": 1.11,
+   "maps": 204,
+   "rounds": 4448,
+   "netKills": 0.911871,
+   "roundSwing": 0.008336,
+   "ecoSwing": 0.017293,
+   "hltv": "https://www.hltv.org/stats/players/23457/zesta?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "magic": {
+   "rating": 1.11,
+   "maps": 139,
+   "rounds": 3149,
+   "netKills": 2.827564,
+   "roundSwing": 0.011331,
+   "ecoSwing": 0.025512,
+   "hltv": "https://www.hltv.org/stats/players/23589/magic?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tak": {
+   "rating": 1.11,
+   "maps": 217,
+   "rounds": 4850,
+   "netKills": 1.276701,
+   "roundSwing": 0.003018,
+   "ecoSwing": 0.020348,
+   "hltv": "https://www.hltv.org/stats/players/21272/tak?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jresy": {
+   "rating": 1.11,
+   "maps": 163,
+   "rounds": 3434,
+   "netKills": 0.027956,
+   "roundSwing": 0.004602,
+   "ecoSwing": -0.001019,
+   "hltv": "https://www.hltv.org/stats/players/21250/jresy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "lugsen": {
+   "rating": 1.11,
+   "maps": 190,
+   "rounds": 4015,
+   "netKills": 2.618182,
+   "roundSwing": 0.013618,
+   "ecoSwing": 0.016073,
+   "hltv": "https://www.hltv.org/stats/players/23274/lugsen?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "redstar": {
+   "rating": 1.11,
+   "maps": 213,
+   "rounds": 4478,
+   "netKills": 2.411791,
+   "roundSwing": 0.007308,
+   "ecoSwing": 0.031716,
+   "hltv": "https://www.hltv.org/stats/players/15369/redstar?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ogwizard": {
+   "rating": 1.11,
+   "maps": 217,
+   "rounds": 4514,
+   "netKills": 3.615419,
+   "roundSwing": 0.013504,
+   "ecoSwing": 0.032029,
+   "hltv": "https://www.hltv.org/stats/players/22967/ogwizard?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jimpphat": {
+   "rating": 1.1,
+   "maps": 157,
+   "rounds": 3378,
+   "netKills": 1.790409,
+   "roundSwing": 0.007014,
+   "ecoSwing": 0.033228,
+   "hltv": "https://www.hltv.org/stats/players/18850/jimpphat?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "adamb": {
+   "rating": 1.1,
+   "maps": 179,
+   "rounds": 3914,
+   "netKills": 1.428717,
+   "roundSwing": 0.004721,
+   "ecoSwing": 0.024578,
+   "hltv": "https://www.hltv.org/stats/players/20878/adamb?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xkacpersky": {
+   "rating": 1.1,
+   "maps": 233,
+   "rounds": 5128,
+   "netKills": 0.425897,
+   "roundSwing": 0.004826,
+   "ecoSwing": 0.005353,
+   "hltv": "https://www.hltv.org/stats/players/23372/xkacpersky?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kair0n-": {
+   "rating": 1.1,
+   "maps": 331,
+   "rounds": 7257,
+   "netKills": 0.846631,
+   "roundSwing": 0.005703,
+   "ecoSwing": 0.008434,
+   "hltv": "https://www.hltv.org/stats/players/19920/kair0n?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "khan": {
+   "rating": 1.1,
+   "maps": 331,
+   "rounds": 7243,
+   "netKills": 2.902665,
+   "roundSwing": 0.013415,
+   "ecoSwing": 0.013916,
+   "hltv": "https://www.hltv.org/stats/players/23317/khan?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ksloks": {
+   "rating": 1.1,
+   "maps": 201,
+   "rounds": 4317,
+   "netKills": 1.834607,
+   "roundSwing": 0.006389,
+   "ecoSwing": 0.024231,
+   "hltv": "https://www.hltv.org/stats/players/22182/ksloks?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ins": {
+   "rating": 1.1,
+   "maps": 137,
+   "rounds": 2851,
+   "netKills": 0.867064,
+   "roundSwing": 0.003371,
+   "ecoSwing": 0.01695,
+   "hltv": "https://www.hltv.org/stats/players/11140/ins?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kvem": {
+   "rating": 1.1,
+   "maps": 242,
+   "rounds": 5296,
+   "netKills": 1.028701,
+   "roundSwing": 0.002224,
+   "ecoSwing": 0.007609,
+   "hltv": "https://www.hltv.org/stats/players/21452/kvem?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "frontales": {
+   "rating": 1.1,
+   "maps": 250,
+   "rounds": 5367,
+   "netKills": 2.768027,
+   "roundSwing": 0.014131,
+   "ecoSwing": 0.017545,
+   "hltv": "https://www.hltv.org/stats/players/24806/frontales?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "lake": {
+   "rating": 1.1,
+   "maps": 182,
+   "rounds": 3866,
+   "netKills": 0.049664,
+   "roundSwing": 0.004591,
+   "ecoSwing": 0.000908,
+   "hltv": "https://www.hltv.org/stats/players/22921/lake?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "rainwaker": {
+   "rating": 1.1,
+   "maps": 166,
+   "rounds": 3646,
+   "netKills": 0.855732,
+   "roundSwing": 0.008571,
+   "ecoSwing": 0.019131,
+   "hltv": "https://www.hltv.org/stats/players/17145/rainwaker?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "noway": {
+   "rating": 1.1,
+   "maps": 270,
+   "rounds": 5918,
+   "netKills": 1.208516,
+   "roundSwing": 0.005991,
+   "ecoSwing": 0.020254,
+   "hltv": "https://www.hltv.org/stats/players/22564/noway?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "joey": {
+   "rating": 1.1,
+   "maps": 237,
+   "rounds": 5204,
+   "netKills": 1.074558,
+   "roundSwing": 0.003622,
+   "ecoSwing": 0.014971,
+   "hltv": "https://www.hltv.org/stats/players/25253/joey?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "clax": {
+   "rating": 1.1,
+   "maps": 189,
+   "rounds": 3997,
+   "netKills": 1.116838,
+   "roundSwing": 0.003187,
+   "ecoSwing": 0.026489,
+   "hltv": "https://www.hltv.org/stats/players/12004/clax?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kashl1d": {
+   "rating": 1.1,
+   "maps": 300,
+   "rounds": 6475,
+   "netKills": 2.075676,
+   "roundSwing": 0.017077,
+   "ecoSwing": 0.014833,
+   "hltv": "https://www.hltv.org/stats/players/23686/kashl1d?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "qw1nk1": {
+   "rating": 1.1,
+   "maps": 300,
+   "rounds": 6475,
+   "netKills": 0.088958,
+   "roundSwing": 0.007491,
+   "ecoSwing": 0.010652,
+   "hltv": "https://www.hltv.org/stats/players/24725/qw1nk1?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nemanha": {
+   "rating": 1.1,
+   "maps": 226,
+   "rounds": 4899,
+   "netKills": -0.230251,
+   "roundSwing": 0.006021,
+   "ecoSwing": -0.000949,
+   "hltv": "https://www.hltv.org/stats/players/8311/nemanha?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "westmelon": {
+   "rating": 1.1,
+   "maps": 139,
+   "rounds": 3049,
+   "netKills": 0.354214,
+   "roundSwing": 0.002062,
+   "ecoSwing": 0.008059,
+   "hltv": "https://www.hltv.org/stats/players/16551/westmelon?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nickyb": {
+   "rating": 1.1,
+   "maps": 236,
+   "rounds": 5144,
+   "netKills": 0.335925,
+   "roundSwing": 0.007406,
+   "ecoSwing": 0.012428,
+   "hltv": "https://www.hltv.org/stats/players/24104/nickyb?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ayuki": {
+   "rating": 1.1,
+   "maps": 353,
+   "rounds": 7698,
+   "netKills": 0.910366,
+   "roundSwing": 0.007478,
+   "ecoSwing": 0.019677,
+   "hltv": "https://www.hltv.org/stats/players/25807/ayuki?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "s0und": {
+   "rating": 1.1,
+   "maps": 170,
+   "rounds": 3571,
+   "netKills": 1.155979,
+   "roundSwing": 0.005306,
+   "ecoSwing": 0.022375,
+   "hltv": "https://www.hltv.org/stats/players/19817/s0und?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "podi": {
+   "rating": 1.1,
+   "maps": 160,
+   "rounds": 3523,
+   "netKills": 2.990633,
+   "roundSwing": 0.012368,
+   "ecoSwing": 0.017923,
+   "hltv": "https://www.hltv.org/stats/players/21815/podi?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "m1key": {
+   "rating": 1.1,
+   "maps": 270,
+   "rounds": 5952,
+   "netKills": 1.383065,
+   "roundSwing": 0.005514,
+   "ecoSwing": 0.022327,
+   "hltv": "https://www.hltv.org/stats/players/21165/m1key?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jee": {
+   "rating": 1.1,
+   "maps": 159,
+   "rounds": 3265,
+   "netKills": 2.947626,
+   "roundSwing": 0.011229,
+   "ecoSwing": 0.014701,
+   "hltv": "https://www.hltv.org/stats/players/20702/jee?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "exit": {
+   "rating": 1.1,
+   "maps": 207,
+   "rounds": 4407,
+   "netKills": 1.601089,
+   "roundSwing": 0.007306,
+   "ecoSwing": 0.030613,
+   "hltv": "https://www.hltv.org/stats/players/11154/exit?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cjoffo": {
+   "rating": 1.1,
+   "maps": 401,
+   "rounds": 8484,
+   "netKills": 1.405941,
+   "roundSwing": 0.008169,
+   "ecoSwing": 0.033677,
+   "hltv": "https://www.hltv.org/stats/players/21302/cjoffo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "aldikon": {
+   "rating": 1.1,
+   "maps": 122,
+   "rounds": 2610,
+   "netKills": 2.317241,
+   "roundSwing": 0.013852,
+   "ecoSwing": 0.006509,
+   "hltv": "https://www.hltv.org/stats/players/25009/aldikon?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "botpa1": {
+   "rating": 1.1,
+   "maps": 254,
+   "rounds": 5418,
+   "netKills": -0.00443,
+   "roundSwing": 0.005746,
+   "ecoSwing": 0.006946,
+   "hltv": "https://www.hltv.org/stats/players/25010/botpa1?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zanto": {
+   "rating": 1.1,
+   "maps": 206,
+   "rounds": 4510,
+   "netKills": 0.292683,
+   "roundSwing": 0.00946,
+   "ecoSwing": 0.017324,
+   "hltv": "https://www.hltv.org/stats/players/21381/zanto?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "peeping": {
+   "rating": 1.1,
+   "maps": 186,
+   "rounds": 3915,
+   "netKills": 0.631418,
+   "roundSwing": 0.0044,
+   "ecoSwing": 0.00542,
+   "hltv": "https://www.hltv.org/stats/players/22135/peeping?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ivz": {
+   "rating": 1.1,
+   "maps": 204,
+   "rounds": 4409,
+   "netKills": 2.057609,
+   "roundSwing": 0.013487,
+   "ecoSwing": 0.010756,
+   "hltv": "https://www.hltv.org/stats/players/20992/ivz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "guty": {
+   "rating": 1.1,
+   "maps": 200,
+   "rounds": 4272,
+   "netKills": 0.466292,
+   "roundSwing": 0.003924,
+   "ecoSwing": 0.014068,
+   "hltv": "https://www.hltv.org/stats/players/24749/guty?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xerolte": {
+   "rating": 1.1,
+   "maps": 221,
+   "rounds": 4785,
+   "netKills": 0.797492,
+   "roundSwing": 0.004043,
+   "ecoSwing": 0.017418,
+   "hltv": "https://www.hltv.org/stats/players/20703/xerolte?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "alisson": {
+   "rating": 1.1,
+   "maps": 291,
+   "rounds": 6032,
+   "netKills": 2.263926,
+   "roundSwing": 0.00382,
+   "ecoSwing": 0.027158,
+   "hltv": "https://www.hltv.org/stats/players/20521/alisson?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "flierax": {
+   "rating": 1.1,
+   "maps": 215,
+   "rounds": 4739,
+   "netKills": 3.428571,
+   "roundSwing": 0.013952,
+   "ecoSwing": 0.020211,
+   "hltv": "https://www.hltv.org/stats/players/23642/flierax?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "yumsan": {
+   "rating": 1.1,
+   "maps": 471,
+   "rounds": 10396,
+   "netKills": 2.424009,
+   "roundSwing": 0.011714,
+   "ecoSwing": 0.012799,
+   "hltv": "https://www.hltv.org/stats/players/20504/yumsan?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "finw": {
+   "rating": 1.1,
+   "maps": 344,
+   "rounds": 7431,
+   "netKills": 0.878482,
+   "roundSwing": 0.005699,
+   "ecoSwing": 0.019815,
+   "hltv": "https://www.hltv.org/stats/players/22961/finw?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kusme": {
+   "rating": 1.1,
+   "maps": 258,
+   "rounds": 5760,
+   "netKills": 0.5375,
+   "roundSwing": 0.005866,
+   "ecoSwing": 0.016767,
+   "hltv": "https://www.hltv.org/stats/players/23628/kusme?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "maxster": {
+   "rating": 1.1,
+   "maps": 156,
+   "rounds": 3450,
+   "netKills": 1.481739,
+   "roundSwing": 0.009607,
+   "ecoSwing": 0.027208,
+   "hltv": "https://www.hltv.org/stats/players/20879/maxster?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mokuj1n": {
+   "rating": 1.1,
+   "maps": 225,
+   "rounds": 4790,
+   "netKills": 1.02714,
+   "roundSwing": 0.006736,
+   "ecoSwing": 0.021384,
+   "hltv": "https://www.hltv.org/stats/players/24176/mokuj1n?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "yiksrezo": {
+   "rating": 1.1,
+   "maps": 321,
+   "rounds": 6967,
+   "netKills": 0.978326,
+   "roundSwing": 0.004361,
+   "ecoSwing": 0.013537,
+   "hltv": "https://www.hltv.org/stats/players/24485/yiksrezo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "owner": {
+   "rating": 1.1,
+   "maps": 262,
+   "rounds": 5534,
+   "netKills": 0.585472,
+   "roundSwing": 0.003696,
+   "ecoSwing": 0.010202,
+   "hltv": "https://www.hltv.org/stats/players/20422/owner?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "oz1k": {
+   "rating": 1.1,
+   "maps": 228,
+   "rounds": 4978,
+   "netKills": 0.269988,
+   "roundSwing": 0.005803,
+   "ecoSwing": 0.014832,
+   "hltv": "https://www.hltv.org/stats/players/23771/oz1k?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xfl0ud": {
+   "rating": 1.09,
+   "maps": 155,
+   "rounds": 3316,
+   "netKills": 0.007238,
+   "roundSwing": 0.003928,
+   "ecoSwing": 0.003102,
+   "hltv": "https://www.hltv.org/stats/players/19187/xfl0ud?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dem0n": {
+   "rating": 1.09,
+   "maps": 173,
+   "rounds": 3755,
+   "netKills": 0.926764,
+   "roundSwing": 0.003779,
+   "ecoSwing": 0.022898,
+   "hltv": "https://www.hltv.org/stats/players/20584/dem0n?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dziugss": {
+   "rating": 1.09,
+   "maps": 173,
+   "rounds": 3755,
+   "netKills": 0.543276,
+   "roundSwing": 0.005812,
+   "ecoSwing": 0.014271,
+   "hltv": "https://www.hltv.org/stats/players/23553/dziugss?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "try": {
+   "rating": 1.09,
+   "maps": 180,
+   "rounds": 4023,
+   "netKills": 2.923192,
+   "roundSwing": 0.010349,
+   "ecoSwing": 0.013781,
+   "hltv": "https://www.hltv.org/stats/players/19869/try?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jdc": {
+   "rating": 1.09,
+   "maps": 207,
+   "rounds": 4439,
+   "netKills": 0.600135,
+   "roundSwing": 0.003462,
+   "ecoSwing": 0.007779,
+   "hltv": "https://www.hltv.org/stats/players/14929/jdc?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "modo": {
+   "rating": 1.09,
+   "maps": 236,
+   "rounds": 5160,
+   "netKills": 3.609302,
+   "roundSwing": 0.012083,
+   "ecoSwing": 0.022317,
+   "hltv": "https://www.hltv.org/stats/players/21113/modo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tex1y": {
+   "rating": 1.09,
+   "maps": 338,
+   "rounds": 7299,
+   "netKills": 1.042335,
+   "roundSwing": 0.005598,
+   "ecoSwing": 0.016276,
+   "hltv": "https://www.hltv.org/stats/players/22930/tex1y?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tronic": {
+   "rating": 1.09,
+   "maps": 109,
+   "rounds": 2414,
+   "netKills": 2.614747,
+   "roundSwing": 0.012016,
+   "ecoSwing": 0.01727,
+   "hltv": "https://www.hltv.org/stats/players/26180/tronic?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "h4san4tor": {
+   "rating": 1.09,
+   "maps": 442,
+   "rounds": 9765,
+   "netKills": 0.265438,
+   "roundSwing": 0.001165,
+   "ecoSwing": 0.003931,
+   "hltv": "https://www.hltv.org/stats/players/22189/h4san4tor?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sowalio": {
+   "rating": 1.09,
+   "maps": 311,
+   "rounds": 6665,
+   "netKills": 1.109077,
+   "roundSwing": 0.00488,
+   "ecoSwing": 0.018294,
+   "hltv": "https://www.hltv.org/stats/players/22325/sowalio?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "z1k4": {
+   "rating": 1.09,
+   "maps": 358,
+   "rounds": 7835,
+   "netKills": 2.845692,
+   "roundSwing": 0.010929,
+   "ecoSwing": 0.010293,
+   "hltv": "https://www.hltv.org/stats/players/23762/z1k4?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sonic": {
+   "rating": 1.09,
+   "maps": 155,
+   "rounds": 3303,
+   "netKills": 0.319709,
+   "roundSwing": 0.003703,
+   "ecoSwing": 0.007322,
+   "hltv": "https://www.hltv.org/stats/players/8711/sonic?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "shield": {
+   "rating": 1.09,
+   "maps": 183,
+   "rounds": 3913,
+   "netKills": 2.809098,
+   "roundSwing": 0.01406,
+   "ecoSwing": 0.016276,
+   "hltv": "https://www.hltv.org/stats/players/17117/shield?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cool4st": {
+   "rating": 1.09,
+   "maps": 169,
+   "rounds": 3697,
+   "netKills": 1.973492,
+   "roundSwing": 0.009419,
+   "ecoSwing": 0.008645,
+   "hltv": "https://www.hltv.org/stats/players/19537/cool4st?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "rkzinho": {
+   "rating": 1.09,
+   "maps": 196,
+   "rounds": 4189,
+   "netKills": 1.306278,
+   "roundSwing": 0.005968,
+   "ecoSwing": 0.025587,
+   "hltv": "https://www.hltv.org/stats/players/25087/rkzinho?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sn0w": {
+   "rating": 1.09,
+   "maps": 210,
+   "rounds": 4655,
+   "netKills": 1.603437,
+   "roundSwing": 0.010181,
+   "ecoSwing": 0.008374,
+   "hltv": "https://www.hltv.org/stats/players/24584/sn0w?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "marat2k": {
+   "rating": 1.09,
+   "maps": 228,
+   "rounds": 5060,
+   "netKills": 1.242688,
+   "roundSwing": 0.007316,
+   "ecoSwing": 0.024078,
+   "hltv": "https://www.hltv.org/stats/players/21650/marat2k?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dragon": {
+   "rating": 1.09,
+   "maps": 325,
+   "rounds": 6961,
+   "netKills": 1.241201,
+   "roundSwing": 0.005124,
+   "ecoSwing": 0.015029,
+   "hltv": "https://www.hltv.org/stats/players/20253/dragon?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "synyx": {
+   "rating": 1.09,
+   "maps": 256,
+   "rounds": 5532,
+   "netKills": 0.806941,
+   "roundSwing": 0.003726,
+   "ecoSwing": 0.013445,
+   "hltv": "https://www.hltv.org/stats/players/20402/synyx?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "miq": {
+   "rating": 1.09,
+   "maps": 188,
+   "rounds": 4119,
+   "netKills": 0.722505,
+   "roundSwing": 0.007614,
+   "ecoSwing": -0.004894,
+   "hltv": "https://www.hltv.org/stats/players/22333/miq?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "pancc": {
+   "rating": 1.09,
+   "maps": 164,
+   "rounds": 3486,
+   "netKills": 0.605852,
+   "roundSwing": 0.004031,
+   "ecoSwing": 0.009388,
+   "hltv": "https://www.hltv.org/stats/players/16314/pancc?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "bwills": {
+   "rating": 1.09,
+   "maps": 199,
+   "rounds": 4185,
+   "netKills": 0.48172,
+   "roundSwing": 0.00336,
+   "ecoSwing": 0.013726,
+   "hltv": "https://www.hltv.org/stats/players/16647/bwills?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "detr0ittj": {
+   "rating": 1.09,
+   "maps": 282,
+   "rounds": 6035,
+   "netKills": 2.242916,
+   "roundSwing": 0.014305,
+   "ecoSwing": 0.007514,
+   "hltv": "https://www.hltv.org/stats/players/18610/detr0ittj?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "triborgg1": {
+   "rating": 1.09,
+   "maps": 122,
+   "rounds": 2719,
+   "netKills": 0.370725,
+   "roundSwing": -0.000258,
+   "ecoSwing": 0.01216,
+   "hltv": "https://www.hltv.org/stats/players/24951/triborgg1?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "yekindar": {
+   "rating": 1.08,
+   "maps": 246,
+   "rounds": 5279,
+   "netKills": -0.090926,
+   "roundSwing": 0.003489,
+   "ecoSwing": -0.000989,
+   "hltv": "https://www.hltv.org/stats/players/13915/yekindar?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nertz": {
+   "rating": 1.08,
+   "maps": 206,
+   "rounds": 4511,
+   "netKills": 0.388384,
+   "roundSwing": 0.003302,
+   "ecoSwing": 0.004255,
+   "hltv": "https://www.hltv.org/stats/players/9436/nertz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zorte": {
+   "rating": 1.08,
+   "maps": 236,
+   "rounds": 5030,
+   "netKills": 2.929622,
+   "roundSwing": 0.012525,
+   "ecoSwing": 0.015874,
+   "hltv": "https://www.hltv.org/stats/players/15662/zorte?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fame": {
+   "rating": 1.08,
+   "maps": 177,
+   "rounds": 3840,
+   "netKills": 0.4375,
+   "roundSwing": 0.004044,
+   "ecoSwing": 0.017129,
+   "hltv": "https://www.hltv.org/stats/players/20101/fame?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ryu": {
+   "rating": 1.08,
+   "maps": 196,
+   "rounds": 4220,
+   "netKills": 0.659716,
+   "roundSwing": 0.004105,
+   "ecoSwing": 0.016398,
+   "hltv": "https://www.hltv.org/stats/players/21217/ryu?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "to0ro": {
+   "rating": 1.08,
+   "maps": 173,
+   "rounds": 3816,
+   "netKills": 1.044025,
+   "roundSwing": 0.004933,
+   "ecoSwing": 0.026426,
+   "hltv": "https://www.hltv.org/stats/players/24952/to0ro?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "headtr1ck": {
+   "rating": 1.08,
+   "maps": 138,
+   "rounds": 2978,
+   "netKills": 3.457354,
+   "roundSwing": 0.010519,
+   "ecoSwing": 0.028042,
+   "hltv": "https://www.hltv.org/stats/players/19592/headtr1ck?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mopoz": {
+   "rating": 1.08,
+   "maps": 237,
+   "rounds": 5131,
+   "netKills": -0.159033,
+   "roundSwing": 0.003797,
+   "ecoSwing": 0.007105,
+   "hltv": "https://www.hltv.org/stats/players/9254/mopoz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "f1ku": {
+   "rating": 1.08,
+   "maps": 188,
+   "rounds": 4151,
+   "netKills": 0.601301,
+   "roundSwing": 0.002963,
+   "ecoSwing": 0.016171,
+   "hltv": "https://www.hltv.org/stats/players/19044/f1ku?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "avid": {
+   "rating": 1.08,
+   "maps": 242,
+   "rounds": 5342,
+   "netKills": 0.426806,
+   "roundSwing": 0.002202,
+   "ecoSwing": 0.010229,
+   "hltv": "https://www.hltv.org/stats/players/22860/avid?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kwertzz": {
+   "rating": 1.08,
+   "maps": 194,
+   "rounds": 4289,
+   "netKills": 1.051993,
+   "roundSwing": 0.000901,
+   "ecoSwing": 0.018181,
+   "hltv": "https://www.hltv.org/stats/players/20345/kwertzz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "s4ltovsk1yy": {
+   "rating": 1.08,
+   "maps": 200,
+   "rounds": 4328,
+   "netKills": 3.049908,
+   "roundSwing": 0.010803,
+   "ecoSwing": 0.01589,
+   "hltv": "https://www.hltv.org/stats/players/19614/s4ltovsk1yy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "demqq": {
+   "rating": 1.08,
+   "maps": 170,
+   "rounds": 3779,
+   "netKills": 1.016142,
+   "roundSwing": 0.004317,
+   "ecoSwing": 0.021239,
+   "hltv": "https://www.hltv.org/stats/players/19733/demqq?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "brutmonster": {
+   "rating": 1.08,
+   "maps": 387,
+   "rounds": 8167,
+   "netKills": 1.965961,
+   "roundSwing": 0.009751,
+   "ecoSwing": 0.002393,
+   "hltv": "https://www.hltv.org/stats/players/21783/brutmonster?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "adai": {
+   "rating": 1.08,
+   "maps": 254,
+   "rounds": 5418,
+   "netKills": 0.230343,
+   "roundSwing": 0.00275,
+   "ecoSwing": 0.006896,
+   "hltv": "https://www.hltv.org/stats/players/24021/adai?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "naz": {
+   "rating": 1.08,
+   "maps": 220,
+   "rounds": 4746,
+   "netKills": -0.212389,
+   "roundSwing": 0.005881,
+   "ecoSwing": 0.007262,
+   "hltv": "https://www.hltv.org/stats/players/21155/naz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zmb": {
+   "rating": 1.08,
+   "maps": 294,
+   "rounds": 6102,
+   "netKills": 0.212389,
+   "roundSwing": 0.005957,
+   "ecoSwing": 0.003697,
+   "hltv": "https://www.hltv.org/stats/players/14010/zmb?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tr0uble": {
+   "rating": 1.08,
+   "maps": 262,
+   "rounds": 5534,
+   "netKills": 1.860499,
+   "roundSwing": 0.007876,
+   "ecoSwing": 0.009412,
+   "hltv": "https://www.hltv.org/stats/players/22945/tr0uble?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sunpayus": {
+   "rating": 1.07,
+   "maps": 159,
+   "rounds": 3477,
+   "netKills": 2.878343,
+   "roundSwing": 0.009919,
+   "ecoSwing": 0.013444,
+   "hltv": "https://www.hltv.org/stats/players/19164/sunpayus?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "phzy": {
+   "rating": 1.07,
+   "maps": 196,
+   "rounds": 4220,
+   "netKills": 1.876777,
+   "roundSwing": 0.010125,
+   "ecoSwing": 0.003668,
+   "hltv": "https://www.hltv.org/stats/players/16726/phzy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sirah": {
+   "rating": 1.07,
+   "maps": 235,
+   "rounds": 4976,
+   "netKills": 1.287781,
+   "roundSwing": 0.002491,
+   "ecoSwing": 0.022246,
+   "hltv": "https://www.hltv.org/stats/players/22695/sirah?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "regali": {
+   "rating": 1.07,
+   "maps": 191,
+   "rounds": 4290,
+   "netKills": 2.612587,
+   "roundSwing": 0.009381,
+   "ecoSwing": 0.014471,
+   "hltv": "https://www.hltv.org/stats/players/20123/regali?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "soulfly": {
+   "rating": 1.07,
+   "maps": 237,
+   "rounds": 5216,
+   "netKills": 0.027607,
+   "roundSwing": 0.004656,
+   "ecoSwing": 0.008508,
+   "hltv": "https://www.hltv.org/stats/players/20968/soulfly?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "brollan": {
+   "rating": 1.07,
+   "maps": 191,
+   "rounds": 4013,
+   "netKills": 0.364814,
+   "roundSwing": 0.003288,
+   "ecoSwing": 0.012077,
+   "hltv": "https://www.hltv.org/stats/players/13666/brollan?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "swisher": {
+   "rating": 1.07,
+   "maps": 182,
+   "rounds": 3866,
+   "netKills": -0.235903,
+   "roundSwing": 0.001591,
+   "ecoSwing": 0.008375,
+   "hltv": "https://www.hltv.org/stats/players/16599/swisher?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kisserek": {
+   "rating": 1.07,
+   "maps": 236,
+   "rounds": 5160,
+   "netKills": 0.07907,
+   "roundSwing": 0.001264,
+   "ecoSwing": -0.00081,
+   "hltv": "https://www.hltv.org/stats/players/23295/kisserek?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "vini": {
+   "rating": 1.07,
+   "maps": 270,
+   "rounds": 5918,
+   "netKills": -0.14194,
+   "roundSwing": 0.004503,
+   "ecoSwing": 0.002288,
+   "hltv": "https://www.hltv.org/stats/players/12822/vini?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "bnox": {
+   "rating": 1.07,
+   "maps": 198,
+   "rounds": 4285,
+   "netKills": 0.408868,
+   "roundSwing": 0.002766,
+   "ecoSwing": 0.004719,
+   "hltv": "https://www.hltv.org/stats/players/20309/bnox?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mir": {
+   "rating": 1.07,
+   "maps": 142,
+   "rounds": 3089,
+   "netKills": -0.256394,
+   "roundSwing": 0.001176,
+   "ecoSwing": 0.000628,
+   "hltv": "https://www.hltv.org/stats/players/8789/mir?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "patsi": {
+   "rating": 1.07,
+   "maps": 237,
+   "rounds": 5144,
+   "netKills": -0.307932,
+   "roundSwing": 0.001754,
+   "ecoSwing": 0.000693,
+   "hltv": "https://www.hltv.org/stats/players/19673/patsi?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mag1k3y": {
+   "rating": 1.07,
+   "maps": 343,
+   "rounds": 7415,
+   "netKills": 2.74147,
+   "roundSwing": 0.008604,
+   "ecoSwing": 0.015519,
+   "hltv": "https://www.hltv.org/stats/players/22536/mag1k3y?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "demho": {
+   "rating": 1.07,
+   "maps": 253,
+   "rounds": 5549,
+   "netKills": 0.428185,
+   "roundSwing": 0.00568,
+   "ecoSwing": 0.016744,
+   "hltv": "https://www.hltv.org/stats/players/18070/demho?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ag1l": {
+   "rating": 1.07,
+   "maps": 191,
+   "rounds": 4060,
+   "netKills": 0.904433,
+   "roundSwing": 0.004083,
+   "ecoSwing": 0.015107,
+   "hltv": "https://www.hltv.org/stats/players/21014/ag1l?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "plopski": {
+   "rating": 1.07,
+   "maps": 240,
+   "rounds": 5322,
+   "netKills": -0.22097,
+   "roundSwing": 0.000043,
+   "ecoSwing": 0.001528,
+   "hltv": "https://www.hltv.org/stats/players/14218/plopski?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kei": {
+   "rating": 1.07,
+   "maps": 294,
+   "rounds": 6481,
+   "netKills": 0.351798,
+   "roundSwing": 0.000061,
+   "ecoSwing": 0.007737,
+   "hltv": "https://www.hltv.org/stats/players/17504/kei?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "banjo": {
+   "rating": 1.07,
+   "maps": 227,
+   "rounds": 4979,
+   "netKills": 0.347058,
+   "roundSwing": 0.004323,
+   "ecoSwing": 0.014913,
+   "hltv": "https://www.hltv.org/stats/players/20625/banjo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zero": {
+   "rating": 1.07,
+   "maps": 169,
+   "rounds": 3463,
+   "netKills": 0.34652,
+   "roundSwing": 0.004563,
+   "ecoSwing": 0.008343,
+   "hltv": "https://www.hltv.org/stats/players/24857/zero?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sl1m3": {
+   "rating": 1.07,
+   "maps": 146,
+   "rounds": 3162,
+   "netKills": 2.762808,
+   "roundSwing": 0.00702,
+   "ecoSwing": 0.008751,
+   "hltv": "https://www.hltv.org/stats/players/22950/sl1m3?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "hoolig4n": {
+   "rating": 1.07,
+   "maps": 156,
+   "rounds": 3334,
+   "netKills": 1.036593,
+   "roundSwing": 0.007035,
+   "ecoSwing": -0.003717,
+   "hltv": "https://www.hltv.org/stats/players/24303/hoolig4n?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tom1jed": {
+   "rating": 1.07,
+   "maps": 220,
+   "rounds": 4746,
+   "netKills": -0.06574,
+   "roundSwing": 0.002347,
+   "ecoSwing": -0.000913,
+   "hltv": "https://www.hltv.org/stats/players/18554/tom1jed?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "abizz": {
+   "rating": 1.07,
+   "maps": 220,
+   "rounds": 4746,
+   "netKills": -0.222503,
+   "roundSwing": 0.005776,
+   "ecoSwing": 0.006232,
+   "hltv": "https://www.hltv.org/stats/players/20451/abizz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "erkast": {
+   "rating": 1.07,
+   "maps": 206,
+   "rounds": 4511,
+   "netKills": -0.047883,
+   "roundSwing": 0.001872,
+   "ecoSwing": 0.004139,
+   "hltv": "https://www.hltv.org/stats/players/11141/erkast?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "krimz": {
+   "rating": 1.07,
+   "maps": 171,
+   "rounds": 3828,
+   "netKills": 0.106583,
+   "roundSwing": 0.004788,
+   "ecoSwing": 0.012977,
+   "hltv": "https://www.hltv.org/stats/players/7528/krimz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kaiori": {
+   "rating": 1.07,
+   "maps": 152,
+   "rounds": 3373,
+   "netKills": 2.476134,
+   "roundSwing": 0.007275,
+   "ecoSwing": 0.012504,
+   "hltv": "https://www.hltv.org/stats/players/25077/kaiori?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "forester": {
+   "rating": 1.07,
+   "maps": 356,
+   "rounds": 7872,
+   "netKills": 1.04878,
+   "roundSwing": 0.002928,
+   "ecoSwing": 0.01822,
+   "hltv": "https://www.hltv.org/stats/players/13982/forester?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "freshie": {
+   "rating": 1.07,
+   "maps": 217,
+   "rounds": 4514,
+   "netKills": 0.196721,
+   "roundSwing": 0.00283,
+   "ecoSwing": 0.002231,
+   "hltv": "https://www.hltv.org/stats/players/18706/freshie?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "torzsi": {
+   "rating": 1.06,
+   "maps": 212,
+   "rounds": 4523,
+   "netKills": 2.95556,
+   "roundSwing": 0.00971,
+   "ecoSwing": 0.014766,
+   "hltv": "https://www.hltv.org/stats/players/18072/torzsi?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "pr": {
+   "rating": 1.06,
+   "maps": 207,
+   "rounds": 4491,
+   "netKills": 0.625251,
+   "roundSwing": 0.00023,
+   "ecoSwing": 0.011054,
+   "hltv": "https://www.hltv.org/stats/players/22279/pr?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "matys": {
+   "rating": 1.06,
+   "maps": 229,
+   "rounds": 5004,
+   "netKills": -0.06235,
+   "roundSwing": 0.00299,
+   "ecoSwing": 0.007058,
+   "hltv": "https://www.hltv.org/stats/players/21062/matys?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "d1ledez": {
+   "rating": 1.06,
+   "maps": 197,
+   "rounds": 4332,
+   "netKills": 0.360111,
+   "roundSwing": 0.00119,
+   "ecoSwing": 0.010655,
+   "hltv": "https://www.hltv.org/stats/players/20357/d1ledez?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xantares": {
+   "rating": 1.06,
+   "maps": 212,
+   "rounds": 4604,
+   "netKills": 0.568202,
+   "roundSwing": 0.001465,
+   "ecoSwing": -0.00177,
+   "hltv": "https://www.hltv.org/stats/players/7938/xantares?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xant3r": {
+   "rating": 1.06,
+   "maps": 313,
+   "rounds": 6861,
+   "netKills": -0.038478,
+   "roundSwing": 0.004974,
+   "ecoSwing": 0.008214,
+   "hltv": "https://www.hltv.org/stats/players/20387/xant3r?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jame": {
+   "rating": 1.06,
+   "maps": 196,
+   "rounds": 4367,
+   "netKills": 2.484085,
+   "roundSwing": 0.012804,
+   "ecoSwing": 0.008813,
+   "hltv": "https://www.hltv.org/stats/players/13776/jame?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "malbsmd": {
+   "rating": 1.06,
+   "maps": 184,
+   "rounds": 3956,
+   "netKills": -0.218402,
+   "roundSwing": 0.000156,
+   "ecoSwing": 0.004466,
+   "hltv": "https://www.hltv.org/stats/players/11617/malbsmd?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jorko": {
+   "rating": 1.06,
+   "maps": 207,
+   "rounds": 4439,
+   "netKills": 2.141023,
+   "roundSwing": 0.005985,
+   "ecoSwing": 0.011866,
+   "hltv": "https://www.hltv.org/stats/players/24203/jorko?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "venomzera": {
+   "rating": 1.06,
+   "maps": 196,
+   "rounds": 4272,
+   "netKills": -0.331461,
+   "roundSwing": 0.005799,
+   "ecoSwing": 0,
+   "hltv": "https://www.hltv.org/stats/players/21288/venomzera?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jba": {
+   "rating": 1.06,
+   "maps": 182,
+   "rounds": 3866,
+   "netKills": 0.136575,
+   "roundSwing": 0.001177,
+   "ecoSwing": 0.011565,
+   "hltv": "https://www.hltv.org/stats/players/21665/jba?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "yxngstxr": {
+   "rating": 1.06,
+   "maps": 176,
+   "rounds": 3799,
+   "netKills": 1.408792,
+   "roundSwing": 0.002831,
+   "ecoSwing": 0.010431,
+   "hltv": "https://www.hltv.org/stats/players/22047/yxngstxr?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "aquars": {
+   "rating": 1.06,
+   "maps": 229,
+   "rounds": 5028,
+   "netKills": 0.038186,
+   "roundSwing": 0.002124,
+   "ecoSwing": 0.006279,
+   "hltv": "https://www.hltv.org/stats/players/24950/aquars?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "lucky": {
+   "rating": 1.06,
+   "maps": 228,
+   "rounds": 4968,
+   "netKills": 0.449275,
+   "roundSwing": 0.002683,
+   "ecoSwing": 0.00987,
+   "hltv": "https://www.hltv.org/stats/players/13497/lucky?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "0samas": {
+   "rating": 1.06,
+   "maps": 150,
+   "rounds": 3309,
+   "netKills": 0.145059,
+   "roundSwing": 0.00099,
+   "ecoSwing": 0.007128,
+   "hltv": "https://www.hltv.org/stats/players/22419/0samas?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mistr": {
+   "rating": 1.06,
+   "maps": 224,
+   "rounds": 4810,
+   "netKills": -0.3842,
+   "roundSwing": 0.002831,
+   "ecoSwing": 0.002111,
+   "hltv": "https://www.hltv.org/stats/players/21199/mistr?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cptkurtka023": {
+   "rating": 1.06,
+   "maps": 194,
+   "rounds": 4249,
+   "netKills": -0.553542,
+   "roundSwing": 0.002904,
+   "ecoSwing": -0.001941,
+   "hltv": "https://www.hltv.org/stats/players/16147/cptkurtka023?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "qlocuu": {
+   "rating": 1.06,
+   "maps": 314,
+   "rounds": 7078,
+   "netKills": 0.21362,
+   "roundSwing": -0.001675,
+   "ecoSwing": 0.007233,
+   "hltv": "https://www.hltv.org/stats/players/22473/qlocuu?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sausol": {
+   "rating": 1.06,
+   "maps": 236,
+   "rounds": 5108,
+   "netKills": 0.732968,
+   "roundSwing": -0.000084,
+   "ecoSwing": 0.008103,
+   "hltv": "https://www.hltv.org/stats/players/18749/sausol?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "snow": {
+   "rating": 1.06,
+   "maps": 183,
+   "rounds": 3913,
+   "netKills": 0.0184,
+   "roundSwing": 0.002119,
+   "ecoSwing": 0.004193,
+   "hltv": "https://www.hltv.org/stats/players/20171/snow?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cass1n": {
+   "rating": 1.06,
+   "maps": 184,
+   "rounds": 4016,
+   "netKills": 2.671315,
+   "roundSwing": 0.008416,
+   "ecoSwing": 0.014429,
+   "hltv": "https://www.hltv.org/stats/players/20185/cass1n?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "2high": {
+   "rating": 1.06,
+   "maps": 188,
+   "rounds": 4160,
+   "netKills": 0.703846,
+   "roundSwing": 0.001297,
+   "ecoSwing": 0.01447,
+   "hltv": "https://www.hltv.org/stats/players/20677/2high?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "moseyuh": {
+   "rating": 1.06,
+   "maps": 161,
+   "rounds": 3300,
+   "netKills": 0.734545,
+   "roundSwing": 0.002831,
+   "ecoSwing": 0.011088,
+   "hltv": "https://www.hltv.org/stats/players/21621/moseyuh?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kye": {
+   "rating": 1.06,
+   "maps": 199,
+   "rounds": 4261,
+   "netKills": 1.042009,
+   "roundSwing": 0.001896,
+   "ecoSwing": 0.018433,
+   "hltv": "https://www.hltv.org/stats/players/20385/kye?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mrcreed": {
+   "rating": 1.06,
+   "maps": 239,
+   "rounds": 5103,
+   "netKills": 0.249265,
+   "roundSwing": 0.000811,
+   "ecoSwing": 0.00863,
+   "hltv": "https://www.hltv.org/stats/players/24824/mrcreed?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nxstep": {
+   "rating": 1.06,
+   "maps": 136,
+   "rounds": 3044,
+   "netKills": -0.283837,
+   "roundSwing": -0.001345,
+   "ecoSwing": -0.005824,
+   "hltv": "https://www.hltv.org/stats/players/26422/nxstep?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "shg": {
+   "rating": 1.06,
+   "maps": 120,
+   "rounds": 2581,
+   "netKills": 0.409144,
+   "roundSwing": 0.000076,
+   "ecoSwing": 0.009728,
+   "hltv": "https://www.hltv.org/stats/players/21363/shg?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "keen": {
+   "rating": 1.06,
+   "maps": 113,
+   "rounds": 2358,
+   "netKills": 1.058524,
+   "roundSwing": 0.003505,
+   "ecoSwing": -0.004242,
+   "hltv": "https://www.hltv.org/stats/players/14990/keen?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "andu": {
+   "rating": 1.06,
+   "maps": 134,
+   "rounds": 2935,
+   "netKills": -0.744123,
+   "roundSwing": -0.000933,
+   "ecoSwing": -0.005289,
+   "hltv": "https://www.hltv.org/stats/players/20926/andu?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "altekz": {
+   "rating": 1.06,
+   "maps": 245,
+   "rounds": 5362,
+   "netKills": 0.031332,
+   "roundSwing": 0.004366,
+   "ecoSwing": 0.004828,
+   "hltv": "https://www.hltv.org/stats/players/16705/altekz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "motm": {
+   "rating": 1.06,
+   "maps": 176,
+   "rounds": 3648,
+   "netKills": 0.776316,
+   "roundSwing": 0.002171,
+   "ecoSwing": 0.015149,
+   "hltv": "https://www.hltv.org/stats/players/13230/motm?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "rate": {
+   "rating": 1.06,
+   "maps": 154,
+   "rounds": 3285,
+   "netKills": -0.19726,
+   "roundSwing": 0.002526,
+   "ecoSwing": 0.00518,
+   "hltv": "https://www.hltv.org/stats/players/15861/rate?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tamefear": {
+   "rating": 1.06,
+   "maps": 215,
+   "rounds": 4712,
+   "netKills": 0.259762,
+   "roundSwing": 0.003707,
+   "ecoSwing": 0.009667,
+   "hltv": "https://www.hltv.org/stats/players/26197/tamefear?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "djay": {
+   "rating": 1.06,
+   "maps": 257,
+   "rounds": 5477,
+   "netKills": 0.512689,
+   "roundSwing": -0.000284,
+   "ecoSwing": 0.006541,
+   "hltv": "https://www.hltv.org/stats/players/12102/djay?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "porya": {
+   "rating": 1.06,
+   "maps": 109,
+   "rounds": 2406,
+   "netKills": 0.668329,
+   "roundSwing": 0.001733,
+   "ecoSwing": 0.011064,
+   "hltv": "https://www.hltv.org/stats/players/17293/porya?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "newt": {
+   "rating": 1.06,
+   "maps": 153,
+   "rounds": 3383,
+   "netKills": -0.624298,
+   "roundSwing": 0.004246,
+   "ecoSwing": 0.002047,
+   "hltv": "https://www.hltv.org/stats/players/24900/newt?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cronuss": {
+   "rating": 1.06,
+   "maps": 224,
+   "rounds": 4901,
+   "netKills": -0.617017,
+   "roundSwing": -0.000205,
+   "ecoSwing": -0.009842,
+   "hltv": "https://www.hltv.org/stats/players/23770/cronuss?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "krabeni": {
+   "rating": 1.05,
+   "maps": 171,
+   "rounds": 3704,
+   "netKills": 0.012959,
+   "roundSwing": -0.000041,
+   "ecoSwing": -0.005437,
+   "hltv": "https://www.hltv.org/stats/players/22203/krabeni?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "s1ren": {
+   "rating": 1.05,
+   "maps": 211,
+   "rounds": 4596,
+   "netKills": 0.167102,
+   "roundSwing": 0.001548,
+   "ecoSwing": 0.010256,
+   "hltv": "https://www.hltv.org/stats/players/18506/s1ren?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nafany": {
+   "rating": 1.05,
+   "maps": 288,
+   "rounds": 6185,
+   "netKills": -0.578173,
+   "roundSwing": 0.000923,
+   "ecoSwing": -0.002492,
+   "hltv": "https://www.hltv.org/stats/players/16921/nafany?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nin9": {
+   "rating": 1.05,
+   "maps": 217,
+   "rounds": 4680,
+   "netKills": 0.584615,
+   "roundSwing": 0.002501,
+   "ecoSwing": 0.003944,
+   "hltv": "https://www.hltv.org/stats/players/15072/nin9?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "krimbo": {
+   "rating": 1.05,
+   "maps": 108,
+   "rounds": 2354,
+   "netKills": 0.611725,
+   "roundSwing": 0.006149,
+   "ecoSwing": 0.01718,
+   "hltv": "https://www.hltv.org/stats/players/19899/krimbo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "hobbit": {
+   "rating": 1.05,
+   "maps": 125,
+   "rounds": 2743,
+   "netKills": 0.218739,
+   "roundSwing": 0.000112,
+   "ecoSwing": 0.012072,
+   "hltv": "https://www.hltv.org/stats/players/8528/hobbit?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zweih": {
+   "rating": 1.05,
+   "maps": 196,
+   "rounds": 4367,
+   "netKills": -0.203343,
+   "roundSwing": 0.002753,
+   "ecoSwing": 0.008795,
+   "hltv": "https://www.hltv.org/stats/players/23685/zweih?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "rain": {
+   "rating": 1.05,
+   "maps": 233,
+   "rounds": 4935,
+   "netKills": 0.024316,
+   "roundSwing": 0.00259,
+   "ecoSwing": 0.001429,
+   "hltv": "https://www.hltv.org/stats/players/8183/rain?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kensizor": {
+   "rating": 1.05,
+   "maps": 194,
+   "rounds": 4206,
+   "netKills": -0.216833,
+   "roundSwing": 0.00076,
+   "ecoSwing": -0.002665,
+   "hltv": "https://www.hltv.org/stats/players/22842/kensizor?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kade0": {
+   "rating": 1.05,
+   "maps": 246,
+   "rounds": 5202,
+   "netKills": -0.355248,
+   "roundSwing": 0.000233,
+   "ecoSwing": 0.003086,
+   "hltv": "https://www.hltv.org/stats/players/18752/kade0?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "shock": {
+   "rating": 1.05,
+   "maps": 236,
+   "rounds": 5160,
+   "netKills": 0.469767,
+   "roundSwing": 0.00173,
+   "ecoSwing": 0.014843,
+   "hltv": "https://www.hltv.org/stats/players/12810/shock?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "chelo": {
+   "rating": 1.05,
+   "maps": 270,
+   "rounds": 5918,
+   "netKills": -0.267658,
+   "roundSwing": 0.000711,
+   "ecoSwing": -0.001012,
+   "hltv": "https://www.hltv.org/stats/players/10566/chelo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "rdnzao": {
+   "rating": 1.05,
+   "maps": 238,
+   "rounds": 5148,
+   "netKills": 0.083916,
+   "roundSwing": -0.000396,
+   "ecoSwing": 0.002402,
+   "hltv": "https://www.hltv.org/stats/players/21921/rdnzao?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "maka": {
+   "rating": 1.05,
+   "maps": 231,
+   "rounds": 5028,
+   "netKills": 1.112172,
+   "roundSwing": 0.006759,
+   "ecoSwing": 0.000193,
+   "hltv": "https://www.hltv.org/stats/players/13138/maka?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fr3nd": {
+   "rating": 1.05,
+   "maps": 196,
+   "rounds": 4374,
+   "netKills": 2.019204,
+   "roundSwing": 0.008333,
+   "ecoSwing": 0.000829,
+   "hltv": "https://www.hltv.org/stats/players/20018/fr3nd?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "emiliaqaq": {
+   "rating": 1.05,
+   "maps": 139,
+   "rounds": 3049,
+   "netKills": 0.212529,
+   "roundSwing": 0.003605,
+   "ecoSwing": 0.007404,
+   "hltv": "https://www.hltv.org/stats/players/22922/emiliaqaq?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mzinho": {
+   "rating": 1.05,
+   "maps": 158,
+   "rounds": 3488,
+   "netKills": -0.048165,
+   "roundSwing": 0.002686,
+   "ecoSwing": 0.006293,
+   "hltv": "https://www.hltv.org/stats/players/21001/mzinho?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sh1nejezzz": {
+   "rating": 1.05,
+   "maps": 433,
+   "rounds": 9552,
+   "netKills": 0.876884,
+   "roundSwing": 0.001623,
+   "ecoSwing": 0.017439,
+   "hltv": "https://www.hltv.org/stats/players/22459/sh1nejezzz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kunai": {
+   "rating": 1.05,
+   "maps": 296,
+   "rounds": 6542,
+   "netKills": -0.348517,
+   "roundSwing": -0.000636,
+   "ecoSwing": -0.001989,
+   "hltv": "https://www.hltv.org/stats/players/25104/kunai?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "bobeksde": {
+   "rating": 1.05,
+   "maps": 215,
+   "rounds": 4742,
+   "netKills": -0.156896,
+   "roundSwing": -0.001654,
+   "ecoSwing": -0.004768,
+   "hltv": "https://www.hltv.org/stats/players/21159/bobeksde?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "drop": {
+   "rating": 1.05,
+   "maps": 152,
+   "rounds": 3283,
+   "netKills": 0.233932,
+   "roundSwing": 0.000433,
+   "ecoSwing": 0.002976,
+   "hltv": "https://www.hltv.org/stats/players/19750/drop?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kauez": {
+   "rating": 1.05,
+   "maps": 152,
+   "rounds": 3283,
+   "netKills": 0.701797,
+   "roundSwing": 0.001958,
+   "ecoSwing": 0.009822,
+   "hltv": "https://www.hltv.org/stats/players/20085/kauez?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "buda": {
+   "rating": 1.05,
+   "maps": 184,
+   "rounds": 4016,
+   "netKills": -0.484064,
+   "roundSwing": -0.000364,
+   "ecoSwing": -0.004437,
+   "hltv": "https://www.hltv.org/stats/players/20607/buda?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "timo": {
+   "rating": 1.05,
+   "maps": 201,
+   "rounds": 4327,
+   "netKills": -0.454819,
+   "roundSwing": 0.000958,
+   "ecoSwing": -0.000298,
+   "hltv": "https://www.hltv.org/stats/players/24863/timo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mercury": {
+   "rating": 1.05,
+   "maps": 169,
+   "rounds": 3463,
+   "netKills": 0.138608,
+   "roundSwing": 0.00233,
+   "ecoSwing": 0.005189,
+   "hltv": "https://www.hltv.org/stats/players/20895/mercury?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "4x1s": {
+   "rating": 1.05,
+   "maps": 525,
+   "rounds": 11321,
+   "netKills": -0.517269,
+   "roundSwing": -0.001009,
+   "ecoSwing": -0.000651,
+   "hltv": "https://www.hltv.org/stats/players/21513/4x1s?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "smash": {
+   "rating": 1.05,
+   "maps": 202,
+   "rounds": 4363,
+   "netKills": 0.022003,
+   "roundSwing": 0.001287,
+   "ecoSwing": 0.004023,
+   "hltv": "https://www.hltv.org/stats/players/18240/smash?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "stadodo": {
+   "rating": 1.05,
+   "maps": 179,
+   "rounds": 3856,
+   "netKills": 1.313278,
+   "roundSwing": 0.006713,
+   "ecoSwing": 0.007983,
+   "hltv": "https://www.hltv.org/stats/players/11205/stadodo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kind0": {
+   "rating": 1.05,
+   "maps": 398,
+   "rounds": 8426,
+   "netKills": 0.270591,
+   "roundSwing": 0.001103,
+   "ecoSwing": 0.004948,
+   "hltv": "https://www.hltv.org/stats/players/20252/kind0?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tein": {
+   "rating": 1.05,
+   "maps": 160,
+   "rounds": 3497,
+   "netKills": 0.555905,
+   "roundSwing": -0.000387,
+   "ecoSwing": 0.021284,
+   "hltv": "https://www.hltv.org/stats/players/24734/tein?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "divine": {
+   "rating": 1.05,
+   "maps": 281,
+   "rounds": 5836,
+   "netKills": 2.660727,
+   "roundSwing": 0.009054,
+   "ecoSwing": 0.018244,
+   "hltv": "https://www.hltv.org/stats/players/23550/divine?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sandman": {
+   "rating": 1.05,
+   "maps": 257,
+   "rounds": 5477,
+   "netKills": 0.17966,
+   "roundSwing": 0.001302,
+   "ecoSwing": 0.001209,
+   "hltv": "https://www.hltv.org/stats/players/22552/sandman?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "shipz": {
+   "rating": 1.05,
+   "maps": 115,
+   "rounds": 2423,
+   "netKills": 0.297152,
+   "roundSwing": -0.000989,
+   "ecoSwing": -0.000747,
+   "hltv": "https://www.hltv.org/stats/players/11343/shipz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nicx": {
+   "rating": 1.05,
+   "maps": 229,
+   "rounds": 4848,
+   "netKills": 0.222772,
+   "roundSwing": 0.000313,
+   "ecoSwing": 0.009278,
+   "hltv": "https://www.hltv.org/stats/players/21620/nicx?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mezii": {
+   "rating": 1.04,
+   "maps": 176,
+   "rounds": 3758,
+   "netKills": 0.057477,
+   "roundSwing": 0.002851,
+   "ecoSwing": 0.006004,
+   "hltv": "https://www.hltv.org/stats/players/18462/mezii?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tn1r": {
+   "rating": 1.04,
+   "maps": 187,
+   "rounds": 4019,
+   "netKills": 0.209007,
+   "roundSwing": -0.000997,
+   "ecoSwing": 0.005863,
+   "hltv": "https://www.hltv.org/stats/players/19808/tn1r?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "im": {
+   "rating": 1.04,
+   "maps": 206,
+   "rounds": 4404,
+   "netKills": 0.158038,
+   "roundSwing": -0.00167,
+   "ecoSwing": -0.002362,
+   "hltv": "https://www.hltv.org/stats/players/14759/im?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "faven": {
+   "rating": 1.04,
+   "maps": 203,
+   "rounds": 4355,
+   "netKills": 0.644776,
+   "roundSwing": -0.001178,
+   "ecoSwing": 0.01444,
+   "hltv": "https://www.hltv.org/stats/players/14932/faven?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "esenthial": {
+   "rating": 1.04,
+   "maps": 194,
+   "rounds": 4206,
+   "netKills": 0.262482,
+   "roundSwing": 0.001802,
+   "ecoSwing": 0.008645,
+   "hltv": "https://www.hltv.org/stats/players/23643/esenthial?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "aw": {
+   "rating": 1.04,
+   "maps": 232,
+   "rounds": 5097,
+   "netKills": 0.080047,
+   "roundSwing": -0.002481,
+   "ecoSwing": 0.004766,
+   "hltv": "https://www.hltv.org/stats/players/22076/aw?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "maxxkor": {
+   "rating": 1.04,
+   "maps": 238,
+   "rounds": 5148,
+   "netKills": 1.799534,
+   "roundSwing": 0.005582,
+   "ecoSwing": 0.003777,
+   "hltv": "https://www.hltv.org/stats/players/21221/maxxkor?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "misutaaa": {
+   "rating": 1.04,
+   "maps": 270,
+   "rounds": 5906,
+   "netKills": -0.312902,
+   "roundSwing": -0.000744,
+   "ecoSwing": 0.001044,
+   "hltv": "https://www.hltv.org/stats/players/14176/misutaaa?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "shalfey": {
+   "rating": 1.04,
+   "maps": 203,
+   "rounds": 4524,
+   "netKills": 0.67374,
+   "roundSwing": -0.001346,
+   "ecoSwing": 0.008939,
+   "hltv": "https://www.hltv.org/stats/players/17011/shalfey?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tauson": {
+   "rating": 1.04,
+   "maps": 182,
+   "rounds": 3992,
+   "netKills": 0.438878,
+   "roundSwing": 0.00125,
+   "ecoSwing": 0.009707,
+   "hltv": "https://www.hltv.org/stats/players/20301/tauson?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "hypex": {
+   "rating": 1.04,
+   "maps": 185,
+   "rounds": 4048,
+   "netKills": 1.879447,
+   "roundSwing": 0.00685,
+   "ecoSwing": 0.007917,
+   "hltv": "https://www.hltv.org/stats/players/23766/hypex?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cxzi": {
+   "rating": 1.04,
+   "maps": 193,
+   "rounds": 4140,
+   "netKills": -0.933333,
+   "roundSwing": 0.000078,
+   "ecoSwing": -0.011689,
+   "hltv": "https://www.hltv.org/stats/players/17353/cxzi?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "reck": {
+   "rating": 1.04,
+   "maps": 170,
+   "rounds": 3662,
+   "netKills": -0.131076,
+   "roundSwing": 0.001292,
+   "ecoSwing": 0.010134,
+   "hltv": "https://www.hltv.org/stats/players/17378/reck?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "krazy": {
+   "rating": 1.04,
+   "maps": 131,
+   "rounds": 2816,
+   "netKills": 0.170455,
+   "roundSwing": -0.001546,
+   "ecoSwing": 0.004057,
+   "hltv": "https://www.hltv.org/stats/players/23140/krazy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "brain47": {
+   "rating": 1.04,
+   "maps": 147,
+   "rounds": 3188,
+   "netKills": 1.121706,
+   "roundSwing": 0.004056,
+   "ecoSwing": -0.009836,
+   "hltv": "https://www.hltv.org/stats/players/23294/brain47?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "holy": {
+   "rating": 1.04,
+   "maps": 241,
+   "rounds": 5074,
+   "netKills": -0.808829,
+   "roundSwing": -0.001255,
+   "ecoSwing": -0.002204,
+   "hltv": "https://www.hltv.org/stats/players/25331/holy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dytor": {
+   "rating": 1.04,
+   "maps": 172,
+   "rounds": 3642,
+   "netKills": -0.131796,
+   "roundSwing": 0.000837,
+   "ecoSwing": 0.001338,
+   "hltv": "https://www.hltv.org/stats/players/19815/dytor?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zevy": {
+   "rating": 1.04,
+   "maps": 207,
+   "rounds": 4407,
+   "netKills": 1.889721,
+   "roundSwing": 0.003759,
+   "ecoSwing": 0.001379,
+   "hltv": "https://www.hltv.org/stats/players/19692/zevy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kyuubii": {
+   "rating": 1.04,
+   "maps": 225,
+   "rounds": 4930,
+   "netKills": -0.194726,
+   "roundSwing": 0.0002,
+   "ecoSwing": 0.002459,
+   "hltv": "https://www.hltv.org/stats/players/20170/kyuubii?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "polo": {
+   "rating": 1.04,
+   "maps": 161,
+   "rounds": 3489,
+   "netKills": 2.049871,
+   "roundSwing": 0.005863,
+   "ecoSwing": 0.004336,
+   "hltv": "https://www.hltv.org/stats/players/22474/polo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "neuz": {
+   "rating": 1.04,
+   "maps": 145,
+   "rounds": 3104,
+   "netKills": -0.75,
+   "roundSwing": -0.00203,
+   "ecoSwing": -0.006706,
+   "hltv": "https://www.hltv.org/stats/players/15060/neuz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "happ": {
+   "rating": 1.04,
+   "maps": 294,
+   "rounds": 6099,
+   "netKills": 0.747664,
+   "roundSwing": 0.004608,
+   "ecoSwing": 0.015969,
+   "hltv": "https://www.hltv.org/stats/players/21284/happ?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "destiny": {
+   "rating": 1.04,
+   "maps": 274,
+   "rounds": 5899,
+   "netKills": 0.056959,
+   "roundSwing": 0.000749,
+   "ecoSwing": 0.001356,
+   "hltv": "https://www.hltv.org/stats/players/9483/destiny?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nikitea": {
+   "rating": 1.04,
+   "maps": 139,
+   "rounds": 3149,
+   "netKills": -0.533503,
+   "roundSwing": -0.001013,
+   "ecoSwing": 0.002585,
+   "hltv": "https://www.hltv.org/stats/players/23151/nikitea?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kiy0o": {
+   "rating": 1.04,
+   "maps": 139,
+   "rounds": 3149,
+   "netKills": -1.006034,
+   "roundSwing": -0.002073,
+   "ecoSwing": -0.009628,
+   "hltv": "https://www.hltv.org/stats/players/24204/kiy0o?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kalash": {
+   "rating": 1.04,
+   "maps": 249,
+   "rounds": 5310,
+   "netKills": -0.574011,
+   "roundSwing": -0.002532,
+   "ecoSwing": -0.000654,
+   "hltv": "https://www.hltv.org/stats/players/21692/kalash?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "reyoz": {
+   "rating": 1.04,
+   "maps": 226,
+   "rounds": 4977,
+   "netKills": -0.26522,
+   "roundSwing": -0.001634,
+   "ecoSwing": -0.001734,
+   "hltv": "https://www.hltv.org/stats/players/23477/reyoz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "awayken": {
+   "rating": 1.04,
+   "maps": 184,
+   "rounds": 3999,
+   "netKills": 1.734434,
+   "roundSwing": 0.003757,
+   "ecoSwing": 0.007031,
+   "hltv": "https://www.hltv.org/stats/players/21371/awayken?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "woxic": {
+   "rating": 1.03,
+   "maps": 212,
+   "rounds": 4604,
+   "netKills": 1.954822,
+   "roundSwing": 0.004685,
+   "ecoSwing": 0.000849,
+   "hltv": "https://www.hltv.org/stats/players/8574/woxic?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "anlelele": {
+   "rating": 1.03,
+   "maps": 190,
+   "rounds": 4115,
+   "netKills": -0.093317,
+   "roundSwing": -0.001081,
+   "ecoSwing": 0.000735,
+   "hltv": "https://www.hltv.org/stats/players/20417/anlelele?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "susp": {
+   "rating": 1.03,
+   "maps": 222,
+   "rounds": 4678,
+   "netKills": -0.723386,
+   "roundSwing": -0.000294,
+   "ecoSwing": -0.005003,
+   "hltv": "https://www.hltv.org/stats/players/21163/susp?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sinnopsyy": {
+   "rating": 1.03,
+   "maps": 154,
+   "rounds": 3393,
+   "netKills": -0.83466,
+   "roundSwing": -0.003486,
+   "ecoSwing": -0.012419,
+   "hltv": "https://www.hltv.org/stats/players/18120/sinnopsyy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "bibu": {
+   "rating": 1.03,
+   "maps": 150,
+   "rounds": 3309,
+   "netKills": 0.449683,
+   "roundSwing": -0.000546,
+   "ecoSwing": 0.012871,
+   "hltv": "https://www.hltv.org/stats/players/18163/bibu?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "c4llm3su3": {
+   "rating": 1.03,
+   "maps": 139,
+   "rounds": 3049,
+   "netKills": 0.086586,
+   "roundSwing": -0.004518,
+   "ecoSwing": 0.008376,
+   "hltv": "https://www.hltv.org/stats/players/23100/c4llm3su3?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zerrofix": {
+   "rating": 1.03,
+   "maps": 194,
+   "rounds": 4249,
+   "netKills": 0.480113,
+   "roundSwing": -0.002123,
+   "ecoSwing": 0.005669,
+   "hltv": "https://www.hltv.org/stats/players/23415/zerrofix?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kl1o": {
+   "rating": 1.03,
+   "maps": 269,
+   "rounds": 5820,
+   "netKills": -0.453608,
+   "roundSwing": -0.003402,
+   "ecoSwing": -0.001317,
+   "hltv": "https://www.hltv.org/stats/players/21651/kl1o?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "bluewh1te": {
+   "rating": 1.03,
+   "maps": 290,
+   "rounds": 6270,
+   "netKills": -0.489952,
+   "roundSwing": -0.00168,
+   "ecoSwing": 0.001412,
+   "hltv": "https://www.hltv.org/stats/players/23302/bluewh1te?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "def1zer": {
+   "rating": 1.03,
+   "maps": 176,
+   "rounds": 3763,
+   "netKills": -0.771725,
+   "roundSwing": -0.00186,
+   "ecoSwing": 0.000437,
+   "hltv": "https://www.hltv.org/stats/players/22537/def1zer?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "clouden": {
+   "rating": 1.03,
+   "maps": 156,
+   "rounds": 3334,
+   "netKills": -1.511698,
+   "roundSwing": -0.003099,
+   "ecoSwing": -0.012443,
+   "hltv": "https://www.hltv.org/stats/players/18150/clouden?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nayz": {
+   "rating": 1.03,
+   "maps": 186,
+   "rounds": 4110,
+   "netKills": 0.256934,
+   "roundSwing": 0.002321,
+   "ecoSwing": -0.004671,
+   "hltv": "https://www.hltv.org/stats/players/25129/nayz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nbqq": {
+   "rating": 1.03,
+   "maps": 228,
+   "rounds": 5011,
+   "netKills": -0.234684,
+   "roundSwing": -0.002181,
+   "ecoSwing": -0.001402,
+   "hltv": "https://www.hltv.org/stats/players/19594/nbqq?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "skrimo": {
+   "rating": 1.03,
+   "maps": 292,
+   "rounds": 6246,
+   "netKills": -1.037464,
+   "roundSwing": 0.000946,
+   "ecoSwing": -0.00664,
+   "hltv": "https://www.hltv.org/stats/players/21657/skrimo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "teses": {
+   "rating": 1.02,
+   "maps": 182,
+   "rounds": 4045,
+   "netKills": -0.581459,
+   "roundSwing": 0.001909,
+   "ecoSwing": 0.00071,
+   "hltv": "https://www.hltv.org/stats/players/12018/teses?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "r1nkle": {
+   "rating": 1.02,
+   "maps": 161,
+   "rounds": 3515,
+   "netKills": 1.38606,
+   "roundSwing": 0.002029,
+   "ecoSwing": 0.000756,
+   "hltv": "https://www.hltv.org/stats/players/20425/r1nkle?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "cobrazera": {
+   "rating": 1.02,
+   "maps": 148,
+   "rounds": 3265,
+   "netKills": -0.404288,
+   "roundSwing": -0.003235,
+   "ecoSwing": -0.002317,
+   "hltv": "https://www.hltv.org/stats/players/23402/cobrazera?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sjuush": {
+   "rating": 1.02,
+   "maps": 233,
+   "rounds": 5128,
+   "netKills": -0.210608,
+   "roundSwing": -0.001015,
+   "ecoSwing": 0.002199,
+   "hltv": "https://www.hltv.org/stats/players/14148/sjuush?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "robo": {
+   "rating": 1.02,
+   "maps": 280,
+   "rounds": 6304,
+   "netKills": -0.715736,
+   "roundSwing": -0.002044,
+   "ecoSwing": -0.012853,
+   "hltv": "https://www.hltv.org/stats/players/22864/robo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "chr1zn": {
+   "rating": 1.02,
+   "maps": 222,
+   "rounds": 4678,
+   "netKills": -1.077383,
+   "roundSwing": -0.001542,
+   "ecoSwing": -0.006867,
+   "hltv": "https://www.hltv.org/stats/players/21983/chr1zn?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kursy": {
+   "rating": 1.02,
+   "maps": 128,
+   "rounds": 2825,
+   "netKills": 0.042478,
+   "roundSwing": -0.004893,
+   "ecoSwing": 0.000389,
+   "hltv": "https://www.hltv.org/stats/players/20482/kursy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "prism": {
+   "rating": 1.02,
+   "maps": 253,
+   "rounds": 5549,
+   "netKills": -1.02505,
+   "roundSwing": -0.003526,
+   "ecoSwing": -0.008571,
+   "hltv": "https://www.hltv.org/stats/players/18979/prism?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "alex": {
+   "rating": 1.02,
+   "maps": 237,
+   "rounds": 5131,
+   "netKills": -0.397583,
+   "roundSwing": -0.002423,
+   "ecoSwing": -0.00435,
+   "hltv": "https://www.hltv.org/stats/players/8371/alex?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nexius": {
+   "rating": 1.02,
+   "maps": 143,
+   "rounds": 3077,
+   "netKills": -1.271368,
+   "roundSwing": -0.004042,
+   "ecoSwing": -0.016869,
+   "hltv": "https://www.hltv.org/stats/players/20872/nexius?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "blytz": {
+   "rating": 1.02,
+   "maps": 211,
+   "rounds": 4507,
+   "netKills": -0.660306,
+   "roundSwing": -0.002309,
+   "ecoSwing": -0.004,
+   "hltv": "https://www.hltv.org/stats/players/12945/blytz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "maggent": {
+   "rating": 1.02,
+   "maps": 262,
+   "rounds": 5534,
+   "netKills": -0.294904,
+   "roundSwing": -0.004273,
+   "ecoSwing": 0.005603,
+   "hltv": "https://www.hltv.org/stats/players/24246/maggent?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ayano": {
+   "rating": 1.02,
+   "maps": 334,
+   "rounds": 7224,
+   "netKills": -1.079734,
+   "roundSwing": -0.000702,
+   "ecoSwing": -0.006122,
+   "hltv": "https://www.hltv.org/stats/players/25608/ayano?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jcobbb": {
+   "rating": 1.01,
+   "maps": 173,
+   "rounds": 3783,
+   "netKills": -1.097542,
+   "roundSwing": -0.003473,
+   "ecoSwing": -0.00634,
+   "hltv": "https://www.hltv.org/stats/players/22383/jcobbb?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "xielo": {
+   "rating": 1.01,
+   "maps": 196,
+   "rounds": 4367,
+   "netKills": -0.890314,
+   "roundSwing": -0.002598,
+   "ecoSwing": -0.008629,
+   "hltv": "https://www.hltv.org/stats/players/22471/xielo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "r4dyx": {
+   "rating": 1.01,
+   "maps": 173,
+   "rounds": 3679,
+   "netKills": 0.365317,
+   "roundSwing": 0.001553,
+   "ecoSwing": -0.012964,
+   "hltv": "https://www.hltv.org/stats/players/25110/r4dyx?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sellter": {
+   "rating": 1.01,
+   "maps": 338,
+   "rounds": 7312,
+   "netKills": -0.722101,
+   "roundSwing": -0.003332,
+   "ecoSwing": -0.008615,
+   "hltv": "https://www.hltv.org/stats/players/18670/sellter?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jayy2s": {
+   "rating": 1.01,
+   "maps": 180,
+   "rounds": 3949,
+   "netKills": -1.671309,
+   "roundSwing": -0.004235,
+   "ecoSwing": -0.017003,
+   "hltv": "https://www.hltv.org/stats/players/24634/jayy2s?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dav1g": {
+   "rating": 1.01,
+   "maps": 237,
+   "rounds": 5131,
+   "netKills": -0.074839,
+   "roundSwing": -0.003091,
+   "ecoSwing": -0.006362,
+   "hltv": "https://www.hltv.org/stats/players/19509/dav1g?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "roux": {
+   "rating": 1.01,
+   "maps": 213,
+   "rounds": 4661,
+   "netKills": -1.4469,
+   "roundSwing": -0.001073,
+   "ecoSwing": -0.014978,
+   "hltv": "https://www.hltv.org/stats/players/19229/roux?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "lack1": {
+   "rating": 1.01,
+   "maps": 359,
+   "rounds": 7922,
+   "netKills": -0.442313,
+   "roundSwing": -0.004913,
+   "ecoSwing": -0.005875,
+   "hltv": "https://www.hltv.org/stats/players/13240/lack1?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "netrix": {
+   "rating": 1.01,
+   "maps": 166,
+   "rounds": 3657,
+   "netKills": -1.194422,
+   "roundSwing": -0.003693,
+   "ecoSwing": -0.004028,
+   "hltv": "https://www.hltv.org/stats/players/25622/netrix?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fakerealityy": {
+   "rating": 1.01,
+   "maps": 257,
+   "rounds": 5567,
+   "netKills": -0.819113,
+   "roundSwing": -0.006693,
+   "ecoSwing": -0.009922,
+   "hltv": "https://www.hltv.org/stats/players/24672/fakerealityy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "blitz": {
+   "rating": 1,
+   "maps": 164,
+   "rounds": 3609,
+   "netKills": -1.243558,
+   "roundSwing": -0.005745,
+   "ecoSwing": -0.01893,
+   "hltv": "https://www.hltv.org/stats/players/20194/blitz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "s1zzi": {
+   "rating": 1,
+   "maps": 189,
+   "rounds": 4099,
+   "netKills": 0.761161,
+   "roundSwing": 0.002413,
+   "ecoSwing": -0.011768,
+   "hltv": "https://www.hltv.org/stats/players/25619/s1zzi?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "beastik": {
+   "rating": 1,
+   "maps": 236,
+   "rounds": 5160,
+   "netKills": -1.083721,
+   "roundSwing": -0.00563,
+   "ecoSwing": -0.010793,
+   "hltv": "https://www.hltv.org/stats/players/11199/beastik?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "meyern": {
+   "rating": 1,
+   "maps": 229,
+   "rounds": 4859,
+   "netKills": 1.076765,
+   "roundSwing": 0.002495,
+   "ecoSwing": -0.005995,
+   "hltv": "https://www.hltv.org/stats/players/14737/meyern?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ztr": {
+   "rating": 1,
+   "maps": 238,
+   "rounds": 5219,
+   "netKills": -1.218624,
+   "roundSwing": -0.004624,
+   "ecoSwing": -0.012323,
+   "hltv": "https://www.hltv.org/stats/players/16486/ztr?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "biguzera": {
+   "rating": 1,
+   "maps": 183,
+   "rounds": 3913,
+   "netKills": -1.257347,
+   "roundSwing": -0.004907,
+   "ecoSwing": -0.010332,
+   "hltv": "https://www.hltv.org/stats/players/18141/biguzera?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "twist": {
+   "rating": 1,
+   "maps": 242,
+   "rounds": 5342,
+   "netKills": -0.876076,
+   "roundSwing": -0.003472,
+   "ecoSwing": -0.006982,
+   "hltv": "https://www.hltv.org/stats/players/7443/twist?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dan9armatura": {
+   "rating": 1,
+   "maps": 208,
+   "rounds": 4549,
+   "netKills": -0.580347,
+   "roundSwing": -0.004173,
+   "ecoSwing": -0.002396,
+   "hltv": "https://www.hltv.org/stats/players/26073/dan9armatura?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dan4o": {
+   "rating": 1,
+   "maps": 244,
+   "rounds": 5196,
+   "netKills": -1.233256,
+   "roundSwing": -0.002653,
+   "ecoSwing": 0.000512,
+   "hltv": "https://www.hltv.org/stats/players/25011/dan4o?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "queenix": {
+   "rating": 1,
+   "maps": 165,
+   "rounds": 3654,
+   "netKills": -0.939245,
+   "roundSwing": -0.004875,
+   "ecoSwing": -0.00473,
+   "hltv": "https://www.hltv.org/stats/players/13749/queenix?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "yoki": {
+   "rating": 1,
+   "maps": 118,
+   "rounds": 2550,
+   "netKills": 0.790588,
+   "roundSwing": -0.003411,
+   "ecoSwing": -0.007057,
+   "hltv": "https://www.hltv.org/stats/players/25674/yoki?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "yuurih": {
+   "rating": 0.99,
+   "maps": 246,
+   "rounds": 5279,
+   "netKills": -0.354613,
+   "roundSwing": -0.001916,
+   "ecoSwing": -0.000056,
+   "hltv": "https://www.hltv.org/stats/players/12553/yuurih?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "magixx": {
+   "rating": 0.99,
+   "maps": 187,
+   "rounds": 4019,
+   "netKills": -1.122667,
+   "roundSwing": -0.003506,
+   "ecoSwing": -0.011317,
+   "hltv": "https://www.hltv.org/stats/players/18317/magixx?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tabsen": {
+   "rating": 0.99,
+   "maps": 214,
+   "rounds": 4605,
+   "netKills": -1.386319,
+   "roundSwing": -0.002946,
+   "ecoSwing": -0.015769,
+   "hltv": "https://www.hltv.org/stats/players/5794/tabsen?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "lnz": {
+   "rating": 0.99,
+   "maps": 196,
+   "rounds": 4272,
+   "netKills": -1.191011,
+   "roundSwing": -0.002638,
+   "ecoSwing": -0.011356,
+   "hltv": "https://www.hltv.org/stats/players/19310/lnz?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "x5g7v": {
+   "rating": 0.99,
+   "maps": 309,
+   "rounds": 6657,
+   "netKills": -1.488959,
+   "roundSwing": -0.006122,
+   "ecoSwing": -0.015854,
+   "hltv": "https://www.hltv.org/stats/players/19575/x5g7v?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nitr0": {
+   "rating": 0.99,
+   "maps": 155,
+   "rounds": 3303,
+   "netKills": -1.19891,
+   "roundSwing": -0.001782,
+   "ecoSwing": -0.010239,
+   "hltv": "https://www.hltv.org/stats/players/7687/nitr0?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fnk": {
+   "rating": 0.99,
+   "maps": 170,
+   "rounds": 3571,
+   "netKills": -1.465136,
+   "roundSwing": -0.007434,
+   "ecoSwing": -0.016658,
+   "hltv": "https://www.hltv.org/stats/players/19173/fnk?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "icarus": {
+   "rating": 0.99,
+   "maps": 179,
+   "rounds": 3856,
+   "netKills": -1.064315,
+   "roundSwing": -0.00588,
+   "ecoSwing": -0.008077,
+   "hltv": "https://www.hltv.org/stats/players/20683/icarus?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "volt": {
+   "rating": 0.99,
+   "maps": 235,
+   "rounds": 5148,
+   "netKills": -1.039627,
+   "roundSwing": -0.003231,
+   "ecoSwing": -0.006882,
+   "hltv": "https://www.hltv.org/stats/players/20358/volt?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ro1f": {
+   "rating": 0.99,
+   "maps": 157,
+   "rounds": 3478,
+   "netKills": -1.393905,
+   "roundSwing": -0.004451,
+   "ecoSwing": -0.013485,
+   "hltv": "https://www.hltv.org/stats/players/21012/ro1f?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tripex17": {
+   "rating": 0.99,
+   "maps": 125,
+   "rounds": 2876,
+   "netKills": -1.844228,
+   "roundSwing": -0.006027,
+   "ecoSwing": -0.018733,
+   "hltv": "https://www.hltv.org/stats/players/24325/tripex17?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "n0rths": {
+   "rating": 0.99,
+   "maps": 157,
+   "rounds": 3443,
+   "netKills": -1.059541,
+   "roundSwing": -0.005786,
+   "ecoSwing": -0.007984,
+   "hltv": "https://www.hltv.org/stats/players/24835/n0rths?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kr1vda": {
+   "rating": 0.99,
+   "maps": 227,
+   "rounds": 4772,
+   "netKills": -1.639564,
+   "roundSwing": -0.002013,
+   "ecoSwing": -0.011643,
+   "hltv": "https://www.hltv.org/stats/players/20421/kr1vda?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "zont1x": {
+   "rating": 0.98,
+   "maps": 187,
+   "rounds": 4019,
+   "netKills": -0.931575,
+   "roundSwing": -0.004722,
+   "ecoSwing": -0.011376,
+   "hltv": "https://www.hltv.org/stats/players/20423/zont1x?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "hunter-": {
+   "rating": 0.98,
+   "maps": 219,
+   "rounds": 4798,
+   "netKills": -0.865361,
+   "roundSwing": -0.007423,
+   "ecoSwing": -0.012702,
+   "hltv": "https://www.hltv.org/stats/players/3972/hunter?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "belchonokk": {
+   "rating": 0.98,
+   "maps": 223,
+   "rounds": 4937,
+   "netKills": -1.259064,
+   "roundSwing": -0.008176,
+   "ecoSwing": -0.012498,
+   "hltv": "https://www.hltv.org/stats/players/19235/belchonokk?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "techno": {
+   "rating": 0.98,
+   "maps": 159,
+   "rounds": 3494,
+   "netKills": -1.380653,
+   "roundSwing": -0.005153,
+   "ecoSwing": -0.010211,
+   "hltv": "https://www.hltv.org/stats/players/20275/techno?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "gizmy": {
+   "rating": 0.98,
+   "maps": 215,
+   "rounds": 4570,
+   "netKills": -1.622757,
+   "roundSwing": -0.004478,
+   "ecoSwing": -0.021513,
+   "hltv": "https://www.hltv.org/stats/players/21816/gizmy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mistem": {
+   "rating": 0.98,
+   "maps": 231,
+   "rounds": 5200,
+   "netKills": -1.573846,
+   "roundSwing": -0.005369,
+   "ecoSwing": -0.013951,
+   "hltv": "https://www.hltv.org/stats/players/16811/mistem?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "sfade8": {
+   "rating": 0.98,
+   "maps": 237,
+   "rounds": 5204,
+   "netKills": -1.890853,
+   "roundSwing": -0.008857,
+   "ecoSwing": -0.026732,
+   "hltv": "https://www.hltv.org/stats/players/22075/sfade8?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "s1n": {
+   "rating": 0.98,
+   "maps": 187,
+   "rounds": 3988,
+   "netKills": -0.668004,
+   "roundSwing": -0.004851,
+   "ecoSwing": -0.001671,
+   "hltv": "https://www.hltv.org/stats/players/20104/s1n?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "neityu": {
+   "rating": 0.98,
+   "maps": 160,
+   "rounds": 3544,
+   "netKills": -1.38149,
+   "roundSwing": -0.008061,
+   "ecoSwing": -0.012449,
+   "hltv": "https://www.hltv.org/stats/players/21972/neityu?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "1eer": {
+   "rating": 0.98,
+   "maps": 281,
+   "rounds": 6044,
+   "netKills": -1.842488,
+   "roundSwing": -0.005118,
+   "ecoSwing": -0.023752,
+   "hltv": "https://www.hltv.org/stats/players/21266/1eer?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tw1sterzaza": {
+   "rating": 0.98,
+   "maps": 210,
+   "rounds": 4589,
+   "netKills": -0.5073,
+   "roundSwing": -0.009996,
+   "ecoSwing": -0.008641,
+   "hltv": "https://www.hltv.org/stats/players/25712/tw1sterzaza?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "puuha": {
+   "rating": 0.97,
+   "maps": 218,
+   "rounds": 4659,
+   "netKills": -1.797811,
+   "roundSwing": -0.008161,
+   "ecoSwing": -0.016751,
+   "hltv": "https://www.hltv.org/stats/players/22144/puuha?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "senka": {
+   "rating": 0.97,
+   "maps": 354,
+   "rounds": 7720,
+   "netKills": -2.443523,
+   "roundSwing": -0.010113,
+   "ecoSwing": -0.017774,
+   "hltv": "https://www.hltv.org/stats/players/22878/senka?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "mutiris": {
+   "rating": 0.97,
+   "maps": 124,
+   "rounds": 2672,
+   "netKills": -1.670659,
+   "roundSwing": -0.002483,
+   "ecoSwing": -0.020577,
+   "hltv": "https://www.hltv.org/stats/players/630/mutiris?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fury5k": {
+   "rating": 0.97,
+   "maps": 155,
+   "rounds": 3418,
+   "netKills": -1.755413,
+   "roundSwing": -0.010839,
+   "ecoSwing": -0.018282,
+   "hltv": "https://www.hltv.org/stats/players/21428/fury5k?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "tmb": {
+   "rating": 0.97,
+   "maps": 255,
+   "rounds": 5555,
+   "netKills": -2.341674,
+   "roundSwing": -0.007411,
+   "ecoSwing": -0.028985,
+   "hltv": "https://www.hltv.org/stats/players/11995/tmb?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "saffee": {
+   "rating": 0.97,
+   "maps": 119,
+   "rounds": 2525,
+   "netKills": 0.199604,
+   "roundSwing": 0.001416,
+   "ecoSwing": -0.024902,
+   "hltv": "https://www.hltv.org/stats/players/18835/saffee?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fl1per": {
+   "rating": 0.97,
+   "maps": 159,
+   "rounds": 3532,
+   "netKills": -0.557191,
+   "roundSwing": -0.009045,
+   "ecoSwing": 0.001274,
+   "hltv": "https://www.hltv.org/stats/players/19946/fl1per?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "dex": {
+   "rating": 0.97,
+   "maps": 183,
+   "rounds": 4031,
+   "netKills": -1.500372,
+   "roundSwing": -0.008439,
+   "ecoSwing": -0.017421,
+   "hltv": "https://www.hltv.org/stats/players/22914/dex?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "alex666": {
+   "rating": 0.96,
+   "maps": 193,
+   "rounds": 4176,
+   "netKills": -2.201149,
+   "roundSwing": -0.006165,
+   "ecoSwing": -0.024694,
+   "hltv": "https://www.hltv.org/stats/players/20112/alex666?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "azuwu": {
+   "rating": 0.96,
+   "maps": 168,
+   "rounds": 3691,
+   "netKills": -1.463018,
+   "roundSwing": -0.008894,
+   "ecoSwing": -0.020416,
+   "hltv": "https://www.hltv.org/stats/players/22106/azuwu?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "gafolo": {
+   "rating": 0.96,
+   "maps": 238,
+   "rounds": 5148,
+   "netKills": -1.384615,
+   "roundSwing": -0.00769,
+   "ecoSwing": -0.016501,
+   "hltv": "https://www.hltv.org/stats/players/20558/gafolo?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "graviti": {
+   "rating": 0.96,
+   "maps": 230,
+   "rounds": 5009,
+   "netKills": -1.456578,
+   "roundSwing": -0.011517,
+   "ecoSwing": -0.01269,
+   "hltv": "https://www.hltv.org/stats/players/21969/graviti?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "salazar": {
+   "rating": 0.96,
+   "maps": 522,
+   "rounds": 11260,
+   "netKills": -1.658259,
+   "roundSwing": -0.007781,
+   "ecoSwing": -0.019163,
+   "hltv": "https://www.hltv.org/stats/players/25349/salazar?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "upe": {
+   "rating": 0.96,
+   "maps": 250,
+   "rounds": 5503,
+   "netKills": -1.49155,
+   "roundSwing": -0.007406,
+   "ecoSwing": -0.010734,
+   "hltv": "https://www.hltv.org/stats/players/22760/upe?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "brilliance": {
+   "rating": 0.96,
+   "maps": 340,
+   "rounds": 7416,
+   "netKills": -2.187702,
+   "roundSwing": -0.009489,
+   "ecoSwing": -0.02731,
+   "hltv": "https://www.hltv.org/stats/players/19297/brilliance?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jt": {
+   "rating": 0.95,
+   "maps": 192,
+   "rounds": 4088,
+   "netKills": -2.283757,
+   "roundSwing": -0.006302,
+   "ecoSwing": -0.027086,
+   "hltv": "https://www.hltv.org/stats/players/11630/jt?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "onic": {
+   "rating": 0.95,
+   "maps": 189,
+   "rounds": 4148,
+   "netKills": -1.863067,
+   "roundSwing": -0.007719,
+   "ecoSwing": -0.02001,
+   "hltv": "https://www.hltv.org/stats/players/24168/onic?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "skizzyee": {
+   "rating": 0.95,
+   "maps": 135,
+   "rounds": 2935,
+   "netKills": -2.731175,
+   "roundSwing": -0.01026,
+   "ecoSwing": -0.032694,
+   "hltv": "https://www.hltv.org/stats/players/25478/skizzyee?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "boombl4": {
+   "rating": 0.94,
+   "maps": 223,
+   "rounds": 4812,
+   "netKills": -2.264339,
+   "roundSwing": -0.011299,
+   "ecoSwing": -0.023311,
+   "hltv": "https://www.hltv.org/stats/players/11840/boombl4?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kyxsan": {
+   "rating": 0.94,
+   "maps": 158,
+   "rounds": 3458,
+   "netKills": -2.796992,
+   "roundSwing": -0.006268,
+   "ecoSwing": -0.031801,
+   "hltv": "https://www.hltv.org/stats/players/19677/kyxsan?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "max": {
+   "rating": 0.94,
+   "maps": 233,
+   "rounds": 4944,
+   "netKills": -1.902913,
+   "roundSwing": -0.00926,
+   "ecoSwing": -0.024945,
+   "hltv": "https://www.hltv.org/stats/players/12092/max?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "ariucle": {
+   "rating": 0.94,
+   "maps": 156,
+   "rounds": 3334,
+   "netKills": -2.123575,
+   "roundSwing": -0.010164,
+   "ecoSwing": -0.019309,
+   "hltv": "https://www.hltv.org/stats/players/21396/ariucle?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "jw": {
+   "rating": 0.94,
+   "maps": 158,
+   "rounds": 3499,
+   "netKills": -1.131752,
+   "roundSwing": -0.002963,
+   "ecoSwing": -0.035479,
+   "hltv": "https://www.hltv.org/stats/players/3849/jw?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kensi": {
+   "rating": 0.94,
+   "maps": 112,
+   "rounds": 2424,
+   "netKills": -1.376238,
+   "roundSwing": -0.010355,
+   "ecoSwing": -0.017464,
+   "hltv": "https://www.hltv.org/stats/players/19236/kensi?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "apex": {
+   "rating": 0.93,
+   "maps": 174,
+   "rounds": 3731,
+   "netKills": -2.10989,
+   "roundSwing": -0.012078,
+   "ecoSwing": -0.038933,
+   "hltv": "https://www.hltv.org/stats/players/7322/apex?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "stanislaw": {
+   "rating": 0.93,
+   "maps": 201,
+   "rounds": 4403,
+   "netKills": -2.796275,
+   "roundSwing": -0.012237,
+   "ecoSwing": -0.02973,
+   "hltv": "https://www.hltv.org/stats/players/8507/stanislaw?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "kodak": {
+   "rating": 0.93,
+   "maps": 131,
+   "rounds": 2845,
+   "netKills": -2.927241,
+   "roundSwing": -0.009532,
+   "ecoSwing": -0.030208,
+   "hltv": "https://www.hltv.org/stats/players/25675/kodak?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "vilby": {
+   "rating": 0.93,
+   "maps": 160,
+   "rounds": 3524,
+   "netKills": -2.111237,
+   "roundSwing": -0.013588,
+   "ecoSwing": -0.025926,
+   "hltv": "https://www.hltv.org/stats/players/23193/vilby?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fallen": {
+   "rating": 0.92,
+   "maps": 246,
+   "rounds": 5279,
+   "netKills": -2.28225,
+   "roundSwing": -0.012706,
+   "ecoSwing": -0.027255,
+   "hltv": "https://www.hltv.org/stats/players/2023/fallen?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "oyesil": {
+   "rating": 0.92,
+   "maps": 147,
+   "rounds": 3103,
+   "netKills": -2.266194,
+   "roundSwing": -0.015206,
+   "ecoSwing": -0.028856,
+   "hltv": "https://www.hltv.org/stats/players/25890/oyesil?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "art": {
+   "rating": 0.91,
+   "maps": 179,
+   "rounds": 3933,
+   "netKills": -2.727689,
+   "roundSwing": -0.014414,
+   "ecoSwing": -0.042577,
+   "hltv": "https://www.hltv.org/stats/players/12521/art?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "fear": {
+   "rating": 0.91,
+   "maps": 256,
+   "rounds": 5543,
+   "netKills": -2.745084,
+   "roundSwing": -0.014446,
+   "ecoSwing": -0.036384,
+   "hltv": "https://www.hltv.org/stats/players/17803/fear?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "iceberg": {
+   "rating": 0.91,
+   "maps": 241,
+   "rounds": 5260,
+   "netKills": -3.928517,
+   "roundSwing": -0.010567,
+   "ecoSwing": -0.052789,
+   "hltv": "https://www.hltv.org/stats/players/16731/iceberg?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "spellan": {
+   "rating": 0.91,
+   "maps": 292,
+   "rounds": 6246,
+   "netKills": -2.974063,
+   "roundSwing": -0.012624,
+   "ecoSwing": -0.042611,
+   "hltv": "https://www.hltv.org/stats/players/11217/spellan?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "pkl": {
+   "rating": 0.9,
+   "maps": 280,
+   "rounds": 5990,
+   "netKills": -2.636394,
+   "roundSwing": -0.016606,
+   "ecoSwing": -0.038938,
+   "hltv": "https://www.hltv.org/stats/players/6593/pkl?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "aleksib": {
+   "rating": 0.89,
+   "maps": 206,
+   "rounds": 4404,
+   "netKills": -2.871935,
+   "roundSwing": -0.013829,
+   "ecoSwing": -0.035393,
+   "hltv": "https://www.hltv.org/stats/players/9816/aleksib?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "nealan": {
+   "rating": 0.89,
+   "maps": 130,
+   "rounds": 2748,
+   "netKills": -2.855895,
+   "roundSwing": -0.01709,
+   "ecoSwing": -0.040157,
+   "hltv": "https://www.hltv.org/stats/players/11940/nealan?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "siuhy": {
+   "rating": 0.86,
+   "maps": 114,
+   "rounds": 2532,
+   "netKills": -3.895735,
+   "roundSwing": -0.016605,
+   "ecoSwing": -0.053439,
+   "hltv": "https://www.hltv.org/stats/players/16820/siuhy?startDate=2026-01-01&endDate=2026-12-31"
+  },
+  "karrigan": {
+   "rating": 0.8,
+   "maps": 181,
+   "rounds": 3951,
+   "netKills": -5.066059,
+   "roundSwing": -0.025919,
+   "ecoSwing": -0.071372,
+   "hltv": "https://www.hltv.org/stats/players/429/karrigan?startDate=2026-01-01&endDate=2026-12-31"
+  }
+ }
+}

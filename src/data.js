@@ -1,4 +1,12 @@
 import { VRS_TEAMS } from './vrs.js';
+// Gerado por `npm run liquipedia` (foto, nome, nascimento, país e função de cada jogador)
+import LIQUIPEDIA from './liquipedia.json' with { type: 'json' };
+// Stats de 2026 por jogador (id = nick em minúsculas): { rating, kd, adr, kast, maps }
+import STATS_FILE from './stats.json' with { type: 'json' };
+// Gerado por `npm run liquipedia-logos` (logo de cada time). Logos em TEAM_LOGOS têm prioridade.
+import LP_LOGOS from './logos.json' with { type: 'json' };
+
+export const STATS_SOURCE = { fonte: STATS_FILE._fonte, periodo: STATS_FILE._periodo };
 
 // Base de dados da temporada 2026 de CS2 (atualizada em 14/12/2026).
 // Para editar: adicione/remova jogadores em PLAYERS e títulos em EVENTS.
@@ -62,7 +70,7 @@ export const TEAM_LOGOS = {
 
 const TEAM_COLORS = {
   PARIVISION: '#38bdf8', FUT: '#fb923c', Legacy: '#4ade80', BetBoom: '#facc15', Nemiga: '#60a5fa', 'The MongolZ': '#f97316', Astralis: '#ef4444',
-  Vitality: '#f5d90a', FURIA: '#e9e9e9', Spirit: '#7ea8ff', NAVI: '#ffe14d',
+  Vitality: '#f5d90a', FURIA: '#111111', Spirit: '#7ea8ff', NAVI: '#ffe14d',
   MOUZ: '#ff4655', Falcons: '#22c55e', G2: '#ef4444', Aurora: '#a78bfa', FaZe: '#f87171',
 };
 
@@ -171,8 +179,28 @@ for (const v of vrsPlayers) {
 
 const hue = (s) => [...s].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 360, 7);
 
+const ageOn = (iso) => {
+  const b = new Date(`${iso}T12:00:00`), now = new Date();
+  return now.getFullYear() - b.getFullYear() - (now < new Date(now.getFullYear(), b.getMonth(), b.getDate()) ? 1 : 0);
+};
+
 export const PLAYERS = merged.map((p) => {
   if (p.teamRank == null) p.teamRank = teamRank[p.team] ?? 999;
+  // o que está escrito aqui no data.js vale mais que o Liquipedia
+  const lp = LIQUIPEDIA[p.nick.toLowerCase()];
+  if (lp) {
+    p = {
+      ...p,
+      photo: p.photo || lp.photo,
+      photoCredit: p.photo ? p.photoCredit : lp.photoCredit,
+      name: p.name || lp.name,
+      country: p.country || lp.country,
+      role: p.role || lp.role,
+      age: lp.birthDate ? ageOn(lp.birthDate) : undefined,
+      proSince: lp.since,
+      liquipedia: lp.page,
+    };
+  }
   const tr = TEAM_RESULTS[p.team] || { titles: [], finals: [] };
   const titles = (p.titles || tr.titles).map((k) => ({ key: k, ...EVENTS[k] }));
   const finals = (p.finals || tr.finals).map((k) => ({ key: k, ...EVENTS[k] }));
@@ -180,8 +208,12 @@ export const PLAYERS = merged.map((p) => {
   return {
     ...p,
     id: p.nick.toLowerCase(),
+    stats: STATS_FILE.jogadores[p.nick.toLowerCase()],
     color: TEAM_COLORS[p.team] || `hsl(${hue(p.team)} 55% 62%)`,
-    logo: TEAM_LOGOS[p.team],
+    // logo do time: o de TEAM_LOGOS (oficial) vale pros dois fundos; senão, o do Liquipedia (claro e escuro)
+    logo: TEAM_LOGOS[p.team] || LP_LOGOS[p.team]?.logo,
+    logoDark: TEAM_LOGOS[p.team] || LP_LOGOS[p.team]?.logoDark,
+    logoWide: !TEAM_LOGOS[p.team] && LP_LOGOS[p.team]?.wide,
     titles,
     finals,
     mvps,
