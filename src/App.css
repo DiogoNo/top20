@@ -291,11 +291,3 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .h-note { margin: 6px 14px 0; }
 .timeline li { grid-template-columns: 34px 112px minmax(0, 1fr); }
 .timeline .t-date { white-space: nowrap; }
-
-/* palpite do Claude */
-.claude-intro { margin: 0; padding: 12px 14px; font-size: 14px; line-height: 1.5; color: var(--ink-2); border-bottom: 1px solid var(--line); }
-.claude-why { margin: 0; padding: 4px 14px 8px 44px; }
-.claude-why li { padding: 9px 0; border-bottom: 1px solid var(--line); }
-.claude-why li:last-child { border-bottom: 0; }
-.claude-why li::marker { font-weight: 800; color: var(--ink-2); }
-.claude-why p { margin: 3px 0 0; font-size: 14px; line-height: 1.45; }

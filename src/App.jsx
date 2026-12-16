@@ -4,7 +4,6 @@ import { PLAYERS, SEASON, UPDATED_AT, EVENTS } from './data.js';
 import { VRS_DATE } from './vrs.js';
 import { RULES, BONUS_TOP1, MAX_SCORE, totalScore } from './scoring.js';
 import { supabase, ONLINE } from './supabase.js';
-import { CLAUDE_PICK, CLAUDE_LIST, CLAUDE_PICK_DATE } from './claudePick.js';
 import './App.css';
 
 const LOCAL_KEY = 'top20-2026';
@@ -119,7 +118,7 @@ export default function App() {
   };
 
   const myScore = official ? totalScore(list, official) : null;
-  const tabs = [['meu', 'Meu palpite'], ['ranking', 'Ranking'], ['claude', 'Palpite do Claude'], ['regras', 'Pontuação'], ...(isAdmin ? [['admin', 'Admin']] : [])];
+  const tabs = [['meu', 'Meu palpite'], ['ranking', 'Ranking'], ['regras', 'Pontuação'], ...(isAdmin ? [['admin', 'Admin']] : [])];
 
   return (
     <>
@@ -181,13 +180,6 @@ export default function App() {
       )}
 
       {tab === 'ranking' && <Leaderboard settings={settings} locked={locked} me={uid} />}
-      {tab === 'claude' && (
-        <ClaudePick
-          canUse={!(ONLINE && locked)}
-          onUse={() => { setSlots(toSlots(CLAUDE_LIST)); setTab('meu'); flash('Palpite do Claude copiado. Agora é só ajustar e salvar.'); }}
-          hasOwn={filled > 0}
-        />
-      )}
       {tab === 'regras' && <Rules />}
       {tab === 'admin' && isAdmin && <Admin settings={settings} setSettings={setSettings} flash={flash} />}
 
@@ -288,39 +280,6 @@ function Leaderboard({ settings, locked, me }) {
         {!rows.length && <li className="muted center">Ninguém palpitou ainda.</li>}
       </ol>
     </div>
-  );
-}
-
-function ClaudePick({ canUse, onUse, hasOwn }) {
-  const [confirm, setConfirm] = useState(false);
-  const use = () => { if (hasOwn && !confirm) { setConfirm(true); return; } onUse(); };
-  return (
-    <>
-      <section className="panel">
-        <div className="panel-head">
-          <span>Palpite do Claude</span>
-          <span className="panel-meta">montado em {CLAUDE_PICK_DATE}</span>
-        </div>
-        <p className="claude-intro">
-          Montei esta lista com os dados do site, pesando primeiro os títulos (Major acima de tudo), depois MVPs e EVPs, e por último rating e consistência no ano todo. É um chute, não um vazamento: a HLTV só revela a lista dela em janeiro.
-        </p>
-        <Board slots={toSlots(CLAUDE_LIST)} setSlots={() => {}} locked />
-      </section>
-      <section className="panel">
-        <div className="panel-head"><span>Por que cada posição</span></div>
-        <ol className="claude-why">
-          {CLAUDE_PICK.map(([id, why]) => {
-            const p = resolve(id);
-            return <li key={id}><b>{p?.nick || id}</b> <span className="muted">{p?.team}</span><p>{why}</p></li>;
-          })}
-        </ol>
-      </section>
-      {canUse && (
-        <div className="actions">
-          <button className="btn primary" onClick={use}>{confirm ? 'Substituir minha lista?' : 'Usar como base do meu palpite'}</button>
-        </div>
-      )}
-    </>
   );
 }
 
